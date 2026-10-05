@@ -1,0 +1,12 @@
+export { default as HeroSection } from "./HeroSection";
+export { default as CategoriesSection } from "./CategoriesSection";
+export { default as FeaturedProfessionalsSection } from "./FeaturedProfessionalsSection";
+export { default as HowItWorksSection } from "./HowItWorksSection";
+export { default as EnterpriseGovernanceSection } from "./EnterpriseGovernanceSection";
+export { default as ForProfessionalsSection } from "./ForProfessionalsSection";
+export { default as ResponsibleAiSection } from "./ResponsibleAiSection";
+export { default as GlobalPresenceSection } from "./GlobalPresenceSection";
+export { default as EngagementOutputsSection } from "./EngagementOutputsSection";
+export { default as ResourcesSection } from "./ResourcesSection";
+export { default as FinalCtaSection } from "./FinalCtaSection";
+export * from "./shared";
