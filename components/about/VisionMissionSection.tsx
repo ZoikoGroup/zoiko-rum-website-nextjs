@@ -3,7 +3,7 @@
 import React from "react";
 import Image from "next/image";
 import { motion } from "framer-motion";
-import { Compass, Target, Sparkles } from "lucide-react";
+import { Compass, Target, Sparkles, Flag } from "lucide-react";
 
 export default function VisionMissionSection() {
   return (
@@ -44,15 +44,7 @@ export default function VisionMissionSection() {
             {/* Ambient gradient overlay */}
             <div className="absolute inset-0 bg-gradient-to-t from-gray-950/90 via-gray-950/40 to-transparent" />
 
-            <div className="relative z-10">
-              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-lg bg-emerald-300/20 text-emerald-300 text-base font-bold mb-4">
-                <Compass className="w-4 h-4" />
-                <span>Our vision</span>
-              </div>
-              <p className="text-white text-2xl sm:text-3xl lg:text-4xl font-bold leading-tight lg:leading-10">
-                To create a world in which trusted professional expertise can be discovered and engaged across borders with clarity, accountability and confidence.
-              </p>
-            </div>
+            
           </motion.div>
 
           {/* Right Column: Mission & Purpose stacked cards (w-[525px]) */}
@@ -67,7 +59,7 @@ export default function VisionMissionSection() {
               className="w-full bg-white/5 rounded-3xl p-8 lg:p-9 border border-white/10 flex flex-col justify-center"
             >
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-lg bg-emerald-300/20 text-emerald-300 text-base font-bold mb-4 self-start">
-                <Target className="w-4 h-4" />
+                <Flag className="w-4 h-4" />
                 <span>Our mission</span>
               </div>
               <p className="text-zinc-200 text-base sm:text-lg font-normal leading-7">
@@ -84,7 +76,7 @@ export default function VisionMissionSection() {
               className="w-full bg-white/5 rounded-3xl p-8 lg:p-9 border border-white/10 flex flex-col justify-center"
             >
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-lg bg-emerald-300/20 text-emerald-300 text-base font-bold mb-4 self-start">
-                <Sparkles className="w-4 h-4" />
+                <Target className="w-4 h-4" />
                 <span>Our purpose</span>
               </div>
               <p className="text-zinc-200 text-base sm:text-lg font-normal leading-7">

@@ -45,23 +45,23 @@ const principles: Principle[] = [
 
 export default function PrinciplesSection() {
   return (
-    <section className="relative w-full bg-[#F5F5F4] py-20 lg:py-24 text-gray-900">
-      <div className="max-w-[1280px] mx-auto px-6 lg:px-8">
+    <section className="relative w-full bg-[#F5F5F4] py-20 lg:py-28 text-gray-900">
+      <div className="max-w-[1280px] mx-auto px-6 lg:px-0">
         
         {/* Section Header */}
         <div className="mb-14">
           <div className="flex items-center gap-2 mb-4">
             <span className="w-5 h-0.5 bg-teal-700 rounded-full" />
-            <span className="text-emerald-800 text-sm font-semibold tracking-wide uppercase">
+            <span className="text-emerald-800 text-base font-semibold tracking-wide">
               Our principles
             </span>
           </div>
-          <h2 className="text-gray-900 text-3xl sm:text-4xl lg:text-5xl font-bold leading-[1.15] tracking-tight">
+          <h2 className="text-gray-900 text-3xl sm:text-4xl lg:text-[48px] font-bold leading-[1.15] lg:leading-[53px] tracking-tight">
             How we decide what to build.
           </h2>
         </div>
 
-        {/* 8 Principles Grid */}
+        {/* 8 Principles Grid: 4 columns across 1280px */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
           {principles.map((item, idx) => (
             <motion.div
@@ -70,12 +70,12 @@ export default function PrinciplesSection() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.35, delay: idx * 0.04 }}
-              className="bg-white rounded-3xl p-7 border border-zinc-200 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-start"
+              className="bg-white rounded-3xl p-7 border border-zinc-300 outline outline-1 outline-offset-[-1px] outline-zinc-300 shadow-sm flex flex-col justify-start min-h-[190px]"
             >
-              <h3 className="text-gray-900 text-lg font-bold mb-3 leading-snug">
+              <h3 className="text-gray-900 text-lg font-bold leading-6 mb-3">
                 {item.title}
               </h3>
-              <p className="text-gray-600 text-sm leading-relaxed">
+              <p className="text-gray-600 text-base font-normal leading-6">
                 {item.description}
               </p>
             </motion.div>

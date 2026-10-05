@@ -14,4 +14,3 @@ export { default as BoundariesSection } from "./BoundariesSection";
 export { default as PrinciplesSection } from "./PrinciplesSection";
 export { default as CorporateInfoSection } from "./CorporateInfoSection";
 export { default as FaqSection } from "./FaqSection";
-export { default as AboutCtaBanner } from "./AboutCtaBanner";

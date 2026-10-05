@@ -17,7 +17,6 @@ import {
   PrinciplesSection,
   CorporateInfoSection,
   FaqSection,
-  AboutCtaBanner,
 } from "@/components/about";
 
 export const metadata: Metadata = {
@@ -77,8 +76,7 @@ export default function AboutUsPage() {
       {/* 16. Frequently Asked Questions */}
       <FaqSection />
 
-      {/* 17. Reassurance / Next Step CTA Banner */}
-      <AboutCtaBanner />
+   
     </div>
   );
 }

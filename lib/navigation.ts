@@ -182,7 +182,7 @@ export const footerRow2Columns = [
   {
     title: "Company",
     links: [
-      { label: "About Zoikorum", href: "/about" },
+      { label: "About Zoikorum", href: "/about-us" },
       { label: "Why Zoikorum", href: "/why-zoikorum" },
       { label: "Corporate Structure", href: "/company/corporate-structure" },
       { label: "Careers", href: "/careers" },
