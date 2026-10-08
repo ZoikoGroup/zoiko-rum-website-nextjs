@@ -1,0 +1,260 @@
+                    <div className="self-stretch flex flex-col justify-start items-start gap-[0.55px]">
+                        <div className="justify-center text-gray-900 text-5xl font-semibold   leading-[51.56px]">Governed decisions,</div>
+                        <div className="justify-center text-gray-900 text-5xl font-normal font-['Instrument_Serif'] leading-[51.56px]">exactly where configured.</div>
+                    </div>
+                </div>
+                <div className="self-stretch pb-[0.63px] inline-flex flex-col justify-start items-start">
+                    <div className="justify-center text-gray-600 text-base font-normal   leading-6">Representative governance checkpoints across the<br/>enterprise services lifecycle. Not every engagement<br/>requires every approval.</div>
+                </div>
+            </div>
+            <div className="self-stretch pt-7 inline-flex justify-center items-start gap-3">
+                <div className="flex-1 h-40 relative bg-slate-200 rounded-2xl outline outline-1 outline-offset-[-1px] outline-teal-800">
+                    <div className="size-11 py-2 left-[17px] top-[17px] absolute bg-teal-800 rounded-xl outline outline-1 outline-offset-[-1px] outline-teal-800 inline-flex flex-col justify-start items-center">
+                        <div className="size-6 relative overflow-hidden">
+                            <div className="w-2.5 h-4 left-[7px] top-[3px] absolute outline outline-[1.60px] outline-offset-[-0.80px] outline-white" />
+                        </div>
+                    </div>
+                    <div className="w-44 left-[17px] top-[70px] absolute inline-flex flex-col justify-start items-start">
+                        <div className="justify-center text-gray-900 text-sm font-semibold   leading-6">Scope &amp; SOW</div>
+                    </div>
+                    <div className="w-44 left-[17px] top-[103.47px] absolute inline-flex flex-col justify-start items-start">
+                        <div className="justify-center text-gray-600 text-xs font-normal   leading-5">Commercial commitment</div>
+                    </div>
+                </div>
+                <div className="flex-1 h-40 relative bg-white rounded-2xl outline outline-1 outline-offset-[-1px] outline-stone-300">
+                    <div className="size-11 py-2 left-[17px] top-[17px] absolute bg-white rounded-xl outline outline-1 outline-offset-[-1px] outline-stone-300 inline-flex flex-col justify-start items-center">
+                        <div className="size-6 relative overflow-hidden">
+                            <div className="w-4 h-3 left-[3px] top-[9px] absolute outline outline-[1.60px] outline-offset-[-0.80px] outline-teal-800" />
+                        </div>
+                    </div>
+                    <div className="w-44 left-[17px] top-[70px] absolute inline-flex flex-col justify-start items-start">
+                        <div className="justify-center text-gray-900 text-sm font-semibold   leading-6">Contract Execution</div>
+                    </div>
+                    <div className="w-44 left-[17px] top-[103.47px] absolute inline-flex flex-col justify-start items-start">
+                        <div className="justify-center text-gray-600 text-xs font-normal   leading-5">Signature readiness</div>
+                    </div>
+                </div>
+                <div className="flex-1 h-40 relative bg-white rounded-2xl outline outline-1 outline-offset-[-1px] outline-stone-300">
+                    <div className="size-11 py-2 left-[17px] top-[17px] absolute bg-white rounded-xl outline outline-1 outline-offset-[-1px] outline-stone-300 inline-flex flex-col justify-start items-center">
+                        <div className="size-6 relative overflow-hidden">
+                            <div className="size-4 left-[4px] top-[3px] absolute outline outline-[1.60px] outline-offset-[-0.80px] outline-teal-800" />
+                        </div>
+                    </div>
+                    <div className="w-44 left-[17px] top-[70px] absolute inline-flex flex-col justify-start items-start">
+                        <div className="justify-center text-gray-900 text-sm font-semibold   leading-6">Change Orders</div>
+                    </div>
+                    <div className="w-44 left-[17px] top-[103.47px] absolute inline-flex flex-col justify-start items-start">
+                        <div className="justify-center text-gray-600 text-xs font-normal   leading-5">Scope &amp; price revisions</div>
+                    </div>
+                </div>
+                <div className="flex-1 h-40 relative bg-white rounded-2xl outline outline-1 outline-offset-[-1px] outline-stone-300">
+                    <div className="size-11 py-2 left-[17px] top-[17px] absolute bg-white rounded-xl outline outline-1 outline-offset-[-1px] outline-stone-300 inline-flex flex-col justify-start items-center">
+                        <div className="size-6 relative overflow-hidden">
+                            <div className="w-2.5 h-4 left-[5px] top-[4px] absolute outline outline-[1.60px] outline-offset-[-0.80px] outline-teal-800" />
+                        </div>
+                    </div>
+                    <div className="w-44 left-[17px] top-[70px] absolute inline-flex flex-col justify-start items-start">
+                        <div className="justify-center text-gray-900 text-sm font-semibold   leading-6">Milestone Sign-off</div>
+                    </div>
+                    <div className="w-44 left-[17px] top-[103.47px] absolute inline-flex flex-col justify-start items-start">
+                        <div className="justify-center text-gray-600 text-xs font-normal   leading-5">Deliverable acceptance</div>
+                    </div>
+                </div>
+                <div className="flex-1 p-4 bg-white rounded-2xl outline outline-1 outline-offset-[-1px] outline-stone-300 inline-flex flex-col justify-start items-start gap-2">
+                    <div className="size-11 py-2 bg-white rounded-xl outline outline-1 outline-offset-[-1px] outline-stone-300 flex flex-col justify-start items-center">
+                        <div className="size-6 relative overflow-hidden">
+                            <div className="size-4 left-[4px] top-[3px] absolute outline outline-[1.60px] outline-offset-[-0.80px] outline-teal-800" />
+                        </div>
+                    </div>
+                    <div className="self-stretch flex flex-col justify-start items-start">
+                        <div className="self-stretch justify-center text-gray-900 text-sm font-semibold   leading-6">Payment Release</div>
+                    </div>
+                    <div className="self-stretch flex flex-col justify-start items-start">
+                        <div className="self-stretch justify-center text-gray-600 text-xs font-normal   leading-5">Business authority<br/>prerequisite</div>
+                    </div>
+                </div>
+                <div className="flex-1 h-40 relative bg-white rounded-2xl outline outline-1 outline-offset-[-1px] outline-stone-300">
+                    <div className="size-11 py-2 left-[17px] top-[17px] absolute bg-white rounded-xl outline outline-1 outline-offset-[-1px] outline-stone-300 inline-flex flex-col justify-start items-center">
+                        <div className="size-6 relative overflow-hidden">
+                            <div className="size-4 left-[3px] top-[4px] absolute outline outline-[1.60px] outline-offset-[-0.80px] outline-teal-800" />
+                        </div>
+                    </div>
+                    <div className="w-44 left-[17px] top-[70px] absolute inline-flex flex-col justify-start items-start">
+                        <div className="justify-center text-gray-900 text-sm font-semibold   leading-6">Policy Exception</div>
+                    </div>
+                    <div className="w-44 left-[17px] top-[103.47px] absolute inline-flex flex-col justify-start items-start">
+                        <div className="justify-center text-gray-600 text-xs font-normal   leading-5">Controlled rule deviation</div>
+                    </div>
+                </div>
+            </div>
+            <div className="self-stretch bg-white rounded-3xl outline outline-1 outline-offset-[-1px] outline-stone-300 inline-flex flex-col justify-start items-start overflow-hidden">
+                <div className="self-stretch px-9 py-12 inline-flex flex-col justify-center items-start gap-4">
+                    <div className="self-stretch pb-2 flex flex-col justify-start items-start">
+                        <div className="self-stretch inline-flex justify-start items-center gap-2.5">
+                            <div className="w-4 h-px bg-teal-800" />
+                            <div className="justify-center text-teal-800 text-xs font-normal font-['Geist_Mono'] uppercase leading-5 tracking-widest">CONTRACT EXECUTION &amp; VERSION REVIEW</div>
+                        </div>
+                    </div>
+                    <div className="self-stretch flex flex-col justify-start items-start">
+                        <div className="self-stretch justify-center text-gray-900 text-3xl font-normal font-['Instrument_Serif'] leading-10">“Is this exact agreement version approved for signature<br/>and execution readiness?”</div>
+                    </div>
+                    <div className="self-stretch flex flex-col justify-start items-start gap-1">
+                        <div className="self-stretch flex flex-col justify-start items-start">
+                            <div className="self-stretch justify-center text-zinc-500 text-xs font-semibold font-['Geist_Mono'] uppercase leading-4 tracking-wide">DOWNSTREAM EFFECT</div>
+                        </div>
+                        <div className="justify-center text-gray-600 text-base font-normal   leading-6">Unlocks execution readiness when all required approvals (commercial, legal, compliance)<br/>are satisfied. Contracts retains signature ownership and ensures executed copies map to<br/>the approved hash.</div>
+                    </div>
+                </div>
+                <div className="self-stretch min-h-80 relative bg-stone-300 rounded-2xl inline-flex flex-col justify-center items-start overflow-hidden">
+                    <img className="self-stretch h-80 relative" src="https://placehold.co/533x320" />
+                    <div className="size- max-w-[1256px] px-2 pt-1 pb-[5.05px] left-[12px] top-[280.96px] absolute bg-white/90 rounded-md shadow-[0px_4px_12px_0px_rgba(0,0,0,0.08)] backdrop-blur-xs flex flex-col justify-start items-start overflow-hidden">
+                        <div className="justify-center text-gray-900 text-xs font-normal font-['Geist_Mono'] leading-4">Legal Counsel &amp; Procurement · Document Diff Review</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div className="self-stretch pt-36 pb-28 bg-white border-t border-b border-stone-300 flex flex-col justify-center items-center">
+            <div className="w-full max-w-[1344px] px-8 flex flex-col justify-start items-start gap-12">
+                <div className="self-stretch inline-flex flex-col justify-start items-start">
+                    <div className="self-stretch inline-flex flex-col justify-start items-start gap-4">
+                        <div className="self-stretch pb-2 flex flex-col justify-start items-start">
+                            <div className="self-stretch inline-flex justify-start items-center gap-2.5">
+                                <div className="w-4 h-px bg-teal-800" />
+                                <div className="justify-center text-teal-800 text-xs font-normal font-['Geist_Mono'] uppercase leading-5 tracking-widest">APPROVAL PLAN</div>
+                            </div>
+                        </div>
+                        <div className="self-stretch h-28 relative">
+                            <div className="left-0 top-[-0.73px] absolute justify-center text-gray-900 text-5xl font-semibold   leading-[51.56px]">The resolved route<br/>for </div>
+                            <div className="left-[72.89px] top-[52.04px] absolute justify-center text-gray-900 text-5xl font-normal font-['Instrument_Serif'] leading-[51.56px]">one specific decision.</div>
+                        </div>
+                    </div>
+                    <div className="self-stretch pb-[0.63px] inline-flex flex-col justify-start items-start">
+                        <div className="justify-center text-gray-600 text-base font-normal   leading-6">An Approval Plan is derived from policy rules and<br/>engagement context, then frozen for the request.<br/>Material changes trigger a re-plan.</div>
+                    </div>
+                </div>
+                <div className="self-stretch inline-flex flex-col justify-start items-start">
+                    <div className="self-stretch bg-white rounded-3xl shadow-[0px_40px_70px_-40px_rgba(15,21,27,0.25)] outline outline-1 outline-offset-[-1px] outline-stone-300 inline-flex flex-col justify-start items-start overflow-hidden">
+                        <div className="self-stretch px-6 py-4 bg-stone-100 border-b border-stone-300 inline-flex justify-between items-center">
+                            <div className="size- pr-1 pb-[3.35px] inline-flex flex-col justify-start items-start">
+                                <div className="justify-center"><span class="text-gray-900 text-base font-bold   leading-7">Approval Plan · Plan Version 3</span><span class="text-gray-900 text-base font-bold   leading-7"> </span></div>
+                                <div className="w-96 h-11 relative">
+                                    <div className="left-[251.05px] top-[-1.50px] absolute justify-center text-gray-600 text-xs font-normal   leading-5">Derived from Regulated Advisory</div>
+                                    <div className="left-0 top-[24.84px] absolute justify-center text-gray-600 text-xs font-normal   leading-5">v6 &amp; Spend Control v2</div>
+                                </div>
+                            </div>
+                            <div className="size- px-2 pt-[3px] pb-1 bg-orange-100 rounded-md outline outline-1 outline-offset-[-1px] outline-orange-200 flex justify-start items-center">
+                                <div className="justify-center text-yellow-800 text-xs font-normal font-['Geist_Mono'] leading-4 tracking-tight">In progress · Stage 2 Active</div>
+                            </div>
+                        </div>
+                        <div className="self-stretch p-6 flex flex-col justify-start items-start gap-3">
+                            <div className="self-stretch p-3.5 bg-white rounded-2xl outline outline-1 outline-offset-[-1px] outline-stone-300 inline-flex justify-start items-center gap-3.5">
+                                <div className="size-11 py-3 bg-slate-200 rounded-xl outline outline-1 outline-offset-[-1px] outline-slate-300 inline-flex flex-col justify-start items-center">
+                                    <div className="size-4 relative overflow-hidden">
+                                        <div className="w-2.5 h-1.5 left-[3.33px] top-[5px] absolute outline outline-1 outline-offset-[-0.53px] outline-teal-800" />
+                                    </div>
+                                </div>
+                                <div className="w-[465.28px] pb-0.5 inline-flex flex-col justify-start items-start gap-1">
+                                    <div className="self-stretch flex flex-col justify-start items-start">
+                                        <div className="self-stretch justify-center text-gray-900 text-base font-semibold   leading-6">Stage 1: Procurement Validation</div>
+                                    </div>
+                                    <div className="justify-center text-gray-600 text-xs font-normal   leading-5">Sequential · Procurement approval role · Approved by Sarah Jenkins (10:42 AM)</div>
+                                </div>
+                                <div className="w-20 px-2 pt-[3px] pb-1 bg-slate-200 rounded-md outline outline-1 outline-offset-[-1px] outline-slate-300 flex justify-start items-center">
+                                    <div className="justify-center text-teal-800 text-xs font-normal font-['Geist_Mono'] leading-4 tracking-tight">Completed</div>
+                                </div>
+                            </div>
+                            <div className="self-stretch p-3.5 relative bg-white rounded-2xl outline outline-1 outline-offset-[-1px] outline-gray-900 inline-flex justify-start items-center gap-3.5">
+                                <div className="w-[684.66px] h-28 left-0 top-0 absolute bg-white/0 rounded-2xl shadow-[inset_0px_0px_0px_2px_rgba(20,26,33,1.00)]" />
+                                <div className="size-11 py-3 bg-orange-100 rounded-xl outline outline-1 outline-offset-[-1px] outline-orange-200 inline-flex flex-col justify-center items-center">
+                                    <div className="text-center justify-center text-yellow-800 text-xs font-normal font-['Geist_Mono'] leading-5">02</div>
+                                </div>
+                                <div className="w-96 pb-0.5 inline-flex flex-col justify-start items-start gap-1">
+                                    <div className="self-stretch flex flex-col justify-start items-start">
+                                        <div className="self-stretch justify-center text-gray-900 text-base font-semibold   leading-6">Stage 2: Budget Owner &amp; Legal Review</div>
+                                    </div>
+                                    <div className="justify-center text-gray-600 text-xs font-normal   leading-5">Parallel — all required · Robert Chen approved (11:06 AM); Elena Vance in</div>
+                                    <div className="justify-center text-gray-600 text-xs font-normal   leading-5">review</div>
+                                </div>
+                                <div className="w-32 px-2 pt-[3px] pb-1 bg-orange-100 rounded-md outline outline-1 outline-offset-[-1px] outline-orange-200 flex justify-start items-center">
+                                    <div className="justify-center text-yellow-800 text-xs font-normal font-['Geist_Mono'] leading-4 tracking-tight">1 of 2 Complete</div>
+                                </div>
+                            </div>
+                            <div className="self-stretch p-3.5 bg-white rounded-2xl outline outline-1 outline-offset-[-1px] outline-stone-300 inline-flex justify-start items-center gap-3.5">
+                                <div className="size-11 py-3 rounded-xl outline outline-1 outline-offset-[-1px] outline-stone-300 inline-flex flex-col justify-center items-center">
+                                    <div className="text-center justify-center text-gray-900 text-xs font-normal font-['Geist_Mono'] leading-5">03</div>
+                                </div>
+                                <div className="w-[472.20px] pb-0.5 inline-flex flex-col justify-start items-start gap-1">
+                                    <div className="self-stretch flex flex-col justify-start items-start">
+                                        <div className="self-stretch justify-center text-gray-900 text-base font-semibold   leading-6">Stage 3: Execution Readiness Checkpoint</div>
+                                    </div>
+                                    <div className="justify-center text-gray-600 text-xs font-normal   leading-5">System state checkpoint · Signals Contracts to open signature execution</div>
+                                </div>
+                                <div className="w-20 px-2 pt-[3px] pb-1 bg-white rounded-md outline outline-1 outline-offset-[-1px] outline-stone-300 flex justify-start items-center">
+                                    <div className="justify-center text-gray-600 text-xs font-normal font-['Geist_Mono'] leading-4 tracking-tight">Upcoming</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div className="self-stretch px-6 py-4 bg-stone-100 border-t border-stone-300 inline-flex justify-center items-start gap-4">
+                            <div className="flex-1 inline-flex flex-col justify-start items-start gap-[3.47px]">
+                                <div className="self-stretch flex flex-col justify-start items-start">
+                                    <div className="self-stretch justify-center text-zinc-500 text-xs font-bold   uppercase leading-5">FALLBACK</div>
+                                </div>
+                                <div className="justify-center text-gray-900 text-sm font-normal   leading-5">Authorized delegate where<br/>active</div>
+                            </div>
+                            <div className="flex-1 inline-flex flex-col justify-start items-start gap-[3.47px]">
+                                <div className="self-stretch flex flex-col justify-start items-start">
+                                    <div className="self-stretch justify-center text-zinc-500 text-xs font-bold   uppercase leading-5">ESCALATION</div>
+                                </div>
+                                <div className="justify-center text-gray-900 text-sm font-normal   leading-5">Reminder → escalation contact.<br/>Never auto-approves.</div>
+                            </div>
+                            <div className="flex-1 inline-flex flex-col justify-start items-start gap-[3.47px]">
+                                <div className="self-stretch flex flex-col justify-start items-start">
+                                    <div className="self-stretch justify-center text-zinc-500 text-xs font-bold   uppercase leading-5">REAPPROVAL</div>
+                                </div>
+                                <div className="justify-center text-gray-900 text-sm font-normal   leading-5">Material contract change<br/>invalidates prior approval.</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div className="self-stretch inline-flex flex-col justify-start items-start gap-4">
+                        <div className="self-stretch p-6 bg-neutral-900 rounded-3xl flex flex-col justify-start items-start gap-3.5">
+                            <div className="self-stretch pb-2 flex flex-col justify-start items-start">
+                                <div className="self-stretch inline-flex justify-start items-center gap-2.5">
+                                    <div className="w-4 h-px bg-emerald-200" />
+                                    <div className="justify-center text-emerald-200 text-xs font-normal font-['Geist_Mono'] uppercase leading-5 tracking-widest">STAGE 2 DETAIL</div>
+                                </div>
+                            </div>
+                            <div className="self-stretch flex flex-col justify-start items-start">
+                                <div className="self-stretch justify-center text-white text-xl font-semibold   leading-9">Budget Owner &amp; Legal Review</div>
+                            </div>
+                            <div className="self-stretch inline-flex flex-col justify-start items-start">
+                                <div className="self-stretch px-3 pt-3 pb-8 bg-gray-900 rounded-xl outline outline-1 outline-offset-[-1px] outline-slate-800 inline-flex flex-col justify-start items-start gap-1">
+                                    <div className="self-stretch flex flex-col justify-start items-start">
+                                        <div className="self-stretch justify-center text-gray-400 text-[10px] font-normal font-['Geist_Mono'] uppercase leading-4 tracking-wide">ROUTING MODE</div>
+                                    </div>
+                                    <div className="justify-center text-white text-sm font-normal   leading-5">Parallel · All Required</div>
+                                </div>
+                                <div className="self-stretch p-3 bg-gray-900 rounded-xl outline outline-1 outline-offset-[-1px] outline-slate-800 inline-flex flex-col justify-start items-start gap-[3.46px]">
+                                    <div className="self-stretch flex flex-col justify-start items-start">
+                                        <div className="self-stretch justify-center text-gray-400 text-[10px] font-normal font-['Geist_Mono'] uppercase leading-4 tracking-wide">REQUIRED AUTHORITY</div>
+                                    </div>
+                                    <div className="justify-center text-white text-sm font-normal   leading-5">Cost Center Lead + Corporate<br/>Counsel</div>
+                                </div>
+                                <div className="self-stretch p-3 bg-gray-900 rounded-xl outline outline-1 outline-offset-[-1px] outline-slate-800 inline-flex flex-col justify-start items-start gap-[3.46px]">
+                                    <div className="self-stretch flex flex-col justify-start items-start">
+                                        <div className="self-stretch justify-center text-gray-400 text-[10px] font-normal font-['Geist_Mono'] uppercase leading-4 tracking-wide">COMPLETION RULE</div>
+                                    </div>
+                                    <div className="justify-center text-white text-sm font-normal   leading-5">Both parties must record<br/>positive approval</div>
+                                </div>
+                                <div className="self-stretch px-3 pt-3 pb-8 bg-gray-900 rounded-xl outline outline-1 outline-offset-[-1px] outline-slate-800 inline-flex flex-col justify-start items-start gap-1">
+                                    <div className="self-stretch flex flex-col justify-start items-start">
+                                        <div className="self-stretch justify-center text-gray-400 text-[10px] font-normal font-['Geist_Mono'] uppercase leading-4 tracking-wide">CURRENT STATUS</div>
+                                    </div>
+                                    <div className="justify-center text-white text-sm font-normal   leading-5">1 Approved, 1 Pending</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div className="self-stretch px-5 py-5 bg-white rounded-2xl outline outline-1 outline-offset-[-1px] outline-stone-300 flex flex-col justify-start items-start gap-2">
+                            <div className="self-stretch flex flex-col justify-start items-start">
+                                <div className="self-stretch justify-center text-gray-900 text-sm font-bold   leading-6">Every Approval Plan Records:</div>
+                            </div>
+                            <div className="self-stretch flex flex-col justify-start items-start">

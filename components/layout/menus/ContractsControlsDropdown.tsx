@@ -41,7 +41,7 @@ const contractItems: ContractItem[] = [
   {
     title: "Approval Workflows",
     description: "Route governed decisions to authorised approvers",
-    href: "/contracts-and-controls/engagement-controls",
+    href: "/approval-workflows",
     icon: <ListChecks className="size-4 text-[#334155] group-hover/item:text-[#0B6E69] transition-colors" strokeWidth={1.5} />,
   },
   {

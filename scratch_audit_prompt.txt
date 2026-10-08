@@ -1,0 +1,1765 @@
+<USER_REQUEST>
+implement the audit and reporting page and iamges of this page are attached in public-images-audit-and-reporting and here attached the figma image and code make sure to design same as like that and make only one route file in app folder 
+<div className="w-[1440px] h-[16729px] relative bg-color-grey-95-7">
+    <div className="w-[1440px] h-[15451.56px] left-0 top-[97px] absolute">
+        <div className="w-[1440px] h-[760px] left-0 top-0 absolute bg-color-azure-8 overflow-hidden">
+            <img className="w-[1440px] h-[760px] left-0 top-0 absolute" src="https://placehold.co/1440x760" />
+            <div className="w-[1440px] h-[760px] left-0 top-0 absolute bg-gradient-to-b from-color-azure-8-30% via-color-azure-8-55% via 45% to-color-azure-8-88%" />
+            <div className="w-[1344px] h-[665.86px] left-[48px] top-[59px] absolute">
+                <div className="w-[1280px] h-[577.86px] left-[32px] top-[24px] absolute">
+                    <div className="w-[845.33px] h-[578.27px] left-0 top-[-0.41px] absolute inline-flex flex-col justify-start items-start gap-5">
+                        <div className="self-stretch blur-[0px] inline-flex justify-start items-center">
+                            <div className="justify-center text-color-cyan-73 text-xs font-normal font-['Geist_Mono'] uppercase leading-5 tracking-widest">Contracts &amp; Controls / Audit &amp; Reporting</div>
+                        </div>
+                        <div className="self-stretch h-80 relative blur-[0px]">
+                            <div className="left-0 top-[-0.31px] absolute justify-center text-color-white-solid text-7xl font-['Geist'] leading-[73.38px]">Trace every material<br/>engagement decision</div>
+                            <div className="w-16 left-0 top-[150.25px] absolute justify-center text-color-white-solid text-7xl font-['Geist'] leading-[73.38px]">— </div>
+                            <div className="w-96 left-[79.88px] top-[146.25px] absolute justify-center text-color-cyan-73 text-7xl font-normal font-['Instrument_Serif'] leading-[79.25px]">and keep the</div>
+                            <div className="w-[565.11px] left-0 top-[225.50px] absolute justify-center text-color-cyan-73 text-7xl font-normal font-['Instrument_Serif'] leading-[79.25px]">evidence connected.</div>
+                        </div>
+                        <div className="w-[760.45px] h-20 max-w-[760.47px] relative blur-[0px]">
+                            <div className="left-0 top-[-0.83px] absolute justify-center text-color-white--86% text-lg font-normal font-['Geist'] leading-7">ZoikoRum brings decisions, changes, approvals and governed engagement events into an<br/>inspectable audit trail, then lets authorized teams analyze activity and create controlled<br/>evidence exports without losing source context.</div>
+                        </div>
+                        <div className="self-stretch blur-[0px] inline-flex justify-start items-start gap-2.5 flex-wrap content-start">
+                            <div className="self-stretch min-h-11 px-5 bg-color-white-solid rounded-[10px] flex justify-center items-center gap-2.5">
+                                <div className="text-center justify-center text-color-azure-10-2 text-base font-['Geist'] leading-6">Request Enterprise Demo</div>
+                                <div className="size-4 relative overflow-hidden">
+                                    <div className="w-2.5 h-2 left-[3.33px] top-[4px] absolute outline outline-1 outline-offset-[-0.53px] outline-color-azure-10-2" />
+                                </div>
+                            </div>
+                            <div className="self-stretch min-h-11 px-5 rounded-[10px] outline outline-1 outline-offset-[-1px] outline-color-azure-27-2 flex justify-center items-center">
+                                <div className="text-center justify-center text-color-white-solid text-base font-['Geist'] leading-6">Explore Audit &amp; Reporting</div>
+                            </div>
+                        </div>
+                        <div className="self-stretch blur-[0px] inline-flex justify-start items-start gap-2 flex-wrap content-start">
+                            <div className="w-40 self-stretch min-h-8 relative bg-color-white--12% rounded-[999px] outline outline-1 outline-offset-[-1px] outline-color-white--22% backdrop-blur-xs">
+                                <div className="size-1.5 left-[13px] top-[14px] absolute bg-color-cyan-73 rounded-[3px]" />
+                                <div className="w-28 left-[27px] top-[5.92px] absolute justify-center text-color-white-solid text-xs font-normal font-['Geist'] leading-5">Role-aware access</div>
+                            </div>
+                            <div className="w-44 self-stretch min-h-8 relative bg-color-white--12% rounded-[999px] outline outline-1 outline-offset-[-1px] outline-color-white--22% backdrop-blur-xs">
+                                <div className="size-1.5 left-[13px] top-[14px] absolute bg-color-cyan-73 rounded-[3px]" />
+                                <div className="w-36 left-[27px] top-[5.92px] absolute justify-center text-color-white-solid text-xs font-normal font-['Geist'] leading-5">Source-linked evidence</div>
+                            </div>
+                            <div className="w-32 self-stretch min-h-8 relative bg-color-white--12% rounded-[999px] outline outline-1 outline-offset-[-1px] outline-color-white--22% backdrop-blur-xs">
+                                <div className="size-1.5 left-[13px] top-[14px] absolute bg-color-cyan-73 rounded-[3px]" />
+                                <div className="w-24 left-[27px] top-[5.92px] absolute justify-center text-color-white-solid text-xs font-normal font-['Geist'] leading-5">Defined metrics</div>
+                            </div>
+                            <div className="w-36 self-stretch min-h-8 relative bg-color-white--12% rounded-[999px] outline outline-1 outline-offset-[-1px] outline-color-white--22% backdrop-blur-xs">
+                                <div className="size-1.5 left-[13px] top-[14px] absolute bg-color-cyan-73 rounded-[3px]" />
+                                <div className="w-28 left-[27px] top-[5.92px] absolute justify-center text-color-white-solid text-xs font-normal font-['Geist'] leading-5">Controlled exports</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div className="w-96 h-80 left-[869.33px] top-[99px] absolute">
+                        <div className="w-52 h-80 left-0 top-0 absolute bg-color-orange-82 rounded-2xl outline outline-1 outline-offset-[-1px] outline-color-white--25% blur-[0px] overflow-hidden">
+                            <img className="w-48 h-80 left-[1px] top-[1px] absolute" src="https://placehold.co/198x308" />
+                            <div className="w-48 h-80 left-[1px] top-[1px] absolute bg-color-white--0_2% rounded-2xl shadow-[inset_0px_0px_0px_1px_rgba(20,26,33,0.06)]" />
+                        </div>
+                        <div className="w-52 h-36 left-[210.33px] top-0 absolute bg-color-orange-82 rounded-2xl outline outline-1 outline-offset-[-1px] outline-color-white--25% blur-[0px] overflow-hidden">
+                            <img className="w-48 h-36 left-[1px] top-[1px] absolute" src="https://placehold.co/198x148" />
+                            <div className="w-48 h-36 left-[1px] top-[1px] absolute bg-color-white--0_2% rounded-2xl shadow-[inset_0px_0px_0px_1px_rgba(20,26,33,0.06)]" />
+                        </div>
+                        <div className="w-52 h-36 left-[210.33px] top-[160px] absolute bg-color-orange-82 rounded-2xl outline outline-1 outline-offset-[-1px] outline-color-white--25% blur-[0px] overflow-hidden">
+                            <img className="w-48 h-36 left-[1px] top-[1px] absolute" src="https://placehold.co/198x148" />
+                            <div className="w-48 h-36 left-[1px] top-[1px] absolute bg-color-white--0_2% rounded-2xl shadow-[inset_0px_0px_0px_1px_rgba(20,26,33,0.06)]" />
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div className="w-[1344px] max-w-[1344px] px-8 left-[48px] top-[812px] absolute inline-flex flex-col justify-start items-start gap-14">
+            <div className="self-stretch h-40 inline-flex flex-col justify-start items-start">
+                <div className="self-stretch inline-flex flex-col justify-start items-start gap-5">
+                    <div className="self-stretch inline-flex justify-start items-center gap-2.5">
+                        <div className="w-4 h-px bg-color-cyan-22-2" />
+                        <div className="justify-center text-color-cyan-22-2 text-xs font-normal font-['Geist_Mono'] uppercase leading-5 tracking-widest">Product audit view</div>
+                    </div>
+                    <div className="self-stretch flex flex-col justify-start items-start">
+                        <div className="justify-center text-color-azure-10-2 text-5xl font-['Geist'] leading-[56.16px]">One engagement,</div>
+                        <div className="justify-center text-color-azure-10-2 text-6xl font-normal font-['Instrument_Serif'] leading-[60.65px]">fully inspectable.</div>
+                    </div>
+                </div>
+                <div className="self-stretch inline-flex flex-col justify-start items-start">
+                    <div className="max-w-[656.37px] justify-center text-color-grey-37 text-base font-normal font-['Geist'] leading-6">Search the demo events and select one to see its<br/>actor, authority, object and source.</div>
+                </div>
+            </div>
+            <div className="self-stretch h-[616px] inline-flex flex-col justify-start items-start">
+                <div className="self-stretch inline-flex flex-col justify-start items-start gap-4">
+                    <div className="self-stretch h-80 min-h-80 relative bg-color-orange-82 rounded-3xl overflow-hidden">
+                        <img className="w-96 h-80 left-0 top-0 absolute" src="https://placehold.co/419x340" />
+                        <div className="w-96 h-80 left-0 top-0 absolute bg-color-white--0_2% rounded-3xl shadow-[inset_0px_0px_0px_1px_rgba(20,26,33,0.06)]" />
+                    </div>
+                    <div className="self-stretch h-64 min-h-64 relative bg-color-orange-82 rounded-3xl overflow-hidden">
+                        <img className="w-96 h-64 left-0 top-0 absolute" src="https://placehold.co/419x260" />
+                        <div className="w-96 h-64 left-0 top-0 absolute bg-color-white--0_2% rounded-3xl shadow-[inset_0px_0px_0px_1px_rgba(20,26,33,0.06)]" />
+                    </div>
+                </div>
+                <div className="self-stretch pb-28 bg-color-white-solid rounded-3xl shadow-[0px_70px_120px_-60px_rgba(15,21,27,0.45)] shadow-[0px_1px_2px_0px_rgba(15,21,27,0.05)] outline outline-1 outline-offset-[-1px] outline-color-orange-86-3 inline-flex flex-col justify-start items-start overflow-hidden">
+                    <div className="self-stretch px-4 py-3.5 bg-color-grey-95-7 border-b border-color-orange-86-3 inline-flex justify-start items-center gap-3.5 flex-wrap content-center">
+                        <div className="size- flex justify-start items-start gap-1.5">
+                            <div className="size-2.5 bg-color-orange-79-3 rounded-[5px]" />
+                            <div className="size-2.5 bg-color-orange-79-3 rounded-[5px]" />
+                            <div className="size-2.5 bg-color-orange-79-3 rounded-[5px]" />
+                        </div>
+                        <div className="w-72 h-5 relative">
+                            <div className="w-48 left-0 top-[-1px] absolute justify-center text-color-azure-10-2 text-sm font-['Geist'] leading-5">Engagement: Advisory / 1042</div>
+                            <div className="size- px-1.5 py-0.5 left-[206.92px] top-[0.09px] absolute bg-color-orange-90 rounded-[5px] outline outline-1 outline-offset-[-1px] outline-color-orange-80-2 inline-flex flex-col justify-start items-start">
+                                <div className="justify-center text-color-orange-31 text-[10px] font-['Geist_Mono'] uppercase leading-4 tracking-wide">Demo data</div>
+                            </div>
+                        </div>
+                        <div className="flex-1 min-w-44 pl-64 inline-flex flex-col justify-start items-end">
+                            <div className="size- inline-flex justify-start items-center gap-1.5">
+                                <div className="size- px-2 pt-[3px] pb-1 bg-color-white-solid rounded-md outline outline-1 outline-offset-[-1px] outline-color-orange-86-3 flex justify-start items-center">
+                                    <div className="justify-center text-color-grey-37 text-xs font-normal font-['Geist_Mono'] leading-4 tracking-tight">Material only</div>
+                                </div>
+                                <div className="size- min-h-9 px-3 pt-1.5 pb-2 bg-color-white-solid rounded-lg outline outline-1 outline-offset-[-1px] outline-color-orange-79-3 flex justify-start items-center">
+                                    <div className="justify-center text-color-azure-10-2 text-xs font-['Geist'] leading-5">Export</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div className="self-stretch px-4 py-3.5 border-b border-color-orange-86-3 inline-flex justify-start items-center gap-2.5 flex-wrap content-center">
+                        <div className="flex-1 min-w-56 min-h-11 px-3 bg-color-white-solid rounded-xl outline outline-1 outline-offset-[-1px] outline-color-orange-79-3 flex justify-start items-center gap-2.5">
+                            <div className="size-4 relative overflow-hidden">
+                                <div className="size-2 left-[3px] top-[3px] absolute outline outline-1 outline-offset-[-0.53px] outline-color-grey-45-2" />
+                                <div className="size-[2.80px] left-[10.53px] top-[10.53px] absolute outline outline-1 outline-offset-[-0.53px] outline-color-grey-45-2" />
+                            </div>
+                            <div className="flex-1 h-10 px-0.5 py-3 inline-flex flex-col justify-start items-start overflow-hidden">
+                                <div className="self-stretch flex flex-col justify-start items-start overflow-hidden">
+                                    <div className="self-stretch justify-center text-color-grey-46 text-base font-normal font-['Geist']">Search events… try “contract” or “Budget”</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div className="w-20 h-9 min-h-9 relative bg-color-white-solid rounded-[10px] outline outline-1 outline-offset-[-1px] outline-color-orange-79-3">
+                            <div className="size-4 left-[13px] top-[11px] absolute overflow-hidden">
+                                <div className="size-2.5 left-[2.67px] top-[3.33px] absolute outline outline-1 outline-offset-[-0.53px] outline-color-azure-20" />
+                            </div>
+                            <div className="w-9 left-[35px] top-[7.92px] absolute justify-center text-color-azure-20 text-xs font-normal font-['Geist'] leading-5">Filters</div>
+                        </div>
+                    </div>
+                    <div className="self-stretch h-96 inline-flex flex-col justify-start items-start">
+                        <div className="self-stretch min-h-80 px-2.5 pt-2.5 pb-7 border-r border-color-orange-86-3 inline-flex flex-col justify-start items-start gap-1">
+                            <div className="self-stretch px-2.5 pt-2.5 pb-1 flex flex-col justify-start items-start">
+                                <div className="self-stretch justify-center text-color-grey-45-2 text-xs font-normal font-['Geist_Mono'] uppercase leading-4 tracking-wider">Oct 01 · times in [org timezone]</div>
+                            </div>
+                            <div className="self-stretch min-h-14 px-2.5 py-3 relative bg-color-grey-91-7 rounded-xl inline-flex justify-start items-center gap-2.5">
+                                <div className="w-96 h-16 left-0 top-0 absolute bg-color-white--0_2% rounded-xl shadow-[inset_0px_0px_0px_1px_rgba(185,215,210,1.00)]" />
+                                <div className="w-12 inline-flex flex-col justify-start items-start">
+                                    <div className="justify-center text-color-grey-37 text-xs font-normal font-['Geist_Mono'] leading-5">10:42</div>
+                                </div>
+                                <div className="size- px-1.5 py-1 bg-color-white-solid rounded-md outline outline-1 outline-offset-[-1px] outline-color-orange-79-3 inline-flex flex-col justify-start items-start">
+                                    <div className="justify-center text-color-azure-20 text-[10px] font-normal font-['Geist_Mono'] leading-4 tracking-wide">APPROVAL</div>
+                                </div>
+                                <div className="flex-1 pl-8 pb-0.5 inline-flex flex-col justify-start items-start gap-1">
+                                    <div className="self-stretch flex flex-col justify-start items-start">
+                                        <div className="self-stretch justify-center text-color-azure-10-2 text-sm font-['Geist'] leading-5">Scope v4 approved</div>
+                                    </div>
+                                    <div className="justify-center text-color-grey-37 text-xs font-normal font-['Geist'] leading-5">Legal Approver</div>
+                                </div>
+                            </div>
+                            <div className="self-stretch min-h-14 px-2.5 py-3 rounded-xl inline-flex justify-start items-center gap-2.5">
+                                <div className="w-12 inline-flex flex-col justify-start items-start">
+                                    <div className="justify-center text-color-grey-37 text-xs font-normal font-['Geist_Mono'] leading-5">11:03</div>
+                                </div>
+                                <div className="size- px-1.5 py-1 bg-color-white-solid rounded-md outline outline-1 outline-offset-[-1px] outline-color-orange-79-3 inline-flex flex-col justify-start items-start">
+                                    <div className="justify-center text-color-azure-20 text-[10px] font-normal font-['Geist_Mono'] leading-4 tracking-wide">CONTRACT</div>
+                                </div>
+                                <div className="flex-1 pl-8 pb-0.5 inline-flex flex-col justify-start items-start gap-1">
+                                    <div className="self-stretch flex flex-col justify-start items-start">
+                                        <div className="self-stretch justify-center text-color-azure-10-2 text-sm font-['Geist'] leading-5">Agreement v4 executed</div>
+                                    </div>
+                                    <div className="justify-center text-color-grey-37 text-xs font-normal font-['Geist'] leading-5">Buyer + Firm</div>
+                                </div>
+                            </div>
+                            <div className="self-stretch min-h-14 px-2.5 py-3 rounded-xl inline-flex justify-start items-center gap-2.5">
+                                <div className="w-12 inline-flex flex-col justify-start items-start">
+                                    <div className="justify-center text-color-grey-37 text-xs font-normal font-['Geist_Mono'] leading-5">15:26</div>
+                                </div>
+                                <div className="size- px-1.5 py-1 bg-color-white-solid rounded-md outline outline-1 outline-offset-[-1px] outline-color-orange-79-3 inline-flex flex-col justify-start items-start">
+                                    <div className="justify-center text-color-azure-20 text-[10px] font-normal font-['Geist_Mono'] leading-4 tracking-wide">ACCEPTANCE</div>
+                                </div>
+                                <div className="flex-1 pl-5 pb-0.5 inline-flex flex-col justify-start items-start gap-1">
+                                    <div className="self-stretch flex flex-col justify-start items-start">
+                                        <div className="self-stretch justify-center text-color-azure-10-2 text-sm font-['Geist'] leading-5">Milestone 2 accepted</div>
+                                    </div>
+                                    <div className="justify-center text-color-grey-37 text-xs font-normal font-['Geist'] leading-5">Budget Owner</div>
+                                </div>
+                            </div>
+                            <div className="self-stretch min-h-14 px-2.5 py-3 rounded-xl inline-flex justify-start items-center gap-2.5">
+                                <div className="w-12 inline-flex flex-col justify-start items-start">
+                                    <div className="justify-center text-color-grey-37 text-xs font-normal font-['Geist_Mono'] leading-5">15:27</div>
+                                </div>
+                                <div className="size- px-1.5 py-1 bg-color-white-solid rounded-md outline outline-1 outline-offset-[-1px] outline-color-orange-79-3 inline-flex flex-col justify-start items-start">
+                                    <div className="justify-center text-color-azure-20 text-[10px] font-normal font-['Geist_Mono'] leading-4 tracking-wide">PAYMENT</div>
+                                </div>
+                                <div className="flex-1 pl-10 pb-0.5 inline-flex flex-col justify-start items-start gap-1">
+                                    <div className="self-stretch flex flex-col justify-start items-start">
+                                        <div className="self-stretch justify-center text-color-azure-10-2 text-sm font-['Geist'] leading-5">Release state reference updated</div>
+                                    </div>
+                                    <div className="justify-center text-color-grey-37 text-xs font-normal font-['Geist'] leading-5">System / provider ref</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div className="self-stretch h-96 relative">
+                            <div className="w-80 left-[20px] top-[20px] absolute inline-flex justify-start items-center gap-2 flex-wrap content-center">
+                                <div className="size- px-1.5 py-1 rounded-md outline outline-1 outline-offset-[-1px] outline-color-orange-79-3 inline-flex flex-col justify-start items-start">
+                                    <div className="justify-center text-color-azure-10-2 text-[10px] font-normal font-['Geist_Mono'] leading-4 tracking-wide">APPROVAL</div>
+                                </div>
+                                <div className="size- px-2 pt-[3px] pb-1 bg-color-grey-91-7 rounded-md outline outline-1 outline-offset-[-1px] outline-color-cyan-78 flex justify-start items-center">
+                                    <div className="size- inline-flex flex-col justify-start items-start">
+                                        <div className="justify-center text-color-cyan-22-2 text-xs font-normal font-['Geist_Mono'] leading-4 tracking-tight">Approved</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div className="w-80 left-[20px] top-[59.05px] absolute inline-flex flex-col justify-start items-start">
+                                <div className="justify-center text-color-azure-10-2 text-lg font-['Geist'] leading-7">Scope v4 approved</div>
+                            </div>
+                            <div className="w-80 left-[20px] top-[98.31px] absolute inline-flex flex-col justify-start items-start">
+                                <div className="justify-center text-color-azure-20 text-sm font-normal font-['Geist'] leading-5">The Legal Approver approved Scope v4 under the<br/>legal review role required by Policy Profile P-17.</div>
+                            </div>
+                            <div className="w-80 h-32 left-[20px] top-[154.44px] absolute inline-flex flex-col justify-start items-start">
+                                <div className="self-stretch pt-[1.50px] pb-[2.42px] inline-flex flex-col justify-start items-start">
+                                    <div className="justify-center text-color-grey-45-2 text-xs font-normal font-['Geist_Mono'] uppercase leading-4 tracking-wide">Actor</div>
+                                </div>
+                                <div className="self-stretch pt-[2.50px] pb-[1.42px] inline-flex flex-col justify-start items-start">
+                                    <div className="justify-center text-color-grey-45-2 text-xs font-['Geist_Mono'] uppercase leading-4 tracking-wide">Legal Approver</div>
+                                </div>
+                                <div className="self-stretch pt-[1.50px] pb-6 inline-flex flex-col justify-start items-start">
+                                    <div className="justify-center text-color-grey-45-2 text-xs font-normal font-['Geist_Mono'] uppercase leading-4 tracking-wide">Authority</div>
+                                </div>
+                                <div className="self-stretch pt-[2.50px] pb-[1.42px] inline-flex flex-col justify-start items-start gap-1">
+                                    <div className="justify-center text-color-grey-45-2 text-xs font-['Geist_Mono'] uppercase leading-4 tracking-wide">Legal review role · Policy</div>
+                                    <div className="justify-center text-color-grey-45-2 text-xs font-['Geist_Mono'] uppercase leading-4 tracking-wide">Profile P-17</div>
+                                </div>
+                                <div className="self-stretch pt-[1.50px] pb-[2.42px] inline-flex flex-col justify-start items-start">
+                                    <div className="justify-center text-color-grey-45-2 text-xs font-normal font-['Geist_Mono'] uppercase leading-4 tracking-wide">Object</div>
+                                </div>
+                                <div className="self-stretch pt-[2.50px] pb-[1.42px] inline-flex flex-col justify-start items-start">
+                                    <div className="justify-center text-color-grey-45-2 text-xs font-['Geist_Mono'] uppercase leading-4 tracking-wide">Scope v4 · Engagement 1042</div>
+                                </div>
+                                <div className="self-stretch pt-[1.50px] pb-[2.42px] inline-flex flex-col justify-start items-start">
+                                    <div className="justify-center text-color-grey-45-2 text-xs font-normal font-['Geist_Mono'] uppercase leading-4 tracking-wide">Source</div>
+                                </div>
+                                <div className="self-stretch pt-[2.50px] pb-[1.42px] inline-flex flex-col justify-start items-start">
+                                    <div className="justify-center text-color-grey-45-2 text-xs font-['Geist_Mono'] uppercase leading-4 tracking-wide">Approval Workflows</div>
+                                </div>
+                            </div>
+                            <div className="w-80 min-h-11 py-2.5 left-[20px] top-[295.05px] absolute inline-flex justify-start items-center gap-2">
+                                <div className="justify-center text-color-azure-10-2 text-base font-['Geist'] leading-6">Inspect evidence</div>
+                                <div className="size-4 relative overflow-hidden">
+                                    <div className="w-2.5 h-2 left-[3.33px] top-[4px] absolute outline outline-1 outline-offset-[-0.53px] outline-color-cyan-22-2" />
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div className="w-[1344px] max-w-[1344px] px-8 left-[48px] top-[1771px] absolute inline-flex flex-col justify-start items-start gap-5">
+            <div className="self-stretch h-40 inline-flex flex-col justify-start items-start">
+                <div className="self-stretch inline-flex flex-col justify-start items-start gap-5">
+                    <div className="self-stretch inline-flex justify-start items-center gap-2.5">
+                        <div className="w-4 h-px bg-color-cyan-22-2" />
+                        <div className="justify-center text-color-cyan-22-2 text-xs font-normal font-['Geist_Mono'] uppercase leading-5 tracking-widest">Engagement audit timeline</div>
+                    </div>
+                    <div className="self-stretch h-28 relative">
+                        <div className="w-96 left-0 top-[-0.50px] absolute justify-center text-color-azure-10-2 text-5xl font-['Geist'] leading-[56.16px]">Reconstruct one</div>
+                        <div className="w-80 left-0 top-[58.65px] absolute justify-center text-color-azure-10-2 text-5xl font-['Geist'] leading-[56.16px]">engagement, </div>
+                        <div className="w-72 left-[326.92px] top-[55.65px] absolute justify-center text-color-azure-10-2 text-6xl font-normal font-['Instrument_Serif'] leading-[60.65px]">event by event.</div>
+                    </div>
+                </div>
+                <div className="self-stretch inline-flex flex-col justify-start items-start">
+                    <div className="max-w-[656.37px] justify-center text-color-grey-37 text-base font-normal font-['Geist'] leading-6">Search, filter by event family, reveal operational<br/>events, and open any row for its evidence and lineage.</div>
+                </div>
+            </div>
+            <div className="self-stretch pt-9 bg-color-white-solid rounded-3xl shadow-[0px_60px_90px_-60px_rgba(15,21,27,0.40)] outline outline-1 outline-offset-[-1px] outline-color-orange-86-3 flex flex-col justify-start items-start overflow-hidden">
+                <div className="self-stretch px-5 py-4 bg-color-grey-95-7 border-b border-color-orange-86-3 inline-flex justify-between items-center flex-wrap content-center">
+                    <div className="w-96 h-7 relative">
+                        <div className="w-80 left-0 top-[-0.50px] absolute justify-center text-color-azure-10-2 text-base font-['Geist'] leading-7">Engagement 1042 · Regulatory Advisory </div>
+                        <div className="size- px-1.5 py-[0.50px] left-[332.72px] top-[6px] absolute bg-color-orange-90 rounded-[5px] outline outline-1 outline-offset-[-1px] outline-color-orange-80-2 inline-flex justify-start items-start">
+                            <div className="justify-center text-color-orange-31 text-[10px] font-['Geist_Mono'] uppercase leading-4 tracking-wide">Demo</div>
+                        </div>
+                    </div>
+                    <div className="size- flex justify-start items-center gap-2 flex-wrap content-center">
+                        <div className="size- min-h-11 px-1 py-2.5 flex justify-start items-center gap-2.5">
+                            <div className="w-10 h-6 pl-5 pr-[3px] py-[3px] bg-color-cyan-22-2 rounded-xl inline-flex flex-col justify-start items-start">
+                                <div className="size-4 bg-color-white-solid rounded-lg shadow-[0px_1px_3px_0px_rgba(0,0,0,0.20)]" />
+                            </div>
+                            <div className="text-center justify-center text-color-azure-20 text-sm font-normal font-['Geist'] leading-5">Material only</div>
+                        </div>
+                        <div className="size- min-h-9 px-3 pt-1.5 pb-2 bg-color-azure-10-2 rounded-lg outline outline-1 outline-offset-[-1px] outline-color-azure-10-2 flex justify-start items-center">
+                            <div className="justify-center text-color-white-solid text-xs font-['Geist'] leading-5">Export current view</div>
+                        </div>
+                    </div>
+                </div>
+                <div className="self-stretch px-4 py-3.5 border-b border-color-orange-86-3 inline-flex justify-start items-center gap-2.5 flex-wrap content-center">
+                    <div className="flex-1 min-w-56 min-h-11 px-3 bg-color-white-solid rounded-xl outline outline-1 outline-offset-[-1px] outline-color-orange-79-3 flex justify-start items-center gap-2.5">
+                        <div className="size-4 relative overflow-hidden">
+                            <div className="size-2 left-[3px] top-[3px] absolute outline outline-1 outline-offset-[-0.53px] outline-color-grey-45-2" />
+                            <div className="size-[2.80px] left-[10.53px] top-[10.53px] absolute outline outline-1 outline-offset-[-0.53px] outline-color-grey-45-2" />
+                        </div>
+                        <div className="flex-1 h-10 px-0.5 py-3 inline-flex flex-col justify-start items-start overflow-hidden">
+                            <div className="self-stretch flex flex-col justify-start items-start overflow-hidden">
+                                <div className="self-stretch justify-center text-color-grey-46 text-base font-normal font-['Geist']">Search labels, IDs or actors…</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div className="size- min-h-9 px-3 pt-1.5 pb-2 bg-color-white-solid rounded-[10px] outline outline-1 outline-offset-[-1px] outline-color-orange-79-3 flex justify-start items-center">
+                        <div className="justify-center text-color-azure-20 text-xs font-normal font-['Geist'] leading-5">Actor ▾</div>
+                    </div>
+                    <div className="size- min-h-9 px-3 pt-1.5 pb-2 bg-color-white-solid rounded-[10px] outline outline-1 outline-offset-[-1px] outline-color-orange-79-3 flex justify-start items-center">
+                        <div className="justify-center text-color-azure-20 text-xs font-normal font-['Geist'] leading-5">Object ▾</div>
+                    </div>
+                    <div className="size- min-h-9 px-3 pt-1.5 pb-2 bg-color-white-solid rounded-[10px] outline outline-1 outline-offset-[-1px] outline-color-orange-79-3 flex justify-start items-center">
+                        <div className="justify-center text-color-azure-20 text-xs font-normal font-['Geist'] leading-5">Date ▾</div>
+                    </div>
+                </div>
+                <div className="self-stretch px-5 py-3 border-b border-color-orange-86-3 inline-flex justify-start items-center gap-1.5 flex-wrap content-center">
+                    <div className="size- pr-1 inline-flex flex-col justify-start items-start">
+                        <div className="justify-center text-color-grey-45-2 text-xs font-normal font-['Geist_Mono'] uppercase leading-4 tracking-wide">Family</div>
+                    </div>
+                    <div className="size- min-h-9 px-3 pt-1.5 pb-2 bg-color-azure-10-2 rounded-[999px] outline outline-1 outline-offset-[-1px] outline-color-azure-10-2 inline-flex flex-col justify-center items-center">
+                        <div className="size- inline-flex justify-center items-start">
+                            <div className="text-center justify-center text-color-white-solid text-xs font-normal font-['Geist'] leading-5">All</div>
+                        </div>
+                    </div>
+                    <div className="size- min-h-9 px-3 pt-1.5 pb-2 bg-color-white-solid rounded-[999px] outline outline-1 outline-offset-[-1px] outline-color-orange-79-3 inline-flex flex-col justify-center items-center">
+                        <div className="size- inline-flex justify-center items-start">
+                            <div className="text-center justify-center text-color-azure-20 text-xs font-normal font-['Geist'] leading-5">Approval</div>
+                        </div>
+                    </div>
+                    <div className="size- min-h-9 px-3 pt-1.5 pb-2 bg-color-white-solid rounded-[999px] outline outline-1 outline-offset-[-1px] outline-color-orange-79-3 inline-flex flex-col justify-center items-center">
+                        <div className="size- inline-flex justify-center items-start">
+                            <div className="text-center justify-center text-color-azure-20 text-xs font-normal font-['Geist'] leading-5">Contract</div>
+                        </div>
+                    </div>
+                    <div className="size- min-h-9 px-3 pt-1.5 pb-2 bg-color-white-solid rounded-[999px] outline outline-1 outline-offset-[-1px] outline-color-orange-79-3 inline-flex flex-col justify-center items-center">
+                        <div className="size- inline-flex justify-center items-start">
+                            <div className="text-center justify-center text-color-azure-20 text-xs font-normal font-['Geist'] leading-5">Change</div>
+                        </div>
+                    </div>
+                    <div className="size- min-h-9 px-3 pt-1.5 pb-2 bg-color-white-solid rounded-[999px] outline outline-1 outline-offset-[-1px] outline-color-orange-79-3 inline-flex flex-col justify-center items-center">
+                        <div className="size- inline-flex justify-center items-start">
+                            <div className="text-center justify-center text-color-azure-20 text-xs font-normal font-['Geist'] leading-5">Acceptance</div>
+                        </div>
+                    </div>
+                    <div className="size- min-h-9 px-3 pt-1.5 pb-2 bg-color-white-solid rounded-[999px] outline outline-1 outline-offset-[-1px] outline-color-orange-79-3 inline-flex flex-col justify-center items-center">
+                        <div className="size- inline-flex justify-center items-start">
+                            <div className="text-center justify-center text-color-azure-20 text-xs font-normal font-['Geist'] leading-5">Payment ref</div>
+                        </div>
+                    </div>
+                    <div className="size- min-h-9 px-3 pt-1.5 pb-2 bg-color-white-solid rounded-[999px] outline outline-1 outline-offset-[-1px] outline-color-orange-79-3 inline-flex flex-col justify-center items-center">
+                        <div className="size- inline-flex justify-center items-start">
+                            <div className="text-center justify-center text-color-azure-20 text-xs font-normal font-['Geist'] leading-5">Exception</div>
+                        </div>
+                    </div>
+                    <div className="size- min-h-9 px-3 pt-1.5 pb-2 bg-color-white-solid rounded-[999px] outline outline-1 outline-offset-[-1px] outline-color-orange-79-3 inline-flex flex-col justify-center items-center">
+                        <div className="size- inline-flex justify-center items-start">
+                            <div className="text-center justify-center text-color-azure-20 text-xs font-normal font-['Geist'] leading-5">Administrative</div>
+                        </div>
+                    </div>
+                </div>
+                <div className="self-stretch inline-flex justify-start items-start">
+                    <div className="flex-1 min-h-[460px] px-3 pt-2 pb-72 border-r border-color-orange-86-3 inline-flex flex-col justify-start items-start">
+                        <div className="self-stretch flex flex-col justify-start items-start">
+                            <div className="self-stretch px-2.5 pt-2.5 pb-1 flex flex-col justify-start items-start">
+                                <div className="self-stretch justify-center text-color-grey-45-2 text-xs font-normal font-['Geist_Mono'] uppercase leading-4 tracking-wider">Sep 29</div>
+                            </div>
+                            <div className="self-stretch min-h-14 px-2.5 py-3 rounded-xl inline-flex justify-start items-center gap-2.5">
+                                <div className="w-14 inline-flex flex-col justify-start items-start">
+                                    <div className="justify-center text-color-grey-37 text-xs font-normal font-['Geist_Mono'] leading-5">09:15</div>
+                                </div>
+                                <div className="size- px-1.5 py-1 bg-color-white-solid rounded-md outline outline-1 outline-offset-[-1px] outline-color-orange-79-3 inline-flex flex-col justify-start items-start">
+                                    <div className="justify-center text-color-azure-20 text-[10px] font-normal font-['Geist_Mono'] leading-4 tracking-wide">CHANGE</div>
+                                </div>
+                                <div className="w-[552.22px] pl-16 pb-0.5 inline-flex flex-col justify-start items-start gap-1">
+                                    <div className="self-stretch flex flex-col justify-start items-start">
+                                        <div className="self-stretch justify-center text-color-azure-10-2 text-sm font-['Geist'] leading-5">Change order CO-3 submitted</div>
+                                    </div>
+                                    <div className="justify-center text-color-grey-37 text-xs font-normal font-['Geist'] leading-5">Scope + timeline change · CO-3</div>
+                                </div>
+                                <div className="w-36 h-5 inline-flex flex-col justify-start items-start">
+                                    <div className="self-stretch inline-flex flex-col justify-start items-end">
+                                        <div className="text-right justify-center text-color-grey-37 text-xs font-normal font-['Geist'] leading-5">Requester</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div className="self-stretch flex flex-col justify-start items-start">
+                            <div className="self-stretch px-2.5 pt-2.5 pb-1 flex flex-col justify-start items-start">
+                                <div className="self-stretch justify-center text-color-grey-45-2 text-xs font-normal font-['Geist_Mono'] uppercase leading-4 tracking-wider">Oct 01</div>
+                            </div>
+                            <div className="self-stretch min-h-14 px-2.5 py-3 relative bg-color-grey-91-7 rounded-xl inline-flex justify-start items-center gap-2.5">
+                                <div className="w-[853px] h-16 left-0 top-0 absolute bg-color-white--0_2% rounded-xl shadow-[inset_0px_0px_0px_1px_rgba(185,215,210,1.00)]" />
+                                <div className="w-14 inline-flex flex-col justify-start items-start">
+                                    <div className="justify-center text-color-grey-37 text-xs font-normal font-['Geist_Mono'] leading-5">10:42</div>
+                                </div>
+                                <div className="size- px-1.5 py-1 bg-color-white-solid rounded-md outline outline-1 outline-offset-[-1px] outline-color-orange-79-3 inline-flex flex-col justify-start items-start">
+                                    <div className="justify-center text-color-azure-20 text-[10px] font-normal font-['Geist_Mono'] leading-4 tracking-wide">APPROVAL</div>
+                                </div>
+                                <div className="w-[484.34px] pl-12 pb-0.5 inline-flex flex-col justify-start items-start gap-1">
+                                    <div className="self-stretch flex flex-col justify-start items-start">
+                                        <div className="self-stretch justify-center text-color-azure-10-2 text-sm font-['Geist'] leading-5">Scope v4 approved</div>
+                                    </div>
+                                    <div className="justify-center text-color-grey-37 text-xs font-normal font-['Geist'] leading-5">Policy P-17 · decision DR-882</div>
+                                </div>
+                                <div className="w-48 h-5 inline-flex flex-col justify-start items-start">
+                                    <div className="self-stretch inline-flex flex-col justify-start items-end">
+                                        <div className="text-right justify-center text-color-grey-37 text-xs font-normal font-['Geist'] leading-5">Legal Approver</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div className="self-stretch min-h-14 px-2.5 py-3 rounded-xl inline-flex justify-start items-center gap-2.5">
+                                <div className="w-14 inline-flex flex-col justify-start items-start">
+                                    <div className="justify-center text-color-grey-37 text-xs font-normal font-['Geist_Mono'] leading-5">11:03</div>
+                                </div>
+                                <div className="size- px-1.5 py-1 bg-color-white-solid rounded-md outline outline-1 outline-offset-[-1px] outline-color-orange-79-3 inline-flex flex-col justify-start items-start">
+                                    <div className="justify-center text-color-azure-20 text-[10px] font-normal font-['Geist_Mono'] leading-4 tracking-wide">CONTRACT</div>
+                                </div>
+                                <div className="w-[512.62px] pl-12 pb-0.5 inline-flex flex-col justify-start items-start gap-1">
+                                    <div className="self-stretch flex flex-col justify-start items-start">
+                                        <div className="self-stretch justify-center text-color-azure-10-2 text-sm font-['Geist'] leading-5">Agreement v4 executed</div>
+                                    </div>
+                                    <div className="justify-center text-color-grey-37 text-xs font-normal font-['Geist'] leading-5">Signatures complete</div>
+                                </div>
+                                <div className="w-40 h-5 inline-flex flex-col justify-start items-start">
+                                    <div className="self-stretch inline-flex flex-col justify-start items-end">
+                                        <div className="text-right justify-center text-color-grey-37 text-xs font-normal font-['Geist'] leading-5">Buyer + Firm</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div className="self-stretch min-h-14 px-2.5 py-3 rounded-xl inline-flex justify-start items-center gap-2.5">
+                                <div className="w-14 inline-flex flex-col justify-start items-start">
+                                    <div className="justify-center text-color-grey-37 text-xs font-normal font-['Geist_Mono'] leading-5">15:26</div>
+                                </div>
+                                <div className="size- px-1.5 py-1 bg-color-white-solid rounded-md outline outline-1 outline-offset-[-1px] outline-color-orange-79-3 inline-flex flex-col justify-start items-start">
+                                    <div className="justify-center text-color-azure-20 text-[10px] font-normal font-['Geist_Mono'] leading-4 tracking-wide">ACCEPTANCE</div>
+                                </div>
+                                <div className="w-[478.16px] pl-9 pb-0.5 inline-flex flex-col justify-start items-start gap-1">
+                                    <div className="self-stretch flex flex-col justify-start items-start">
+                                        <div className="self-stretch justify-center text-color-azure-10-2 text-sm font-['Geist'] leading-5">Milestone 2 accepted</div>
+                                    </div>
+                                    <div className="justify-center text-color-grey-37 text-xs font-normal font-['Geist'] leading-5">Acceptance evidence attached</div>
+                                </div>
+                                <div className="w-48 h-5 inline-flex flex-col justify-start items-start">
+                                    <div className="self-stretch inline-flex flex-col justify-start items-end">
+                                        <div className="text-right justify-center text-color-grey-37 text-xs font-normal font-['Geist'] leading-5">Budget Owner</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div className="self-stretch min-h-14 px-2.5 py-3 rounded-xl inline-flex justify-start items-center gap-2.5">
+                                <div className="w-14 inline-flex flex-col justify-start items-start">
+                                    <div className="justify-center text-color-grey-37 text-xs font-normal font-['Geist_Mono'] leading-5">15:27</div>
+                                </div>
+                                <div className="size- px-1.5 py-1 bg-color-white-solid rounded-md outline outline-1 outline-offset-[-1px] outline-color-orange-79-3 inline-flex flex-col justify-start items-start">
+                                    <div className="justify-center text-color-azure-20 text-[10px] font-normal font-['Geist_Mono'] leading-4 tracking-wide">PAYMENT</div>
+                                </div>
+                                <div className="w-96 pl-14 pb-0.5 inline-flex flex-col justify-start items-start gap-1">
+                                    <div className="self-stretch flex flex-col justify-start items-start">
+                                        <div className="self-stretch justify-center text-color-azure-10-2 text-sm font-['Geist'] leading-5">Release state reference updated</div>
+                                    </div>
+                                    <div className="justify-center text-color-grey-37 text-xs font-normal font-['Geist'] leading-5">Source: Payment Protection</div>
+                                </div>
+                                <div className="w-64 h-5 inline-flex flex-col justify-start items-start">
+                                    <div className="self-stretch inline-flex flex-col justify-start items-end">
+                                        <div className="text-right justify-center text-color-grey-37 text-xs font-normal font-['Geist'] leading-5">System / provider ref</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div className="self-stretch flex flex-col justify-start items-start gap-[0px]">
+                            <div className="self-stretch px-2.5 pt-2.5 pb-1 flex flex-col justify-start items-start">
+                                <div className="self-stretch justify-center text-color-grey-45-2 text-xs font-normal font-['Geist_Mono'] uppercase leading-4 tracking-wider">Oct 02</div>
+                            </div>
+                            <div className="self-stretch min-h-14 px-2.5 py-3 rounded-xl inline-flex justify-start items-center gap-2.5">
+                                <div className="w-14 inline-flex flex-col justify-start items-start">
+                                    <div className="justify-center text-color-grey-37 text-xs font-normal font-['Geist_Mono'] leading-5">09:30</div>
+                                </div>
+                                <div className="size- px-1.5 py-1 bg-color-white-solid rounded-md outline outline-1 outline-offset-[-1px] outline-color-orange-79-3 inline-flex flex-col justify-start items-start">
+                                    <div className="justify-center text-color-azure-20 text-[10px] font-normal font-['Geist_Mono'] leading-4 tracking-wide">EXCEPTION</div>
+                                </div>
+                                <div className="w-[531.83px] pl-11 pb-0.5 inline-flex flex-col justify-start items-start gap-1">
+                                    <div className="self-stretch flex flex-col justify-start items-start">
+                                        <div className="self-stretch justify-center text-color-azure-10-2 text-sm font-['Geist'] leading-5">Exception EX-12 requested</div>
+                                    </div>
+                                    <div className="justify-center text-color-grey-37 text-xs font-normal font-['Geist'] leading-5">Jurisdiction requirement</div>
+                                </div>
+                                <div className="w-36 h-5 inline-flex flex-col justify-start items-start">
+                                    <div className="self-stretch inline-flex flex-col justify-start items-end">
+                                        <div className="text-right justify-center text-color-grey-37 text-xs font-normal font-['Geist'] leading-5">Requester</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div className="w-96 p-5 bg-color-grey-98-2 inline-flex flex-col justify-start items-start gap-3">
+                        <div className="self-stretch inline-flex justify-between items-start">
+                            <div className="size- inline-flex flex-col justify-start items-start gap-[3px]">
+                                <div className="self-stretch flex flex-col justify-start items-start">
+                                    <div className="justify-center text-color-azure-10-2 text-lg font-['Geist'] leading-7">Scope v4 approved</div>
+                                </div>
+                                <div className="self-stretch flex flex-col justify-start items-start">
+                                    <div className="justify-center text-color-grey-37 text-xs font-normal font-['Geist_Mono'] leading-4">e3 · Oct 01 10:42 · Approval Workflows</div>
+                                </div>
+                            </div>
+                            <div className="size- px-2 pt-[3px] pb-1 bg-color-grey-91-7 rounded-md outline outline-1 outline-offset-[-1px] outline-color-cyan-78 flex justify-start items-center">
+                                <div className="size- inline-flex flex-col justify-start items-start">
+                                    <div className="justify-center text-color-cyan-22-2 text-xs font-normal font-['Geist_Mono'] leading-4 tracking-tight">Approved</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div className="self-stretch flex flex-col justify-start items-start gap-1.5">
+                            <div className="self-stretch inline-flex justify-start items-center gap-2.5">
+                                <div className="w-4 h-px bg-color-cyan-22-2" />
+                                <div className="justify-center text-color-cyan-22-2 text-xs font-normal font-['Geist_Mono'] uppercase leading-5 tracking-widest">View as state</div>
+                            </div>
+                            <div className="self-stretch h-16 relative">
+                                <div className="size- min-h-8 px-2.5 pt-[5.20px] pb-1.5 left-0 top-0 absolute bg-color-azure-10-2 rounded-lg outline outline-1 outline-offset-[-1px] outline-color-azure-10-2 inline-flex flex-col justify-center items-center">
+                                    <div className="size- inline-flex justify-center items-start">
+                                        <div className="text-center justify-center text-color-white-solid text-xs font-normal font-['Geist'] leading-5">Full access</div>
+                                    </div>
+                                </div>
+                                <div className="size- min-h-8 px-2.5 pt-[5.20px] pb-1.5 left-[89.30px] top-0 absolute bg-color-white-solid rounded-lg outline outline-1 outline-offset-[-1px] outline-color-orange-86-3 inline-flex flex-col justify-center items-center">
+                                    <div className="size- inline-flex justify-center items-start">
+                                        <div className="text-center justify-center text-color-azure-20 text-xs font-normal font-['Geist'] leading-5">Masked field</div>
+                                    </div>
+                                </div>
+                                <div className="size- min-h-8 px-2.5 pt-[5.20px] pb-1.5 left-[187.61px] top-0 absolute bg-color-white-solid rounded-lg outline outline-1 outline-offset-[-1px] outline-color-orange-86-3 inline-flex flex-col justify-center items-center">
+                                    <div className="size- inline-flex justify-center items-start">
+                                        <div className="text-center justify-center text-color-azure-20 text-xs font-normal font-['Geist'] leading-5">Restricted source</div>
+                                    </div>
+                                </div>
+                                <div className="size- min-h-8 px-2.5 pt-[5.20px] pb-1.5 left-0 top-[38px] absolute bg-color-white-solid rounded-lg outline outline-1 outline-offset-[-1px] outline-color-orange-86-3 inline-flex flex-col justify-center items-center">
+                                    <div className="size- inline-flex justify-center items-start">
+                                        <div className="text-center justify-center text-color-azure-20 text-xs font-normal font-['Geist'] leading-5">Partial ingestion</div>
+                                    </div>
+                                </div>
+                                <div className="size- min-h-8 px-2.5 pt-[5.20px] pb-1.5 left-[116.45px] top-[38px] absolute bg-color-white-solid rounded-lg outline outline-1 outline-offset-[-1px] outline-color-orange-86-3 inline-flex flex-col justify-center items-center">
+                                    <div className="size- inline-flex justify-center items-start">
+                                        <div className="text-center justify-center text-color-azure-20 text-xs font-normal font-['Geist'] leading-5">Stale projection</div>
+                                    </div>
+                                </div>
+                                <div className="size- min-h-8 px-2.5 pt-[5.20px] pb-1.5 left-[230.48px] top-[38px] absolute bg-color-white-solid rounded-lg outline outline-1 outline-offset-[-1px] outline-color-orange-86-3 inline-flex flex-col justify-center items-center">
+                                    <div className="size- inline-flex justify-center items-start">
+                                        <div className="text-center justify-center text-color-azure-20 text-xs font-normal font-['Geist'] leading-5">Corrected</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div className="self-stretch px-3 pt-2.5 pb-4 bg-color-white-solid rounded-xl outline outline-1 outline-offset-[-1px] outline-color-orange-86-3 flex flex-col justify-start items-start gap-[3px]">
+                            <div className="self-stretch flex flex-col justify-start items-start">
+                                <div className="self-stretch justify-center text-color-grey-45-2 text-[10px] font-normal font-['Geist_Mono'] uppercase leading-4 tracking-wide">Summary</div>
+                            </div>
+                            <div className="self-stretch flex flex-col justify-start items-start">
+                                <div className="self-stretch justify-center text-color-grey-45-2 text-[10px] font-normal font-['Geist_Mono'] uppercase leading-4 tracking-wide">The Legal Approver approved Scope v4 under the<br/>legal review role required by Policy Profile P-<br/>17.</div>
+                            </div>
+                        </div>
+                        <div className="self-stretch p-3 bg-color-white-solid rounded-xl outline outline-1 outline-offset-[-1px] outline-color-orange-86-3 flex flex-col justify-start items-start gap-[3px]">
+                            <div className="self-stretch flex flex-col justify-start items-start">
+                                <div className="self-stretch justify-center text-color-grey-45-2 text-[10px] font-normal font-['Geist_Mono'] uppercase leading-4 tracking-wide">Actor</div>
+                            </div>
+                            <div className="self-stretch flex flex-col justify-start items-start">
+                                <div className="self-stretch justify-center text-color-grey-45-2 text-[10px] font-normal font-['Geist_Mono'] uppercase leading-4 tracking-wide">Legal Approver</div>
+                            </div>
+                            <div className="justify-center text-color-azure-10-2 text-sm font-normal font-['Geist'] leading-5">· role at event time</div>
+                        </div>
+                        <div className="self-stretch px-3 pt-2.5 pb-4 bg-color-white-solid rounded-xl outline outline-1 outline-offset-[-1px] outline-color-orange-86-3 flex flex-col justify-start items-start gap-[3px]">
+                            <div className="self-stretch flex flex-col justify-start items-start">
+                                <div className="self-stretch justify-center text-color-grey-45-2 text-[10px] font-normal font-['Geist_Mono'] uppercase leading-4 tracking-wide">Object &amp; version</div>
+                            </div>
+                            <div className="self-stretch flex flex-col justify-start items-start">
+                                <div className="self-stretch justify-center text-color-grey-45-2 text-[10px] font-normal font-['Geist_Mono'] uppercase leading-4 tracking-wide">Scope v4 · Engagement 1042</div>
+                            </div>
+                        </div>
+                        <div className="self-stretch px-3 pt-2.5 pb-4 bg-color-white-solid rounded-xl outline outline-1 outline-offset-[-1px] outline-color-orange-86-3 flex flex-col justify-start items-start gap-[3px]">
+                            <div className="self-stretch flex flex-col justify-start items-start">
+                                <div className="self-stretch justify-center text-color-grey-45-2 text-[10px] font-normal font-['Geist_Mono'] uppercase leading-4 tracking-wide">Authority / policy</div>
+                            </div>
+                            <div className="self-stretch flex flex-col justify-start items-start">
+                                <div className="self-stretch justify-center text-color-grey-45-2 text-[10px] font-normal font-['Geist_Mono'] uppercase leading-4 tracking-wide">Legal review role · Policy Profile P-17</div>
+                            </div>
+                        </div>
+                        <div className="self-stretch px-3 pt-2.5 pb-4 bg-color-white-solid rounded-xl outline outline-1 outline-offset-[-1px] outline-color-orange-86-3 flex flex-col justify-start items-start gap-[3px]">
+                            <div className="self-stretch flex flex-col justify-start items-start">
+                                <div className="self-stretch justify-center text-color-grey-45-2 text-[10px] font-normal font-['Geist_Mono'] uppercase leading-4 tracking-wide">Reason / comments</div>
+                            </div>
+                            <div className="self-stretch flex flex-col justify-start items-start">
+                                <div className="self-stretch justify-center text-color-grey-45-2 text-[10px] font-normal font-['Geist_Mono'] uppercase leading-4 tracking-wide">“Liability clause change confirmed.”</div>
+                            </div>
+                        </div>
+                        <div className="self-stretch px-3 pt-2.5 pb-4 bg-color-white-solid rounded-xl outline outline-1 outline-offset-[-1px] outline-color-orange-86-3 flex flex-col justify-start items-start">
+                            <div className="self-stretch pb-[3.40px] flex flex-col justify-start items-start">
+                                <div className="self-stretch justify-center text-color-grey-45-2 text-[10px] font-normal font-['Geist_Mono'] uppercase leading-4 tracking-wide">Lineage</div>
+                            </div>
+                            <div className="justify-center text-color-azure-10-2 text-sm font-normal font-['Geist'] leading-5">Source:</div>
+                            <div className="self-stretch pb-[3.40px] flex flex-col justify-start items-start">
+                                <div className="self-stretch justify-center text-color-grey-45-2 text-[10px] font-normal font-['Geist_Mono'] uppercase leading-4 tracking-wide">Approval Workflows</div>
+                            </div>
+                            <div className="justify-center text-color-azure-10-2 text-sm font-normal font-['Geist'] leading-5">· projection ingested [timestamp] ·</div>
+                            <div className="self-stretch flex flex-col justify-start items-start">
+                                <div className="self-stretch justify-center text-color-grey-45-2 text-[10px] font-normal font-['Geist_Mono'] uppercase leading-4 tracking-wide">Current</div>
+                            </div>
+                        </div>
+                        <div className="self-stretch min-h-10 px-3 pt-2 pb-2.5 bg-color-azure-10-2 rounded-lg outline outline-1 outline-offset-[-1px] outline-color-azure-10-2 inline-flex justify-center items-center">
+                            <div className="text-center justify-center text-color-white-solid text-xs font-['Geist'] leading-5">Open source record</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div className="self-stretch h-20 relative bg-color-grey-91-7 rounded-2xl outline outline-1 outline-offset-[-1px] outline-color-cyan-78">
+                <div className="w-36 h-4 left-[21px] top-[31.62px] absolute">
+                    <div className="w-36 left-0 top-[-1px] absolute justify-center text-color-cyan-22-2 text-xs font-medium font-['Geist_Mono'] uppercase leading-4 tracking-wider">No hidden authority</div>
+                </div>
+                <div className="left-[178.64px] top-[16.25px] absolute justify-center text-color-cyan-15 text-base font-normal font-['Geist'] leading-6">Audit views describe why a decision occurred, but never infer authority from job title or AI. Authority derives from recorded permissions, approval configuration<br/>and policy context.</div>
+            </div>
+        </div>
+        <div className="w-[1440px] px-12 py-28 left-0 top-[3213px] absolute bg-color-white-solid border-t border-b border-color-orange-86-3 inline-flex flex-col justify-start items-start">
+            <div className="w-full max-w-[1344px] px-8 flex flex-col justify-start items-start gap-14">
+                <div className="self-stretch h-40 inline-flex flex-col justify-start items-start">
+                    <div className="self-stretch inline-flex flex-col justify-start items-start gap-5">
+                        <div className="self-stretch inline-flex justify-start items-center gap-2.5">
+                            <div className="w-4 h-px bg-color-cyan-22-2" />
+                            <div className="justify-center text-color-cyan-22-2 text-xs font-normal font-['Geist_Mono'] uppercase leading-5 tracking-widest">Organization reporting workspace</div>
+                        </div>
+                        <div className="self-stretch h-28 relative">
+                            <div className="w-96 left-0 top-[-0.50px] absolute justify-center text-color-azure-10-2 text-5xl font-['Geist'] leading-[56.16px]">Analyze governed</div>
+                            <div className="w-44 left-0 top-[58.66px] absolute justify-center text-color-azure-10-2 text-5xl font-['Geist'] leading-[56.16px]">activity </div>
+                            <div className="w-96 left-[188.42px] top-[55.66px] absolute justify-center text-color-azure-10-2 text-6xl font-normal font-['Instrument_Serif'] leading-[60.65px]">across engagements.</div>
+                        </div>
+                    </div>
+                    <div className="self-stretch pb-[0.63px] inline-flex flex-col justify-start items-start">
+                        <div className="max-w-[656.37px] justify-center text-color-grey-37 text-base font-normal font-['Geist'] leading-6">A read model over authoritative records. It never<br/>creates or changes operational state. Select a metric<br/>to see its definition.</div>
+                    </div>
+                </div>
+                <div className="self-stretch pb-5 bg-color-white-solid rounded-3xl shadow-[0px_60px_90px_-60px_rgba(15,21,27,0.40)] outline outline-1 outline-offset-[-1px] outline-color-orange-86-3 flex flex-col justify-start items-center overflow-hidden">
+                    <div className="self-stretch px-5 py-4 bg-color-grey-95-7 border-b border-color-orange-86-3 inline-flex justify-start items-center gap-2.5 flex-wrap content-center">
+                        <div className="flex-1 min-w-96 pr-96 inline-flex flex-col justify-start items-start">
+                            <div className="size- inline-flex justify-start items-end gap-1.5">
+                                <div className="justify-center text-color-azure-10-2 text-base font-['Geist'] leading-6">Audit &amp; Reporting / Organization view </div>
+                                <div className="size- px-1.5 py-[0.50px] bg-color-orange-90 rounded-[5px] outline outline-1 outline-offset-[-1px] outline-color-orange-80-2 flex justify-start items-start">
+                                    <div className="justify-center text-color-orange-31 text-[10px] font-['Geist_Mono'] uppercase leading-4 tracking-wide">Example UI</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div className="size- min-h-9 px-3 pt-1.5 pb-2 bg-color-white-solid rounded-[10px] outline outline-1 outline-offset-[-1px] outline-color-orange-79-3 flex justify-start items-center">
+                            <div className="justify-center text-color-azure-20 text-xs font-normal font-['Geist'] leading-5">Date: Q3 2026 ▾</div>
+                        </div>
+                        <div className="size- min-h-9 px-3 pt-1.5 pb-2 bg-color-white-solid rounded-[10px] outline outline-1 outline-offset-[-1px] outline-color-orange-79-3 flex justify-start items-center">
+                            <div className="justify-center text-color-azure-20 text-xs font-normal font-['Geist'] leading-5">Program: All ▾</div>
+                        </div>
+                        <div className="size- min-h-9 px-3 pt-1.5 pb-2 bg-color-white-solid rounded-[10px] outline outline-1 outline-offset-[-1px] outline-color-orange-79-3 flex justify-start items-center">
+                            <div className="justify-center text-color-azure-20 text-xs font-normal font-['Geist'] leading-5">Business unit: All ▾</div>
+                        </div>
+                        <div className="size- min-h-9 px-3 pt-1.5 pb-2 bg-color-white-solid rounded-lg outline outline-1 outline-offset-[-1px] outline-color-orange-79-3 flex justify-start items-center">
+                            <div className="justify-center text-color-azure-10-2 text-xs font-['Geist'] leading-5">Save view</div>
+                        </div>
+                    </div>
+                    <div className="self-stretch px-5 py-2.5 border-b border-color-orange-86-3 inline-flex justify-start items-start gap-4 flex-wrap content-start">
+                        <div className="w-56 self-stretch relative">
+                            <div className="w-56 left-0 top-[-1px] absolute justify-center text-color-grey-37 text-xs font-normal font-['Geist_Mono'] leading-4">Data as of: [timestamp, timezone]</div>
+                        </div>
+                        <div className="w-48 self-stretch relative">
+                            <div className="w-48 left-0 top-[-1px] absolute justify-center text-color-grey-37 text-xs font-normal font-['Geist_Mono'] leading-4">Refresh: [mode from registry]</div>
+                        </div>
+                        <div className="w-72 self-stretch relative">
+                            <div className="w-72 left-0 top-[-1px] absolute justify-center text-color-grey-37 text-xs font-normal font-['Geist_Mono'] leading-4">Sources: Contracts · Approvals · Payment refs</div>
+                        </div>
+                    </div>
+                    <div className="self-stretch px-5 py-4 inline-flex justify-start items-start gap-3">
+                        <div className="size- min-w-72 min-h-32 p-4 relative bg-color-white-solid rounded-2xl outline outline-1 outline-offset-[-1px] outline-color-cyan-22-2 inline-flex flex-col justify-start items-start gap-2">
+                            <div className="w-72 h-36 left-0 top-0 absolute bg-color-white--0_2% rounded-2xl shadow-[0px_0px_0px_3px_rgba(10,102,96,0.12)]" />
+                            <div className="self-stretch inline-flex justify-between items-center">
+                                <div className="size- inline-flex flex-col justify-start items-start">
+                                    <div className="justify-center text-color-azure-20 text-sm font-normal font-['Geist'] leading-5">Governed engagements</div>
+                                </div>
+                                <div className="size-4 relative overflow-hidden">
+                                    <div className="size-3 left-[2.33px] top-[2.33px] absolute outline outline-1 outline-offset-[-0.53px] outline-color-cyan-22-2" />
+                                    <div className="w-0 h-1.5 left-[8px] top-[5.33px] absolute outline outline-1 outline-offset-[-0.53px] outline-color-cyan-22-2" />
+                                </div>
+                            </div>
+                            <div className="self-stretch flex flex-col justify-start items-start">
+                                <div className="justify-center text-color-grey-45-2 text-4xl font-medium font-['Geist'] leading-[52.70px]">—</div>
+                            </div>
+                            <div className="self-stretch flex flex-col justify-start items-start">
+                                <div className="justify-center text-color-grey-37 text-xs font-normal font-['Geist_Mono'] leading-4">Reserved · definition pending approval</div>
+                            </div>
+                        </div>
+                        <div className="size- min-w-72 min-h-32 p-4 bg-color-white-solid rounded-2xl outline outline-1 outline-offset-[-1px] outline-color-orange-86-3 inline-flex flex-col justify-start items-start gap-2">
+                            <div className="self-stretch inline-flex justify-between items-center">
+                                <div className="size- inline-flex flex-col justify-start items-start">
+                                    <div className="justify-center text-color-azure-20 text-sm font-normal font-['Geist'] leading-5">Approval decisions</div>
+                                </div>
+                                <div className="size-4 relative overflow-hidden">
+                                    <div className="size-3 left-[2.33px] top-[2.33px] absolute outline outline-1 outline-offset-[-0.53px] outline-color-cyan-22-2" />
+                                    <div className="w-0 h-1.5 left-[8px] top-[5.33px] absolute outline outline-1 outline-offset-[-0.53px] outline-color-cyan-22-2" />
+                                </div>
+                            </div>
+                            <div className="self-stretch flex flex-col justify-start items-start">
+                                <div className="justify-center text-color-grey-45-2 text-4xl font-medium font-['Geist'] leading-[52.70px]">—</div>
+                            </div>
+                            <div className="self-stretch flex flex-col justify-start items-start">
+                                <div className="justify-center text-color-grey-37 text-xs font-normal font-['Geist_Mono'] leading-4">Reserved · definition pending approval</div>
+                            </div>
+                        </div>
+                        <div className="size- min-w-72 min-h-32 p-4 bg-color-white-solid rounded-2xl outline outline-1 outline-offset-[-1px] outline-color-orange-86-3 inline-flex flex-col justify-start items-start gap-2">
+                            <div className="self-stretch inline-flex justify-between items-center">
+                                <div className="size- inline-flex flex-col justify-start items-start">
+                                    <div className="justify-center text-color-azure-20 text-sm font-normal font-['Geist'] leading-5">Material changes</div>
+                                </div>
+                                <div className="size-4 relative overflow-hidden">
+                                    <div className="size-3 left-[2.33px] top-[2.33px] absolute outline outline-1 outline-offset-[-0.53px] outline-color-cyan-22-2" />
+                                    <div className="w-0 h-1.5 left-[8px] top-[5.33px] absolute outline outline-1 outline-offset-[-0.53px] outline-color-cyan-22-2" />
+                                </div>
+                            </div>
+                            <div className="self-stretch flex flex-col justify-start items-start">
+                                <div className="justify-center text-color-grey-45-2 text-4xl font-medium font-['Geist'] leading-[52.70px]">—</div>
+                            </div>
+                            <div className="self-stretch flex flex-col justify-start items-start">
+                                <div className="justify-center text-color-grey-37 text-xs font-normal font-['Geist_Mono'] leading-4">Reserved · definition pending approval</div>
+                            </div>
+                        </div>
+                        <div className="size- min-w-72 min-h-32 p-4 bg-color-white-solid rounded-2xl outline outline-1 outline-offset-[-1px] outline-color-orange-86-3 inline-flex flex-col justify-start items-start gap-2">
+                            <div className="self-stretch inline-flex justify-between items-center">
+                                <div className="size- inline-flex flex-col justify-start items-start">
+                                    <div className="justify-center text-color-azure-20 text-sm font-normal font-['Geist'] leading-5">Exceptions / disputes</div>
+                                </div>
+                                <div className="size-4 relative overflow-hidden">
+                                    <div className="size-3 left-[2.33px] top-[2.33px] absolute outline outline-1 outline-offset-[-0.53px] outline-color-cyan-22-2" />
+                                    <div className="w-0 h-1.5 left-[8px] top-[5.33px] absolute outline outline-1 outline-offset-[-0.53px] outline-color-cyan-22-2" />
+                                </div>
+                            </div>
+                            <div className="self-stretch flex flex-col justify-start items-start">
+                                <div className="justify-center text-color-grey-45-2 text-4xl font-medium font-['Geist'] leading-[52.70px]">—</div>
+                            </div>
+                            <div className="self-stretch flex flex-col justify-start items-start">
+                                <div className="justify-center text-color-grey-37 text-xs font-normal font-['Geist_Mono'] leading-4">Reserved · definition pending approval</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div className="w-[1238px] px-4 pt-3.5 pb-4 bg-color-grey-91-7 rounded-2xl outline outline-1 outline-offset-[-1px] outline-color-cyan-78 inline-flex justify-center items-start gap-3">
+                        <div className="flex-1 pb-[3px] inline-flex flex-col justify-start items-start gap-0.5">
+                            <div className="self-stretch flex flex-col justify-start items-start">
+                                <div className="self-stretch justify-center text-color-cyan-22-2 text-[10px] font-normal font-['Geist_Mono'] uppercase leading-4 tracking-wide">Definition</div>
+                            </div>
+                            <div className="self-stretch pb-[0.75px] flex flex-col justify-start items-start">
+                                <div className="self-stretch justify-center text-color-cyan-22-2 text-[10px] font-normal font-['Geist_Mono'] uppercase leading-4 tracking-wide">Engagements under an active policy profile<br/>during the window.</div>
+                            </div>
+                        </div>
+                        <div className="flex-1 pb-[3px] inline-flex flex-col justify-start items-start gap-0.5">
+                            <div className="self-stretch flex flex-col justify-start items-start">
+                                <div className="self-stretch justify-center text-color-cyan-22-2 text-[10px] font-normal font-['Geist_Mono'] uppercase leading-4 tracking-wide">Population</div>
+                            </div>
+                            <div className="self-stretch pb-[0.75px] flex flex-col justify-start items-start">
+                                <div className="self-stretch justify-center text-color-cyan-22-2 text-[10px] font-normal font-['Geist_Mono'] uppercase leading-4 tracking-wide">Permitted engagements in scope; exclusions<br/>stated.</div>
+                            </div>
+                        </div>
+                        <div className="flex-1 pb-4 inline-flex flex-col justify-start items-start gap-0.5">
+                            <div className="self-stretch flex flex-col justify-start items-start">
+                                <div className="self-stretch justify-center text-color-cyan-22-2 text-[10px] font-normal font-['Geist_Mono'] uppercase leading-4 tracking-wide">Time window</div>
+                            </div>
+                            <div className="self-stretch flex flex-col justify-start items-start">
+                                <div className="self-stretch justify-center text-color-cyan-22-2 text-[10px] font-normal font-['Geist_Mono'] uppercase leading-4 tracking-wide">Report period · event time</div>
+                            </div>
+                        </div>
+                        <div className="flex-1 pb-4 inline-flex flex-col justify-start items-start gap-0.5">
+                            <div className="self-stretch flex flex-col justify-start items-start">
+                                <div className="self-stretch justify-center text-color-cyan-22-2 text-[10px] font-normal font-['Geist_Mono'] uppercase leading-4 tracking-wide">Source domains</div>
+                            </div>
+                            <div className="self-stretch flex flex-col justify-start items-start">
+                                <div className="self-stretch justify-center text-color-cyan-22-2 text-[10px] font-normal font-['Geist_Mono'] uppercase leading-4 tracking-wide">Contracts · Policy Engine</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div className="self-stretch h-72 px-5 py-4 inline-flex flex-col justify-start items-start">
+                        <div className="self-stretch p-4 bg-color-white-solid rounded-2xl outline outline-1 outline-offset-[-1px] outline-color-orange-86-3 inline-flex flex-col justify-start items-start gap-3">
+                            <div className="self-stretch h-5 relative">
+                                <div className="w-44 left-0 top-[-1px] absolute justify-center text-color-azure-10-2 text-sm font-['Geist'] leading-5">Approval activity over time</div>
+                                <div className="size- px-1.5 py-0.5 left-[476.75px] top-[0.09px] absolute bg-color-orange-90 rounded-[5px] outline outline-1 outline-offset-[-1px] outline-color-orange-80-2 inline-flex flex-col justify-start items-start">
+                                    <div className="justify-center text-color-orange-31 text-[10px] font-['Geist_Mono'] uppercase leading-4 tracking-wide">Illustrative shape · no data</div>
+                                </div>
+                            </div>
+                            <div className="self-stretch h-36 px-1 border-b border-color-orange-86-3 inline-flex justify-start items-end gap-2">
+                                <div className="flex-1 h-14 bg-color-grey-91-7 rounded-tl-md rounded-tr-md border-l border-r border-t border-color-cyan-78" />
+                                <div className="flex-1 h-20 bg-color-grey-91-7 rounded-tl-md rounded-tr-md border-l border-r border-t border-color-cyan-78" />
+                                <div className="flex-1 h-16 bg-color-grey-91-7 rounded-tl-md rounded-tr-md border-l border-r border-t border-color-cyan-78" />
+                                <div className="flex-1 h-24 bg-color-grey-91-7 rounded-tl-md rounded-tr-md border-l border-r border-t border-color-cyan-78" />
+                                <div className="flex-1 h-20 bg-color-grey-91-7 rounded-tl-md rounded-tr-md border-l border-r border-t border-color-cyan-78" />
+                                <div className="flex-1 h-28 bg-color-grey-91-7 rounded-tl-md rounded-tr-md border-l border-r border-t border-color-cyan-78" />
+                            </div>
+                            <div className="self-stretch flex flex-col justify-start items-start">
+                                <div className="self-stretch justify-center text-color-grey-37 text-xs font-normal font-['Geist'] leading-5">Every chart has an equivalent accessible table and drills through to the filtered records.</div>
+                            </div>
+                        </div>
+                        <div className="self-stretch px-4 pt-4 pb-14 bg-color-white-solid rounded-2xl outline outline-1 outline-offset-[-1px] outline-color-orange-86-3 inline-flex flex-col justify-start items-start gap-3">
+                            <div className="self-stretch h-5 relative">
+                                <div className="w-40 left-0 top-[-1px] absolute justify-center text-color-azure-10-2 text-sm font-['Geist'] leading-5">Exceptions by category</div>
+                                <div className="size- px-1.5 py-0.5 left-[381.22px] top-[0.09px] absolute bg-color-orange-90 rounded-[5px] outline outline-1 outline-offset-[-1px] outline-color-orange-80-2 inline-flex flex-col justify-start items-start">
+                                    <div className="justify-center text-color-orange-31 text-[10px] font-['Geist_Mono'] uppercase leading-4 tracking-wide">Illustrative</div>
+                                </div>
+                            </div>
+                            <div className="self-stretch flex flex-col justify-start items-start gap-2.5">
+                                <div className="self-stretch inline-flex justify-start items-center gap-11">
+                                    <div className="justify-center text-color-grey-37 text-xs font-normal font-['Geist'] leading-5">Jurisdiction</div>
+                                    <div className="flex-1 h-3 relative bg-color-grey-92-10 rounded-md overflow-hidden">
+                                        <div className="w-64 h-3 left-0 top-0 absolute bg-color-orange-79-3 rounded-md" />
+                                    </div>
+                                </div>
+                                <div className="self-stretch inline-flex justify-start items-center gap-14">
+                                    <div className="justify-center text-color-grey-37 text-xs font-normal font-['Geist'] leading-5">Evidence</div>
+                                    <div className="flex-1 h-3 relative bg-color-grey-92-10 rounded-md overflow-hidden">
+                                        <div className="w-40 h-3 left-0 top-0 absolute bg-color-orange-79-3 rounded-md" />
+                                    </div>
+                                </div>
+                                <div className="self-stretch inline-flex justify-start items-center gap-14">
+                                    <div className="justify-center text-color-grey-37 text-xs font-normal font-['Geist'] leading-5">Authority</div>
+                                    <div className="flex-1 h-3 relative bg-color-grey-92-10 rounded-md overflow-hidden">
+                                        <div className="w-28 h-3 left-0 top-0 absolute bg-color-orange-79-3 rounded-md" />
+                                    </div>
+                                </div>
+                                <div className="self-stretch inline-flex justify-start items-center gap-10">
+                                    <div className="justify-center text-color-grey-37 text-xs font-normal font-['Geist'] leading-5">Commercial</div>
+                                    <div className="flex-1 h-3 relative bg-color-grey-92-10 rounded-md overflow-hidden">
+                                        <div className="w-20 h-3 left-0 top-0 absolute bg-color-orange-79-3 rounded-md" />
+                                    </div>
+                                </div>
+                            </div>
+                            <div className="self-stretch flex flex-col justify-start items-start">
+                                <div className="self-stretch justify-center text-color-grey-37 text-xs font-normal font-['Geist'] leading-5">Explicit counts and states — no composite risk score.</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div className="w-[1238px] rounded-2xl outline outline-1 outline-offset-[-1px] outline-color-orange-86-3 flex flex-col justify-start items-start overflow-hidden">
+                        <div className="self-stretch min-w-[720px] flex flex-col justify-start items-start gap-[0.50px]">
+                            <div className="self-stretch inline-flex justify-center items-start">
+                                <div className="w-64 px-3.5 py-3 bg-color-grey-95-7 border-b border-color-orange-86-3 inline-flex flex-col justify-start items-start">
+                                    <div className="justify-center text-color-grey-45-2 text-xs font-medium font-['Geist_Mono'] uppercase leading-4 tracking-wide">Engagement</div>
+                                </div>
+                                <div className="w-36 px-3.5 py-3 bg-color-grey-95-7 border-b border-color-orange-86-3 inline-flex flex-col justify-start items-start">
+                                    <div className="justify-center text-color-grey-45-2 text-xs font-medium font-['Geist_Mono'] uppercase leading-4 tracking-wide">Status</div>
+                                </div>
+                                <div className="w-28 px-3.5 py-3 bg-color-grey-95-7 border-b border-color-orange-86-3 inline-flex flex-col justify-start items-start">
+                                    <div className="justify-center text-color-grey-45-2 text-xs font-medium font-['Geist_Mono'] uppercase leading-4 tracking-wide">Contract</div>
+                                </div>
+                                <div className="w-28 px-3.5 py-3 bg-color-grey-95-7 border-b border-color-orange-86-3 inline-flex flex-col justify-start items-start">
+                                    <div className="justify-center text-color-grey-45-2 text-xs font-medium font-['Geist_Mono'] uppercase leading-4 tracking-wide">Approvals</div>
+                                </div>
+                                <div className="w-32 px-3.5 py-3 bg-color-grey-95-7 border-b border-color-orange-86-3 inline-flex flex-col justify-start items-start">
+                                    <div className="justify-center text-color-grey-45-2 text-xs font-medium font-['Geist_Mono'] uppercase leading-4 tracking-wide">Changes</div>
+                                </div>
+                                <div className="w-80 px-3.5 py-3 bg-color-grey-95-7 border-b border-color-orange-86-3 inline-flex flex-col justify-start items-start">
+                                    <div className="justify-center text-color-grey-45-2 text-xs font-medium font-['Geist_Mono'] uppercase leading-4 tracking-wide">Evidence</div>
+                                </div>
+                                <div className="w-36 h-10 bg-color-grey-95-7 border-b border-color-orange-86-3" />
+                            </div>
+                            <div className="self-stretch flex flex-col justify-start items-start">
+                                <div className="self-stretch inline-flex justify-center items-start">
+                                    <div className="w-64 px-3.5 py-3.5 border-b border-color-orange-86-3 inline-flex flex-col justify-start items-start">
+                                        <div className="justify-center"><span class="text-color-azure-10-2 text-sm font-semibold font-['Geist'] leading-5">ENG-1042</span><span class="text-color-azure-10-2 text-sm font-normal font-['Geist'] leading-5"> · Regulatory Advisory</span></div>
+                                    </div>
+                                    <div className="w-36 px-3.5 py-3 border-b border-color-orange-86-3 inline-flex flex-col justify-start items-start">
+                                        <div className="size- px-2 pt-[3px] pb-1 bg-color-orange-90 rounded-md outline outline-1 outline-offset-[-1px] outline-color-orange-80-2 inline-flex justify-start items-center">
+                                            <div className="justify-center text-color-orange-31 text-xs font-normal font-['Geist_Mono'] leading-4 tracking-tight">In delivery</div>
+                                        </div>
+                                    </div>
+                                    <div className="w-28 px-3.5 py-3.5 border-b border-color-orange-86-3 inline-flex flex-col justify-start items-start">
+                                        <div className="justify-center text-color-azure-10-2 text-sm font-normal font-['Geist'] leading-5">v4 executed</div>
+                                    </div>
+                                    <div className="w-28 px-3.5 py-3 border-b border-color-orange-86-3 inline-flex flex-col justify-start items-start">
+                                        <div className="size- px-2 pt-[3px] pb-1 bg-color-grey-91-7 rounded-md outline outline-1 outline-offset-[-1px] outline-color-cyan-78 inline-flex justify-start items-center">
+                                            <div className="justify-center text-color-cyan-22-2 text-xs font-normal font-['Geist_Mono'] leading-4 tracking-tight">Complete</div>
+                                        </div>
+                                    </div>
+                                    <div className="w-32 px-3.5 py-3.5 border-b border-color-orange-86-3 inline-flex flex-col justify-start items-start">
+                                        <div className="justify-center text-color-azure-10-2 text-sm font-normal font-['Geist'] leading-5">CO-3 pending</div>
+                                    </div>
+                                    <div className="w-80 px-3.5 py-3 border-b border-color-orange-86-3 inline-flex flex-col justify-start items-start">
+                                        <div className="size- px-2 pt-[3px] pb-1 bg-color-orange-90 rounded-md outline outline-1 outline-offset-[-1px] outline-color-orange-80-2 inline-flex justify-start items-center">
+                                            <div className="justify-center text-color-orange-31 text-xs font-normal font-['Geist_Mono'] leading-4 tracking-tight">Partial · 1 category unavailable</div>
+                                        </div>
+                                    </div>
+                                    <div className="w-36 px-3.5 py-3.5 border-b border-color-orange-86-3 inline-flex flex-col justify-start items-start">
+                                        <div className="justify-center text-color-cyan-22-2 text-sm font-['Geist'] leading-5">Inspect events</div>
+                                    </div>
+                                </div>
+                                <div className="self-stretch inline-flex justify-center items-start">
+                                    <div className="w-64 px-3.5 pt-4 pb-3.5 border-b border-color-orange-86-3 inline-flex flex-col justify-start items-start">
+                                        <div className="justify-center"><span class="text-color-azure-10-2 text-sm font-semibold font-['Geist'] leading-5">ENG-1057</span><span class="text-color-azure-10-2 text-sm font-normal font-['Geist'] leading-5"> · Data Platform Build</span></div>
+                                    </div>
+                                    <div className="w-36 px-3.5 py-3 border-b border-color-orange-86-3 inline-flex flex-col justify-start items-start">
+                                        <div className="size- px-2 pt-[3px] pb-1 bg-color-grey-91-7 rounded-md outline outline-1 outline-offset-[-1px] outline-color-cyan-78 inline-flex justify-start items-center">
+                                            <div className="justify-center text-color-cyan-22-2 text-xs font-normal font-['Geist_Mono'] leading-4 tracking-tight">Complete</div>
+                                        </div>
+                                    </div>
+                                    <div className="w-28 px-3.5 pt-4 pb-3.5 border-b border-color-orange-86-3 inline-flex flex-col justify-start items-start">
+                                        <div className="justify-center text-color-azure-10-2 text-sm font-normal font-['Geist'] leading-5">v2 executed</div>
+                                    </div>
+                                    <div className="w-28 px-3.5 py-3 border-b border-color-orange-86-3 inline-flex flex-col justify-start items-start">
+                                        <div className="size- px-2 pt-[3px] pb-1 bg-color-grey-91-7 rounded-md outline outline-1 outline-offset-[-1px] outline-color-cyan-78 inline-flex justify-start items-center">
+                                            <div className="justify-center text-color-cyan-22-2 text-xs font-normal font-['Geist_Mono'] leading-4 tracking-tight">Complete</div>
+                                        </div>
+                                    </div>
+                                    <div className="w-32 px-3.5 pt-4 pb-3.5 border-b border-color-orange-86-3 inline-flex flex-col justify-start items-start">
+                                        <div className="justify-center text-color-azure-10-2 text-sm font-normal font-['Geist'] leading-5">None</div>
+                                    </div>
+                                    <div className="w-80 px-3.5 py-3 border-b border-color-orange-86-3 inline-flex flex-col justify-start items-start">
+                                        <div className="size- px-2 pt-[3px] pb-1 bg-color-grey-91-7 rounded-md outline outline-1 outline-offset-[-1px] outline-color-cyan-78 inline-flex justify-start items-center">
+                                            <div className="justify-center text-color-cyan-22-2 text-xs font-normal font-['Geist_Mono'] leading-4 tracking-tight">Complete for configured categories</div>
+                                        </div>
+                                    </div>
+                                    <div className="w-36 px-3.5 pt-4 pb-3.5 border-b border-color-orange-86-3 inline-flex flex-col justify-start items-start">
+                                        <div className="justify-center text-color-cyan-22-2 text-sm font-['Geist'] leading-5">Inspect events</div>
+                                    </div>
+                                </div>
+                                <div className="self-stretch inline-flex justify-center items-start">
+                                    <div className="w-64 px-3.5 py-4 inline-flex flex-col justify-start items-start">
+                                        <div className="justify-center"><span class="text-color-azure-10-2 text-sm font-semibold font-['Geist'] leading-5">ENG-1063</span><span class="text-color-azure-10-2 text-sm font-normal font-['Geist'] leading-5"> · Market Entry Study</span></div>
+                                    </div>
+                                    <div className="w-36 px-3.5 py-3 inline-flex flex-col justify-start items-start">
+                                        <div className="size- px-2 pt-[3px] pb-1 bg-color-grey-94-5 rounded-md outline outline-1 outline-offset-[-1px] outline-color-red-84 inline-flex justify-start items-center">
+                                            <div className="justify-center text-color-red-37 text-xs font-normal font-['Geist_Mono'] leading-4 tracking-tight">Blocked</div>
+                                        </div>
+                                    </div>
+                                    <div className="w-28 px-3.5 py-4 inline-flex flex-col justify-start items-start">
+                                        <div className="justify-center text-color-azure-10-2 text-sm font-normal font-['Geist'] leading-5">v1 in review</div>
+                                    </div>
+                                    <div className="w-28 px-3.5 py-3 inline-flex flex-col justify-start items-start">
+                                        <div className="size- px-2 pt-[3px] pb-1 bg-color-orange-90 rounded-md outline outline-1 outline-offset-[-1px] outline-color-orange-80-2 inline-flex justify-start items-center">
+                                            <div className="justify-center text-color-orange-31 text-xs font-normal font-['Geist_Mono'] leading-4 tracking-tight">Pending</div>
+                                        </div>
+                                    </div>
+                                    <div className="w-32 px-3.5 py-4 inline-flex flex-col justify-start items-start">
+                                        <div className="justify-center text-color-azure-10-2 text-sm font-normal font-['Geist'] leading-5">None</div>
+                                    </div>
+                                    <div className="w-80 px-3.5 py-3 inline-flex flex-col justify-start items-start">
+                                        <div className="size- px-2 pt-[3px] pb-1 bg-color-white-solid rounded-md outline outline-1 outline-offset-[-1px] outline-color-orange-86-3 inline-flex justify-start items-center">
+                                            <div className="justify-center text-color-grey-37 text-xs font-normal font-['Geist_Mono'] leading-4 tracking-tight">Not yet generated</div>
+                                        </div>
+                                    </div>
+                                    <div className="w-36 px-3.5 py-4 inline-flex flex-col justify-start items-start">
+                                        <div className="justify-center text-color-cyan-22-2 text-sm font-['Geist'] leading-5">Inspect events</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div className="w-[1344px] max-w-[1344px] px-8 left-[48px] top-[4639px] absolute inline-flex flex-col justify-start items-start gap-6">
+            <div className="w-[736.66px] flex flex-col justify-start items-start gap-5">
+                <div className="self-stretch inline-flex justify-start items-center gap-2.5">
+                    <div className="w-4 h-px bg-color-cyan-22-2" />
+                    <div className="justify-center text-color-cyan-22-2 text-xs font-normal font-['Geist_Mono'] uppercase leading-5 tracking-widest">Report families</div>
+                </div>
+                <div className="self-stretch flex flex-col justify-start items-start">
+                    <div className="justify-center text-color-azure-10-2 text-5xl font-['Geist'] leading-[56.16px]">Start from the decision</div>
+                    <div className="justify-center text-color-azure-10-2 text-6xl font-normal font-['Instrument_Serif'] leading-[60.65px]">you need to make.</div>
+                </div>
+            </div>
+            <div className="self-stretch h-[615px] pt-8 inline-flex flex-col justify-start items-start">
+                <div className="self-stretch h-[583px] flex flex-col justify-start items-start">
+                    <div className="w-96 h-36 min-h-32 relative bg-color-white-solid rounded-2xl outline outline-1 outline-offset-[-1px] outline-color-orange-86-3">
+                        <div className="w-80 pb-[0.56px] left-[19px] top-[18px] absolute inline-flex flex-col justify-start items-start">
+                            <div className="justify-center text-color-grey-37 text-sm font-normal font-['Geist_Mono'] leading-5">01</div>
+                        </div>
+                        <div className="w-80 pt-[3px] pb-[2.56px] left-[19px] top-[46.56px] absolute inline-flex flex-col justify-start items-start">
+                            <div className="justify-center text-color-grey-37 text-sm font-['Geist'] leading-5">Engagement Governance</div>
+                        </div>
+                        <div className="w-80 left-[19px] top-[78.91px] absolute inline-flex flex-col justify-start items-start">
+                            <div className="justify-center text-color-grey-37 text-sm font-normal font-['Geist'] leading-5">What governed work is active, complete, blocked or<br/>under exception?</div>
+                        </div>
+                    </div>
+                    <div className="w-96 h-36 min-h-32 relative bg-color-azure-10-2 rounded-2xl outline outline-1 outline-offset-[-1px] outline-color-azure-10-2">
+                        <div className="w-80 pb-[0.56px] left-[19px] top-[18px] absolute inline-flex flex-col justify-start items-start">
+                            <div className="justify-center text-color-azure-76-2 text-sm font-normal font-['Geist_Mono'] leading-5">02</div>
+                        </div>
+                        <div className="w-80 pt-[3px] pb-[2.56px] left-[19px] top-[46.56px] absolute inline-flex flex-col justify-start items-start">
+                            <div className="justify-center text-color-azure-76-2 text-sm font-['Geist'] leading-5">Approvals &amp; Authority</div>
+                        </div>
+                        <div className="w-80 left-[19px] top-[78.91px] absolute inline-flex flex-col justify-start items-start">
+                            <div className="justify-center text-color-azure-76-2 text-sm font-normal font-['Geist'] leading-5">What decisions were required, who decided, and<br/>where are bottlenecks or returns?</div>
+                        </div>
+                    </div>
+                    <div className="w-96 h-36 min-h-32 relative bg-color-white-solid rounded-2xl outline outline-1 outline-offset-[-1px] outline-color-orange-86-3">
+                        <div className="w-80 pb-[0.56px] left-[19px] top-[18px] absolute inline-flex flex-col justify-start items-start">
+                            <div className="justify-center text-color-grey-37 text-sm font-normal font-['Geist_Mono'] leading-5">03</div>
+                        </div>
+                        <div className="w-80 pt-[3px] pb-[2.56px] left-[19px] top-[46.56px] absolute inline-flex flex-col justify-start items-start">
+                            <div className="justify-center text-color-grey-37 text-sm font-['Geist'] leading-5">Contract &amp; Change</div>
+                        </div>
+                        <div className="w-80 left-[19px] top-[78.91px] absolute inline-flex flex-col justify-start items-start">
+                            <div className="justify-center text-color-grey-37 text-sm font-normal font-['Geist'] leading-5">Which agreement versions, SOW changes and<br/>amendments occurred?</div>
+                        </div>
+                    </div>
+                    <div className="w-96 h-36 min-h-32 relative bg-color-white-solid rounded-2xl outline outline-1 outline-offset-[-1px] outline-color-orange-86-3">
+                        <div className="w-80 pb-[0.56px] left-[19px] top-[18px] absolute inline-flex flex-col justify-start items-start">
+                            <div className="justify-center text-color-grey-37 text-sm font-normal font-['Geist_Mono'] leading-5">04</div>
+                        </div>
+                        <div className="w-80 pt-[3px] pb-[2.56px] left-[19px] top-[46.56px] absolute inline-flex flex-col justify-start items-start">
+                            <div className="justify-center text-color-grey-37 text-sm font-['Geist'] leading-5">Delivery &amp; Acceptance</div>
+                        </div>
+                        <div className="w-80 left-[19px] top-[78.91px] absolute inline-flex flex-col justify-start items-start">
+                            <div className="justify-center text-color-grey-37 text-sm font-normal font-['Geist'] leading-5">How are milestones, deliverables and acceptance<br/>events progressing?</div>
+                        </div>
+                    </div>
+                    <div className="w-96 h-36 min-h-32 relative bg-color-white-solid rounded-2xl outline outline-1 outline-offset-[-1px] outline-color-orange-86-3">
+                        <div className="w-80 pb-[0.56px] left-[19px] top-[18px] absolute inline-flex flex-col justify-start items-start">
+                            <div className="justify-center text-color-grey-37 text-sm font-normal font-['Geist_Mono'] leading-5">05</div>
+                        </div>
+                        <div className="w-80 pt-[3px] pb-[2.56px] left-[19px] top-[46.56px] absolute inline-flex flex-col justify-start items-start">
+                            <div className="justify-center text-color-grey-37 text-sm font-['Geist'] leading-5">Payment-State References</div>
+                        </div>
+                        <div className="w-80 left-[19px] top-[78.91px] absolute inline-flex flex-col justify-start items-start">
+                            <div className="justify-center text-color-grey-37 text-sm font-normal font-['Geist'] leading-5">Which engagement events are associated with<br/>funding, release, hold or refund states?</div>
+                        </div>
+                    </div>
+                    <div className="w-96 h-36 min-h-32 relative bg-color-white-solid rounded-2xl outline outline-1 outline-offset-[-1px] outline-color-orange-86-3">
+                        <div className="w-80 pb-[0.56px] left-[19px] top-[18px] absolute inline-flex flex-col justify-start items-start">
+                            <div className="justify-center text-color-grey-37 text-sm font-normal font-['Geist_Mono'] leading-5">06</div>
+                        </div>
+                        <div className="w-80 pt-[3px] pb-[2.56px] left-[19px] top-[46.56px] absolute inline-flex flex-col justify-start items-start">
+                            <div className="justify-center text-color-grey-37 text-sm font-['Geist'] leading-5">Exceptions &amp; Disputes</div>
+                        </div>
+                        <div className="w-80 left-[19px] top-[78.91px] absolute inline-flex flex-col justify-start items-start">
+                            <div className="justify-center text-color-grey-37 text-sm font-normal font-['Geist'] leading-5">Where were exceptions or disputes raised and how<br/>did state change?</div>
+                        </div>
+                    </div>
+                    <div className="w-96 h-36 min-h-32 relative bg-color-white-solid rounded-2xl outline outline-1 outline-offset-[-1px] outline-color-orange-86-3">
+                        <div className="w-80 pb-[0.56px] left-[19px] top-[18px] absolute inline-flex flex-col justify-start items-start">
+                            <div className="justify-center text-color-grey-37 text-sm font-normal font-['Geist_Mono'] leading-5">07</div>
+                        </div>
+                        <div className="w-80 pt-[3px] pb-[2.56px] left-[19px] top-[46.56px] absolute inline-flex flex-col justify-start items-start">
+                            <div className="justify-center text-color-grey-37 text-sm font-['Geist'] leading-5">Trust / Verification Events</div>
+                        </div>
+                        <div className="w-80 left-[19px] top-[78.91px] absolute inline-flex flex-col justify-start items-start">
+                            <div className="justify-center text-color-grey-37 text-sm font-normal font-['Geist'] leading-5">Which permitted trust-state changes affected<br/>eligibility or records?</div>
+                        </div>
+                    </div>
+                    <div className="w-96 h-36 min-h-32 relative bg-color-white-solid rounded-2xl outline outline-1 outline-offset-[-1px] outline-color-orange-86-3">
+                        <div className="w-80 pb-[0.56px] left-[19px] top-[18px] absolute inline-flex flex-col justify-start items-start">
+                            <div className="justify-center text-color-grey-37 text-sm font-normal font-['Geist_Mono'] leading-5">08</div>
+                        </div>
+                        <div className="w-80 pt-[3px] pb-[2.56px] left-[19px] top-[46.56px] absolute inline-flex flex-col justify-start items-start">
+                            <div className="justify-center text-color-grey-37 text-sm font-['Geist'] leading-5">Portfolio Completion</div>
+                        </div>
+                        <div className="w-80 left-[19px] top-[78.91px] absolute inline-flex flex-col justify-start items-start">
+                            <div className="justify-center text-color-grey-37 text-sm font-normal font-['Geist'] leading-5">What completed engagements left complete or<br/>partial evidence records?</div>
+                        </div>
+                    </div>
+                </div>
+                <div className="self-stretch bg-color-white-solid rounded-3xl outline outline-1 outline-offset-[-1px] outline-color-orange-86-3 inline-flex flex-col justify-start items-start overflow-hidden">
+                    <div className="self-stretch h-52 relative bg-color-orange-82 overflow-hidden">
+                        <div className="w-[517.33px] h-52 left-0 top-0 absolute bg-color-white--0_2% shadow-[inset_0px_0px_0px_1px_rgba(20,26,33,0.06)]" />
+                    </div>
+                    <div className="self-stretch h-80 relative">
+                        <div className="w-[473.33px] left-[22px] top-[21.50px] absolute inline-flex justify-start items-center gap-2.5">
+                            <div className="w-4 h-px bg-color-cyan-22-2" />
+                            <div className="justify-center text-color-cyan-22-2 text-xs font-normal font-['Geist_Mono'] uppercase leading-5 tracking-widest">Report family</div>
+                            <div className="size- inline-flex flex-col justify-start items-start">
+                                <div className="justify-center text-color-cyan-22-2 text-xs font-normal font-['Geist_Mono'] uppercase leading-5 tracking-widest">02</div>
+                            </div>
+                        </div>
+                        <div className="w-[473.33px] left-[22px] top-[52.59px] absolute inline-flex flex-col justify-start items-start">
+                            <div className="justify-center text-color-azure-10-2 text-2xl font-['Geist'] leading-9">Approvals &amp; Authority</div>
+                        </div>
+                        <div className="w-[473.33px] left-[22px] top-[100.57px] absolute inline-flex flex-col justify-start items-start">
+                            <div className="justify-center text-color-azure-10-2 text-xl font-normal font-['Instrument_Serif'] leading-7">“What decisions were required, who decided, and where are<br/>bottlenecks or returns?”</div>
+                        </div>
+                        <div className="w-[473.33px] h-16 left-[22px] top-[170.97px] absolute">
+                            <div className="h-7 px-2 pb-[0.38px] left-0 top-0 absolute bg-color-grey-95-7 rounded-md outline outline-1 outline-offset-[-1px] outline-color-orange-86-3 inline-flex flex-col justify-start items-start">
+                                <div className="size- px-2 py-[2.50px] bg-color-grey-95-7 rounded-md outline outline-1 outline-offset-[-1px] outline-color-orange-86-3 inline-flex justify-start items-start">
+                                    <div className="justify-center text-color-azure-20 text-xs font-normal font-['Geist'] leading-5">Decision type</div>
+                                </div>
+                            </div>
+                            <div className="h-7 px-2 pb-[0.38px] left-[123.61px] top-0 absolute bg-color-grey-95-7 rounded-md outline outline-1 outline-offset-[-1px] outline-color-orange-86-3 inline-flex flex-col justify-start items-start">
+                                <div className="size- px-2 py-[2.50px] bg-color-grey-95-7 rounded-md outline outline-1 outline-offset-[-1px] outline-color-orange-86-3 inline-flex justify-start items-start">
+                                    <div className="justify-center text-color-azure-20 text-xs font-normal font-['Geist'] leading-5">Approver role</div>
+                                </div>
+                            </div>
+                            <div className="h-7 px-2 pb-[0.38px] left-[246.17px] top-0 absolute bg-color-grey-95-7 rounded-md outline outline-1 outline-offset-[-1px] outline-color-orange-86-3 inline-flex flex-col justify-start items-start">
+                                <div className="size- px-2 py-[2.50px] bg-color-grey-95-7 rounded-md outline outline-1 outline-offset-[-1px] outline-color-orange-86-3 inline-flex justify-start items-start">
+                                    <div className="justify-center text-color-azure-20 text-xs font-normal font-['Geist'] leading-5">Outcome</div>
+                                </div>
+                            </div>
+                            <div className="h-7 px-2 pb-[0.38px] left-[344.51px] top-0 absolute bg-color-grey-95-7 rounded-md outline outline-1 outline-offset-[-1px] outline-color-orange-86-3 inline-flex flex-col justify-start items-start">
+                                <div className="size- px-2 py-[2.50px] bg-color-grey-95-7 rounded-md outline outline-1 outline-offset-[-1px] outline-color-orange-86-3 inline-flex justify-start items-start">
+                                    <div className="justify-center text-color-azure-20 text-xs font-normal font-['Geist'] leading-5">Stage</div>
+                                </div>
+                            </div>
+                            <div className="h-7 px-2 pb-[0.38px] left-0 top-[35.37px] absolute bg-color-grey-95-7 rounded-md outline outline-1 outline-offset-[-1px] outline-color-orange-86-3 inline-flex flex-col justify-start items-start">
+                                <div className="size- px-2 py-[2.50px] bg-color-grey-95-7 rounded-md outline outline-1 outline-offset-[-1px] outline-color-orange-86-3 inline-flex justify-start items-start">
+                                    <div className="justify-center text-color-azure-20 text-xs font-normal font-['Geist'] leading-5">Authority</div>
+                                </div>
+                            </div>
+                            <div className="h-7 px-2 pb-[0.38px] left-[98.20px] top-[35.37px] absolute bg-color-grey-95-7 rounded-md outline outline-1 outline-offset-[-1px] outline-color-orange-86-3 inline-flex flex-col justify-start items-start">
+                                <div className="size- px-2 py-[2.50px] bg-color-grey-95-7 rounded-md outline outline-1 outline-offset-[-1px] outline-color-orange-86-3 inline-flex justify-start items-start">
+                                    <div className="justify-center text-color-azure-20 text-xs font-normal font-['Geist'] leading-5">Time</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div className="w-[473.33px] min-h-11 py-2.5 left-[22px] top-[247.72px] absolute inline-flex justify-start items-center gap-2">
+                            <div className="justify-center text-color-azure-10-2 text-base font-['Geist'] leading-6">Open report</div>
+                            <div className="size-4 relative overflow-hidden">
+                                <div className="w-2.5 h-2 left-[3.33px] top-[4px] absolute outline outline-1 outline-offset-[-0.53px] outline-color-cyan-22-2" />
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div className="self-stretch h-14 relative bg-color-azure-8 rounded-2xl">
+                <div className="w-36 h-4 left-[22px] top-[21.37px] absolute">
+                    <div className="w-36 left-0 top-[-1px] absolute justify-center text-color-orange-73 text-xs font-medium font-['Geist_Mono'] uppercase leading-4 tracking-wider">Explainable signals</div>
+                </div>
+                <div className="w-[744.14px] left-[179.64px] top-[17px] absolute justify-center text-color-white-solid text-base font-normal font-['Geist'] leading-6">No single cross-platform risk score. Reports use explicit counts, states, exceptions and evidence dimensions.</div>
+            </div>
+        </div>
+        <div className="w-[1344px] max-w-[1344px] px-8 left-[48px] top-[5635.89px] absolute inline-flex flex-col justify-start items-start gap-5">
+            <div className="self-stretch h-24 inline-flex flex-col justify-start items-start">
+                <div className="self-stretch inline-flex flex-col justify-start items-start gap-5">
+                    <div className="self-stretch inline-flex justify-start items-center gap-2.5">
+                        <div className="w-4 h-px bg-color-cyan-22-2" />
+                        <div className="justify-center text-color-cyan-22-2 text-xs font-normal font-['Geist_Mono'] uppercase leading-5 tracking-widest">Metric definitions &amp; freshness</div>
+                    </div>
+                    <div className="self-stretch h-16 relative">
+                        <div className="w-96 left-0 top-[2.50px] absolute justify-center text-color-azure-10-2 text-5xl font-['Geist'] leading-[56.16px]">A number you can </div>
+                        <div className="w-60 left-[443.27px] top-[-0.50px] absolute justify-center text-color-azure-10-2 text-6xl font-normal font-['Instrument_Serif'] leading-[60.65px]">look inside.</div>
+                    </div>
+                </div>
+                <div className="self-stretch inline-flex flex-col justify-start items-start">
+                    <div className="max-w-[656.37px] justify-center text-color-grey-37 text-base font-normal font-['Geist'] leading-6">A metric isn’t publishable until it has an approved<br/>semantic contract.</div>
+                </div>
+            </div>
+            <div className="self-stretch h-[648px] pt-9 inline-flex flex-col justify-start items-start">
+                <div className="self-stretch inline-flex flex-col justify-start items-start gap-2">
+                    <div className="size- min-h-14 px-4 py-4 bg-color-white-solid rounded-2xl outline outline-1 outline-offset-[-1px] outline-color-orange-86-3 inline-flex justify-start items-center gap-48">
+                        <div className="size- inline-flex flex-col justify-start items-start">
+                            <div className="justify-center text-color-azure-10-2 text-base font-['Geist'] leading-6">Governed engagements</div>
+                        </div>
+                        <div className="size-4 relative overflow-hidden">
+                            <div className="w-2.5 h-2 left-[3.33px] top-[4px] absolute outline outline-1 outline-offset-[-0.53px] outline-color-azure-10-2" />
+                        </div>
+                    </div>
+                    <div className="size- min-h-14 px-4 py-4 relative bg-color-white-solid rounded-2xl outline outline-1 outline-offset-[-1px] outline-color-azure-10-2 inline-flex justify-start items-center gap-56">
+                        <div className="w-96 h-14 left-0 top-0 absolute bg-color-white--0_2% rounded-2xl shadow-[inset_0px_0px_0px_2px_rgba(20,26,33,1.00)]" />
+                        <div className="size- inline-flex flex-col justify-start items-start">
+                            <div className="justify-center text-color-azure-10-2 text-base font-['Geist'] leading-6">Approval decisions</div>
+                        </div>
+                        <div className="size-4 relative overflow-hidden">
+                            <div className="w-2.5 h-2 left-[3.33px] top-[4px] absolute outline outline-1 outline-offset-[-0.53px] outline-color-azure-10-2" />
+                        </div>
+                    </div>
+                    <div className="size- min-h-14 px-4 py-4 bg-color-white-solid rounded-2xl outline outline-1 outline-offset-[-1px] outline-color-orange-86-3 inline-flex justify-start items-center gap-28">
+                        <div className="size- inline-flex flex-col justify-start items-start">
+                            <div className="justify-center text-color-azure-10-2 text-base font-['Geist'] leading-6">Material contract / scope changes</div>
+                        </div>
+                        <div className="size-4 relative overflow-hidden">
+                            <div className="w-2.5 h-2 left-[3.33px] top-[4px] absolute outline outline-1 outline-offset-[-0.53px] outline-color-azure-10-2" />
+                        </div>
+                    </div>
+                    <div className="size- min-h-14 px-4 py-4 bg-color-white-solid rounded-2xl outline outline-1 outline-offset-[-1px] outline-color-orange-86-3 inline-flex justify-start items-center gap-52">
+                        <div className="size- inline-flex flex-col justify-start items-start">
+                            <div className="justify-center text-color-azure-10-2 text-base font-['Geist'] leading-6">Exceptions / disputes</div>
+                        </div>
+                        <div className="size-4 relative overflow-hidden">
+                            <div className="w-2.5 h-2 left-[3.33px] top-[4px] absolute outline outline-1 outline-offset-[-0.53px] outline-color-azure-10-2" />
+                        </div>
+                    </div>
+                    <div className="size- min-h-14 px-4 py-4 bg-color-white-solid rounded-2xl outline outline-1 outline-offset-[-1px] outline-color-orange-86-3 inline-flex justify-start items-center gap-48">
+                        <div className="size- inline-flex flex-col justify-start items-start">
+                            <div className="justify-center text-color-azure-10-2 text-base font-['Geist'] leading-6">Evidence completeness</div>
+                        </div>
+                        <div className="size-4 relative overflow-hidden">
+                            <div className="w-2.5 h-2 left-[3.33px] top-[4px] absolute outline outline-1 outline-offset-[-0.53px] outline-color-azure-10-2" />
+                        </div>
+                    </div>
+                    <div className="size- min-h-14 px-4 py-4 bg-color-white-solid rounded-2xl outline outline-1 outline-offset-[-1px] outline-color-orange-86-3 inline-flex justify-start items-center gap-52">
+                        <div className="size- inline-flex flex-col justify-start items-start">
+                            <div className="justify-center text-color-azure-10-2 text-base font-['Geist'] leading-6">Median approval time</div>
+                        </div>
+                        <div className="size-4 relative overflow-hidden">
+                            <div className="w-2.5 h-2 left-[3.33px] top-[4px] absolute outline outline-1 outline-offset-[-0.53px] outline-color-azure-10-2" />
+                        </div>
+                    </div>
+                    <div className="self-stretch h-56 pt-2 flex flex-col justify-start items-start">
+                        <div className="self-stretch h-56 relative bg-color-orange-82 rounded-2xl overflow-hidden">
+                            <img className="w-96 h-56 left-0 top-0 absolute" src="https://placehold.co/411x220" />
+                            <div className="w-96 h-56 left-0 top-0 absolute bg-color-white--0_2% rounded-2xl shadow-[inset_0px_0px_0px_1px_rgba(20,26,33,0.06)]" />
+                        </div>
+                    </div>
+                </div>
+                <div className="self-stretch bg-color-white-solid rounded-3xl outline outline-1 outline-offset-[-1px] outline-color-orange-86-3 inline-flex flex-col justify-start items-start overflow-hidden">
+                    <div className="self-stretch px-5 py-4 bg-color-grey-95-7 border-b border-color-orange-86-3 inline-flex justify-between items-center flex-wrap content-center">
+                        <div className="size- inline-flex flex-col justify-start items-start gap-[2.91px]">
+                            <div className="justify-center text-color-azure-10-2 text-lg font-['Geist'] leading-7">Approval decisions</div>
+                            <div className="justify-center text-color-grey-37 text-xs font-normal font-['Geist_Mono'] leading-4">metric_key: approval_decisions · semantic v[n]</div>
+                        </div>
+                        <div className="size- px-2 pt-[3px] pb-1 bg-color-orange-90 rounded-md outline outline-1 outline-offset-[-1px] outline-color-orange-80-2 flex justify-start items-center">
+                            <div className="justify-center text-color-orange-31 text-xs font-normal font-['Geist_Mono'] leading-4 tracking-tight">Reserved</div>
+                        </div>
+                    </div>
+                    <div className="self-stretch h-64 inline-flex flex-col justify-start items-start">
+                        <div className="self-stretch px-5 pt-3 pb-4 border-b border-color-orange-86-3 inline-flex flex-col justify-start items-start gap-[3.25px]">
+                            <div className="self-stretch flex flex-col justify-start items-start">
+                                <div className="self-stretch justify-center text-color-grey-45-2 text-[10px] font-normal font-['Geist_Mono'] uppercase leading-4 tracking-wide">Definition</div>
+                            </div>
+                            <div className="self-stretch pb-[0.75px] flex flex-col justify-start items-start">
+                                <div className="self-stretch justify-center text-color-grey-45-2 text-[10px] font-normal font-['Geist_Mono'] uppercase leading-4 tracking-wide">Final decision events on approval<br/>requests.</div>
+                            </div>
+                        </div>
+                        <div className="self-stretch px-5 pt-3 pb-8 border-l border-b border-color-orange-86-3 inline-flex flex-col justify-start items-start gap-[3px]">
+                            <div className="self-stretch flex flex-col justify-start items-start">
+                                <div className="self-stretch justify-center text-color-grey-45-2 text-[10px] font-normal font-['Geist_Mono'] uppercase leading-4 tracking-wide">Population</div>
+                            </div>
+                            <div className="self-stretch flex flex-col justify-start items-start">
+                                <div className="self-stretch justify-center text-color-grey-45-2 text-[10px] font-normal font-['Geist_Mono'] uppercase leading-4 tracking-wide">Decision requests in scope.</div>
+                            </div>
+                        </div>
+                        <div className="self-stretch px-5 pt-3 pb-8 border-l border-b border-color-orange-86-3 inline-flex flex-col justify-start items-start gap-[3px]">
+                            <div className="self-stretch flex flex-col justify-start items-start">
+                                <div className="self-stretch justify-center text-color-grey-45-2 text-[10px] font-normal font-['Geist_Mono'] uppercase leading-4 tracking-wide">Numerator / denominator</div>
+                            </div>
+                            <div className="self-stretch flex flex-col justify-start items-start">
+                                <div className="self-stretch justify-center text-color-grey-45-2 text-[10px] font-normal font-['Geist_Mono'] uppercase leading-4 tracking-wide">Count — no rate</div>
+                            </div>
+                        </div>
+                        <div className="self-stretch px-5 pt-3 pb-3.5 border-b border-color-orange-86-3 inline-flex flex-col justify-start items-start gap-1">
+                            <div className="self-stretch flex flex-col justify-start items-start">
+                                <div className="self-stretch justify-center text-color-grey-45-2 text-[10px] font-normal font-['Geist_Mono'] uppercase leading-4 tracking-wide">Time window</div>
+                            </div>
+                            <div className="justify-center text-color-azure-10-2 text-sm font-normal font-['Geist'] leading-5">Event time vs completion time ·<br/>timezone policy</div>
+                        </div>
+                        <div className="self-stretch px-5 pt-3 pb-10 border-l border-b border-color-orange-86-3 inline-flex flex-col justify-start items-start gap-[3px]">
+                            <div className="self-stretch flex flex-col justify-start items-start">
+                                <div className="self-stretch justify-center text-color-grey-45-2 text-[10px] font-normal font-['Geist_Mono'] uppercase leading-4 tracking-wide">Source domains</div>
+                            </div>
+                            <div className="self-stretch flex flex-col justify-start items-start">
+                                <div className="self-stretch justify-center text-color-grey-45-2 text-[10px] font-normal font-['Geist_Mono'] uppercase leading-4 tracking-wide">Approval Workflows</div>
+                            </div>
+                        </div>
+                        <div className="self-stretch px-5 pt-3 pb-3.5 border-l border-b border-color-orange-86-3 inline-flex flex-col justify-start items-start gap-1">
+                            <div className="self-stretch flex flex-col justify-start items-start">
+                                <div className="self-stretch justify-center text-color-grey-45-2 text-[10px] font-normal font-['Geist_Mono'] uppercase leading-4 tracking-wide">Freshness</div>
+                            </div>
+                            <div className="justify-center text-color-azure-10-2 text-sm font-normal font-['Geist'] leading-5">Refresh mode · expected delay · last<br/>successful update</div>
+                        </div>
+                        <div className="self-stretch px-5 pt-3 pb-10 border-b border-color-orange-86-3 inline-flex flex-col justify-start items-start gap-[3px]">
+                            <div className="self-stretch flex flex-col justify-start items-start">
+                                <div className="self-stretch justify-center text-color-grey-45-2 text-[10px] font-normal font-['Geist_Mono'] uppercase leading-4 tracking-wide">Currency / units</div>
+                            </div>
+                            <div className="self-stretch flex flex-col justify-start items-start">
+                                <div className="self-stretch justify-center text-color-grey-45-2 text-[10px] font-normal font-['Geist_Mono'] uppercase leading-4 tracking-wide">Not applicable</div>
+                            </div>
+                        </div>
+                        <div className="self-stretch px-5 pt-3 pb-3.5 border-l border-b border-color-orange-86-3 inline-flex flex-col justify-start items-start gap-1">
+                            <div className="self-stretch flex flex-col justify-start items-start">
+                                <div className="self-stretch justify-center text-color-grey-45-2 text-[10px] font-normal font-['Geist_Mono'] uppercase leading-4 tracking-wide">Permissions</div>
+                            </div>
+                            <div className="justify-center text-color-azure-10-2 text-sm font-normal font-['Geist'] leading-5">Who may view the metric and drill-<br/>through data</div>
+                        </div>
+                        <div className="self-stretch px-5 pt-3 pb-3.5 border-l border-b border-color-orange-86-3 inline-flex flex-col justify-start items-start gap-1">
+                            <div className="self-stretch flex flex-col justify-start items-start">
+                                <div className="self-stretch justify-center text-color-grey-45-2 text-[10px] font-normal font-['Geist_Mono'] uppercase leading-4 tracking-wide">Owner · change policy</div>
+                            </div>
+                            <div className="justify-center text-color-azure-10-2 text-sm font-normal font-['Geist'] leading-5">Semantic owner; material changes<br/>create a new version</div>
+                        </div>
+                    </div>
+                    <div className="self-stretch px-5 py-4 inline-flex justify-start items-start gap-2.5">
+                        <div className="size- px-1.5 py-0.5 bg-color-orange-90 rounded-[5px] outline outline-1 outline-offset-[-1px] outline-color-orange-80-2 inline-flex flex-col justify-start items-start">
+                            <div className="justify-center text-color-orange-31 text-[10px] font-normal font-['Geist_Mono'] uppercase leading-4 tracking-wide">Public page</div>
+                        </div>
+                        <div className="justify-center text-color-azure-10-2 text-sm font-normal font-['Geist'] leading-5">Example UI labels may appear, but never fabricated counts.</div>
+                    </div>
+                </div>
+            </div>
+            <div className="self-stretch px-5 py-4 bg-color-orange-90 rounded-2xl outline outline-1 outline-offset-[-1px] outline-color-orange-80-2 flex flex-col justify-start items-start">
+                <div className="justify-center"><span class="text-color-orange-16 text-base font-['Geist'] leading-6">Silent semantic drift is release-blocking.</span><span class="text-color-orange-16 text-base font-normal font-['Geist'] leading-6"> Historical reports keep the definition version used at generation, or clearly show that they were recomputed under a new definition.</span></div>
+            </div>
+        </div>
+        <div className="w-[1280px] min-h-96 pt-2 left-[80px] top-[6599.62px] absolute rounded-[32px] inline-flex justify-start items-end overflow-hidden">
+            <div className="w-[1280px] h-96 left-0 top-0 absolute bg-color-orange-82 overflow-hidden">
+                <img className="w-[1280px] h-96 left-0 top-0 absolute" src="https://placehold.co/1280x420" />
+                <div className="w-[1280px] h-96 left-0 top-0 absolute bg-color-white--0_2% shadow-[inset_0px_0px_0px_1px_rgba(20,26,33,0.06)]" />
+            </div>
+            <div className="w-[1280px] h-96 left-0 top-0 absolute bg-gradient-to-r from-color-azure-8-85% via-color-azure-8-45% via 55% to-color-azure-8-15%" />
+            <div className="w-[640px] h-96 max-w-[640px] relative">
+                <div className="w-[544px] left-[48px] top-[47.50px] absolute inline-flex justify-start items-center gap-2.5">
+                    <div className="w-4 h-px bg-color-white--86%" />
+                    <div className="justify-center text-color-white--86% text-base font-normal font-['Geist_Mono'] uppercase leading-7 tracking-widest">Source-linked · Role-aware · Controlled</div>
+                </div>
+                <div className="w-[544px] h-28 left-[48px] top-[90.34px] absolute">
+                    <div className="w-80 left-0 top-[-0.50px] absolute justify-center text-color-white-solid text-5xl font-['Geist'] leading-[56.16px]">Evidence that</div>
+                    <div className="w-32 left-0 top-[58.66px] absolute justify-center text-color-white-solid text-5xl font-['Geist'] leading-[56.16px]">stays </div>
+                    <div className="w-80 left-[140.61px] top-[55.66px] absolute justify-center text-color-cyan-73 text-6xl font-normal font-['Instrument_Serif'] leading-[60.65px]">with its source.</div>
+                </div>
+                <div className="w-[544px] left-[48px] top-[222.48px] absolute inline-flex flex-col justify-start items-start">
+                    <div className="justify-center text-color-white--86% text-base font-normal font-['Geist'] leading-7">Reports and exports are derived from governed records, permission-<br/>checked before anything leaves, and logged as audit events<br/>themselves.</div>
+                </div>
+                <div className="w-[544px] left-[48px] top-[318.17px] absolute inline-flex flex-col justify-start items-start">
+                    <div className="size- min-h-11 px-5 pt-2.5 pb-3 bg-color-white-solid rounded-[10px] inline-flex justify-center items-center">
+                        <div className="text-center justify-center text-color-azure-10-2 text-base font-['Geist'] leading-6">Build an export</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div className="w-[1440px] px-12 py-28 left-0 top-[7139.62px] absolute bg-color-white-solid border-t border-b border-color-orange-86-3 inline-flex flex-col justify-start items-start">
+            <div className="w-full max-w-[1344px] px-8 flex flex-col justify-start items-start gap-7">
+                <div className="self-stretch h-40 inline-flex flex-col justify-start items-start">
+                    <div className="self-stretch inline-flex flex-col justify-start items-start gap-5">
+                        <div className="self-stretch inline-flex justify-start items-center gap-2.5">
+                            <div className="w-4 h-px bg-color-cyan-22-2" />
+                            <div className="justify-center text-color-cyan-22-2 text-xs font-normal font-['Geist_Mono'] uppercase leading-5 tracking-widest">Controlled export builder</div>
+                        </div>
+                        <div className="self-stretch h-28 relative">
+                            <div className="w-[651.12px] left-0 top-[-0.50px] absolute justify-center text-color-azure-10-2 text-5xl font-['Geist'] leading-[56.16px]">Export is a governed action</div>
+                            <div className="w-12 left-0 top-[58.65px] absolute justify-center text-color-azure-10-2 text-5xl font-['Geist'] leading-[56.16px]">— </div>
+                            <div className="w-[602.12px] left-[58.48px] top-[55.65px] absolute justify-center text-color-azure-10-2 text-6xl font-normal font-['Instrument_Serif'] leading-[60.65px]">not a convenience download.</div>
+                        </div>
+                    </div>
+                    <div className="self-stretch pb-[0.63px] inline-flex flex-col justify-start items-start">
+                        <div className="max-w-[656.37px] justify-center text-color-grey-37 text-base font-normal font-['Geist'] leading-6">Try it: choose a scope and categories, state a purpose,<br/>then generate. Restricted categories produce a<br/>partial package.</div>
+                    </div>
+                </div>
+                <div className="self-stretch h-[825.16px] min-h-20 px-2.5 pt-10 pb-3 bg-color-white-solid rounded-xl outline outline-1 outline-offset-[-1px] outline-color-orange-86-3 inline-flex flex-col justify-start items-start">
+                    <div className="self-stretch bg-color-white-solid rounded-3xl shadow-[0px_50px_80px_-50px_rgba(15,21,27,0.35)] outline outline-1 outline-offset-[-1px] outline-color-orange-86-3 inline-flex flex-col justify-start items-start overflow-hidden">
+                        <div className="self-stretch px-5 py-4 bg-color-grey-95-7 border-b border-color-orange-86-3 inline-flex justify-between items-center flex-wrap content-center">
+                            <div className="size- inline-flex flex-col justify-start items-start">
+                                <div className="justify-center text-color-azure-10-2 text-base font-['Geist'] leading-5">Create evidence export</div>
+                            </div>
+                            <div className="size- px-1.5 py-0.5 bg-color-orange-90 rounded-[5px] outline outline-1 outline-offset-[-1px] outline-color-orange-80-2 inline-flex flex-col justify-start items-start">
+                                <div className="justify-center text-color-orange-31 text-[10px] font-normal font-['Geist_Mono'] uppercase leading-4 tracking-wide">Demo</div>
+                            </div>
+                        </div>
+                        <div className="self-stretch px-5 pb-4 relative flex flex-col justify-start items-start gap-4">
+                            <div className="w-[721.83px] h-28 left-0 top-[10px] absolute border-b border-color-orange-86-3" />
+                            <div className="w-10 pb-2 flex flex-col justify-start items-start">
+                                <div className="self-stretch flex flex-col justify-start items-start">
+                                    <div className="self-stretch justify-center text-color-azure-10-2 text-sm font-semibold font-['Geist'] leading-5">Scope</div>
+                                </div>
+                            </div>
+                            <div className="self-stretch inline-flex justify-start items-start gap-2 flex-wrap content-start">
+                                <div className="self-stretch min-h-10 px-3 bg-color-grey-91-7 rounded-[10px] outline outline-1 outline-offset-[-1px] outline-color-cyan-22-2 flex justify-start items-center gap-2">
+                                    <div className="size-4 px-[3.20px] bg-color-white-solid rounded-[50px] outline outline-1 outline-offset-[-1px] outline-color-cyan-22-2 inline-flex flex-col justify-center items-start">
+                                        <div className="size-2.5 bg-color-cyan-22-2 rounded-[50px]" />
+                                    </div>
+                                    <div className="size- inline-flex flex-col justify-start items-start">
+                                        <div className="justify-center text-color-cyan-15 text-sm font-normal font-['Geist'] leading-5">Current engagement</div>
+                                    </div>
+                                </div>
+                                <div className="self-stretch min-h-10 px-3 bg-color-white-solid rounded-[10px] outline outline-1 outline-offset-[-1px] outline-color-orange-79-3 flex justify-start items-center gap-2">
+                                    <div className="size-4 bg-color-white-solid rounded-[50px] border border-color-grey-46-2" />
+                                    <div className="size- inline-flex flex-col justify-start items-start">
+                                        <div className="justify-center text-color-azure-10-2 text-sm font-normal font-['Geist'] leading-5">Current report</div>
+                                    </div>
+                                </div>
+                                <div className="self-stretch min-h-10 px-3 bg-color-white-solid rounded-[10px] outline outline-1 outline-offset-[-1px] outline-color-orange-79-3 flex justify-start items-center gap-2">
+                                    <div className="size-4 bg-color-white-solid rounded-[50px] border border-color-grey-46-2" />
+                                    <div className="size- inline-flex flex-col justify-start items-start">
+                                        <div className="justify-center text-color-azure-10-2 text-sm font-normal font-['Geist'] leading-5">Selected engagements</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div className="self-stretch px-5 pb-4 relative flex flex-col justify-start items-start gap-4">
+                            <div className="w-[721.83px] h-36 left-0 top-[10px] absolute border-b border-color-orange-86-3" />
+                            <div className="w-16 pb-2 flex flex-col justify-start items-start">
+                                <div className="self-stretch flex flex-col justify-start items-start">
+                                    <div className="self-stretch justify-center text-color-azure-10-2 text-sm font-semibold font-['Geist'] leading-5">Date range</div>
+                                </div>
+                            </div>
+                            <div className="self-stretch inline-flex justify-start items-center gap-2.5 flex-wrap content-center">
+                                <div className="size- min-w-40 inline-flex flex-col justify-start items-start gap-1">
+                                    <div className="justify-center text-color-grey-37 text-xs font-normal font-['Geist'] leading-5">From</div>
+                                    <div className="self-stretch min-h-10 px-3 py-2 bg-color-white-solid rounded-[10px] outline outline-1 outline-offset-[-1px] outline-color-orange-79-3 flex flex-col justify-start items-start overflow-hidden">
+                                        <div className="self-stretch inline-flex justify-start items-center">
+                                            <div className="flex-1 inline-flex flex-col justify-start items-start overflow-hidden">
+                                                <div className="size- p-px inline-flex justify-start items-start gap-px">
+                                                    <div className="justify-center text-color-grey-37 text-sm font-normal font-['Geist'] leading-5">07</div>
+                                                    <div className="justify-center text-color-grey-37 text-sm font-normal font-['Geist'] leading-5">/</div>
+                                                    <div className="justify-center text-color-grey-37 text-sm font-normal font-['Geist'] leading-5">01</div>
+                                                    <div className="justify-center text-color-grey-37 text-sm font-normal font-['Geist'] leading-5">/</div>
+                                                    <div className="justify-center text-color-grey-37 text-sm font-normal font-['Geist'] leading-5">2026</div>
+                                                </div>
+                                            </div>
+                                            <div className="size-4 p-0.5 inline-flex flex-col justify-start items-start overflow-hidden">
+                                                <div className="size-3.5 relative overflow-hidden">
+                                                    <div className="w-2.5 h-3 left-[1.53px] top-[0.55px] absolute bg-color-black-solid" />
+                                                    <div className="size-3.5 left-[0.44px] top-0 absolute" />
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div className="size- min-w-40 inline-flex flex-col justify-start items-start gap-1">
+                                    <div className="justify-center text-color-grey-37 text-xs font-normal font-['Geist'] leading-5">To</div>
+                                    <div className="self-stretch min-h-10 px-3 py-2 bg-color-white-solid rounded-[10px] outline outline-1 outline-offset-[-1px] outline-color-orange-79-3 flex flex-col justify-start items-start overflow-hidden">
+                                        <div className="self-stretch inline-flex justify-start items-center">
+                                            <div className="flex-1 inline-flex flex-col justify-start items-start overflow-hidden">
+                                                <div className="size- p-px inline-flex justify-start items-start gap-px">
+                                                    <div className="justify-center text-color-grey-37 text-sm font-normal font-['Geist'] leading-5">09</div>
+                                                    <div className="justify-center text-color-grey-37 text-sm font-normal font-['Geist'] leading-5">/</div>
+                                                    <div className="justify-center text-color-grey-37 text-sm font-normal font-['Geist'] leading-5">30</div>
+                                                    <div className="justify-center text-color-grey-37 text-sm font-normal font-['Geist'] leading-5">/</div>
+                                                    <div className="justify-center text-color-grey-37 text-sm font-normal font-['Geist'] leading-5">2026</div>
+                                                </div>
+                                            </div>
+                                            <div className="size-4 p-0.5 inline-flex flex-col justify-start items-start overflow-hidden">
+                                                <div className="size-3.5 relative overflow-hidden">
+                                                    <div className="w-2.5 h-3 left-[1.53px] top-[0.55px] absolute bg-color-black-solid" />
+                                                    <div className="size-3.5 left-[0.44px] top-0 absolute" />
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div className="size- inline-flex flex-col justify-start items-start">
+                                    <div className="justify-center text-color-grey-37 text-xs font-normal font-['Geist'] leading-5">Timezone: [org timezone]</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div className="self-stretch px-5 pb-4 relative flex flex-col justify-start items-start gap-4">
+                            <div className="w-[721.83px] h-40 left-0 top-[10px] absolute border-b border-color-orange-86-3" />
+                            <div className="w-40 pb-2 flex flex-col justify-start items-start">
+                                <div className="self-stretch flex flex-col justify-start items-start">
+                                    <div className="self-stretch justify-center text-color-azure-10-2 text-sm font-semibold font-['Geist'] leading-5">Include record categories</div>
+                                </div>
+                            </div>
+                            <div className="self-stretch h-24 inline-flex flex-col justify-start items-start">
+                                <div className="self-stretch h-10 min-h-10 px-3 bg-color-grey-91-7 rounded-[10px] outline outline-1 outline-offset-[-1px] outline-color-cyan-22-2 inline-flex justify-start items-center gap-2">
+                                    <div className="size-4 bg-color-cyan-22-2 rounded-xs" />
+                                    <div className="size- inline-flex flex-col justify-start items-start">
+                                        <div className="justify-center text-color-cyan-15 text-sm font-normal font-['Geist'] leading-5">Decisions</div>
+                                    </div>
+                                </div>
+                                <div className="self-stretch h-10 min-h-10 px-3 bg-color-grey-91-7 rounded-[10px] outline outline-1 outline-offset-[-1px] outline-color-cyan-22-2 inline-flex justify-start items-center gap-2">
+                                    <div className="size-4 bg-color-cyan-22-2 rounded-xs" />
+                                    <div className="size- inline-flex flex-col justify-start items-start">
+                                        <div className="justify-center text-color-cyan-15 text-sm font-normal font-['Geist'] leading-5">Contracts</div>
+                                    </div>
+                                </div>
+                                <div className="self-stretch h-10 min-h-10 px-3 bg-color-grey-91-7 rounded-[10px] outline outline-1 outline-offset-[-1px] outline-color-cyan-22-2 inline-flex justify-start items-center gap-2">
+                                    <div className="size-4 bg-color-cyan-22-2 rounded-xs" />
+                                    <div className="size- inline-flex flex-col justify-start items-start">
+                                        <div className="justify-center text-color-cyan-15 text-sm font-normal font-['Geist'] leading-5">Changes</div>
+                                    </div>
+                                </div>
+                                <div className="self-stretch h-10 min-h-10 px-3 bg-color-white-solid rounded-[10px] outline outline-1 outline-offset-[-1px] outline-color-orange-79-3 inline-flex justify-start items-center gap-2">
+                                    <div className="size-4 bg-color-white-solid rounded-xs border border-color-grey-46-2" />
+                                    <div className="size- inline-flex flex-col justify-start items-start">
+                                        <div className="justify-center text-color-azure-10-2 text-sm font-normal font-['Geist'] leading-5">Payment refs</div>
+                                    </div>
+                                </div>
+                                <div className="self-stretch h-11 min-h-10 relative bg-color-white-solid rounded-[10px] outline outline-1 outline-offset-[-1px] outline-color-orange-79-3">
+                                    <div className="size-3 left-[13px] top-[13.92px] absolute bg-color-white-solid rounded-xs border border-color-grey-46-2" />
+                                    <div className="size- left-[34px] top-[11.46px] absolute inline-flex flex-col justify-start items-start">
+                                        <div className="justify-center text-color-azure-10-2 text-sm font-normal font-['Geist'] leading-5">Disputes</div>
+                                    </div>
+                                    <div className="w-14 h-3.5 left-[96.41px] top-[14.57px] absolute">
+                                        <div className="w-14 left-0 top-[-1px] absolute justify-center text-color-orange-31 text-[9.50px] font-normal font-['Geist_Mono'] leading-4">restricted</div>
+                                    </div>
+                                </div>
+                                <div className="self-stretch h-11 min-h-10 relative bg-color-white-solid rounded-[10px] outline outline-1 outline-offset-[-1px] outline-color-orange-79-3">
+                                    <div className="size-3 left-[13px] top-[13.92px] absolute bg-color-white-solid rounded-xs border border-color-grey-46-2" />
+                                    <div className="w-12 h-10 left-[34px] top-[1px] absolute">
+                                        <div className="left-0 top-[-0.54px] absolute justify-center text-color-azure-10-2 text-sm font-normal font-['Geist'] leading-5">Trust<br/>events</div>
+                                    </div>
+                                    <div className="w-14 h-3.5 left-[93.44px] top-[14.57px] absolute">
+                                        <div className="w-14 left-0 top-[-1px] absolute justify-center text-color-orange-31 text-[9.50px] font-normal font-['Geist_Mono'] leading-4">restricted</div>
+                                    </div>
+                                </div>
+                                <div className="self-stretch h-11 min-h-10 px-3 bg-color-grey-91-7 rounded-[10px] outline outline-1 outline-offset-[-1px] outline-color-cyan-22-2 inline-flex justify-start items-center gap-2">
+                                    <div className="size-4 bg-color-cyan-22-2 rounded-xs" />
+                                    <div className="w-28 h-10 relative">
+                                        <div className="left-0 top-[-0.54px] absolute justify-center text-color-cyan-15 text-sm font-normal font-['Geist'] leading-5">Evidence<br/>metadata</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div className="self-stretch px-5 pb-4 relative flex flex-col justify-start items-start gap-4">
+                            <div className="w-[721.83px] h-24 left-0 top-[10px] absolute border-b border-color-orange-86-3" />
+                            <div className="w-40 pb-2 flex flex-col justify-start items-start">
+                                <div className="self-stretch flex flex-col justify-start items-start">
+                                    <div className="self-stretch justify-center text-color-azure-10-2 text-sm font-semibold font-['Geist'] leading-5">Sensitive fields &amp; format</div>
+                                </div>
+                            </div>
+                            <div className="self-stretch h-5 pb-[1.69px] inline-flex justify-start items-center">
+                                <div className="justify-center text-color-azure-20 text-sm font-normal font-['Geist'] leading-5">Sensitive fields: </div>
+                                <div className="justify-center text-color-azure-20 text-sm font-['Geist'] leading-4">Role-policy controlled</div>
+                                <div className="justify-center text-color-azure-20 text-sm font-normal font-['Geist'] leading-5"> · Format: </div>
+                                <div className="justify-center text-color-azure-20 text-sm font-['Geist'] leading-4">[Only implemented formats appear]</div>
+                            </div>
+                        </div>
+                        <div className="self-stretch px-5 py-4 border-b border-color-orange-86-3 flex flex-col justify-start items-start gap-2.5">
+                            <div className="self-stretch flex flex-col justify-start items-start">
+                                <div className="self-stretch justify-center text-color-azure-10-2 text-sm font-semibold font-['Geist'] leading-5">Purpose / reason (required)</div>
+                            </div>
+                            <div className="self-stretch min-h-16 px-3 pt-2 pb-10 bg-color-white-solid rounded-[10px] outline outline-1 outline-offset-[-1px] outline-color-orange-79-3 flex flex-col justify-start items-start overflow-hidden">
+                                <div className="self-stretch pb-[0.69px] flex flex-col justify-start items-start">
+                                    <div className="self-stretch justify-center text-color-grey-46 text-sm font-normal font-['Geist'] leading-5">e.g., Internal procurement review of Q3 advisory engagements</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div className="self-stretch px-5 py-4 bg-color-grey-98-2 flex flex-col justify-center items-start gap-3">
+                            <div className="size- inline-flex justify-start items-center">
+                                <div className="justify-center text-color-azure-20 text-sm font-normal font-['Geist'] leading-5">Preview: </div>
+                                <div className="justify-center text-color-azure-20 text-sm font-['Geist'] leading-4">Current engagement</div>
+                                <div className="justify-center text-color-azure-20 text-sm font-normal font-['Geist'] leading-5"> · </div>
+                                <div className="justify-center text-color-azure-20 text-sm font-['Geist'] leading-4">4</div>
+                                <div className="justify-center text-color-azure-20 text-sm font-normal font-['Geist'] leading-5"> categories · </div>
+                                <div className="justify-center text-color-azure-20 text-sm font-['Geist'] leading-4">0</div>
+                                <div className="justify-center text-color-azure-20 text-sm font-normal font-['Geist'] leading-5"> restricted</div>
+                            </div>
+                            <div className="size- inline-flex justify-start items-start gap-2 flex-wrap content-start">
+                                <div className="size- min-h-11 px-5 pt-2 pb-2.5 bg-color-white-solid rounded-[10px] outline outline-1 outline-offset-[-1px] outline-color-orange-79-3 flex justify-center items-center">
+                                    <div className="text-center justify-center text-color-azure-10-2 text-base font-['Geist'] leading-6">Reset</div>
+                                </div>
+                                <div className="size- min-h-11 px-5 py-2.5 opacity-40 bg-color-azure-10-2 rounded-[10px] flex justify-center items-center">
+                                    <div className="text-center justify-center text-color-white-solid text-base font-['Geist'] leading-6">Generate controlled export</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div className="self-stretch inline-flex flex-col justify-start items-start gap-3.5">
+                        <div className="self-stretch p-4 bg-color-white-solid rounded-[20px] outline outline-1 outline-offset-[-1px] outline-color-orange-86-3 flex flex-col justify-start items-start gap-1.5">
+                            <div className="self-stretch px-2 py-2.5 bg-color-grey-91-7 rounded-[10px] inline-flex justify-start items-center gap-3">
+                                <div className="size-6 bg-color-white-solid rounded-xl border-2 border-color-cyan-22-2" />
+                                <div className="w-72 pl-1 pt-[1.50px] inline-flex flex-col justify-start items-start">
+                                    <div className="justify-center text-color-grey-37 text-xs font-['Geist'] leading-4">Draft</div>
+                                </div>
+                                <div className="w-36 inline-flex flex-col justify-start items-start">
+                                    <div className="justify-center text-color-grey-37 text-xs font-normal font-['Geist'] leading-5">Scope and fields editable</div>
+                                </div>
+                            </div>
+                            <div className="self-stretch px-2 py-2.5 rounded-[10px] inline-flex justify-start items-center gap-3">
+                                <div className="size-6 bg-color-white-solid rounded-xl border-2 border-color-orange-79-3" />
+                                <div className="w-48 pl-1 pt-[1.50px] inline-flex flex-col justify-start items-start">
+                                    <div className="justify-center text-color-grey-37 text-xs font-['Geist'] leading-4">Validating</div>
+                                </div>
+                                <div className="w-56 inline-flex flex-col justify-start items-start">
+                                    <div className="justify-center text-color-grey-37 text-xs font-normal font-['Geist'] leading-5">Permissions, field policy, sources, scope</div>
+                                </div>
+                            </div>
+                            <div className="self-stretch px-2 py-2.5 rounded-[10px] inline-flex justify-start items-center gap-3">
+                                <div className="size-6 bg-color-white-solid rounded-xl border-2 border-color-orange-79-3" />
+                                <div className="w-60 pl-1 pt-[1.50px] inline-flex flex-col justify-start items-start">
+                                    <div className="justify-center text-color-grey-37 text-xs font-['Geist'] leading-4">Queued / generating</div>
+                                </div>
+                                <div className="w-44 inline-flex flex-col justify-start items-start">
+                                    <div className="justify-center text-color-grey-37 text-xs font-normal font-['Geist'] leading-5">You can leave; no duplicate jobs</div>
+                                </div>
+                            </div>
+                            <div className="self-stretch px-2 py-2.5 rounded-[10px] inline-flex justify-start items-center gap-3">
+                                <div className="size-6 bg-color-white-solid rounded-xl border-2 border-color-orange-79-3" />
+                                <div className="w-56 pl-1 pt-[1.50px] inline-flex flex-col justify-start items-start">
+                                    <div className="justify-center text-color-grey-37 text-xs font-['Geist'] leading-4">Ready</div>
+                                </div>
+                                <div className="w-44 inline-flex flex-col justify-start items-start">
+                                    <div className="justify-center text-color-grey-37 text-xs font-normal font-['Geist'] leading-5">Complete for selected categories</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div className="self-stretch px-4 py-3.5 bg-color-white-solid rounded-2xl outline outline-1 outline-offset-[-1px] outline-color-orange-86-3 flex flex-col justify-start items-start gap-1">
+                            <div className="self-stretch flex flex-col justify-start items-start">
+                                <div className="self-stretch justify-center text-color-cyan-22-2 text-xs font-medium font-['Geist_Mono'] uppercase leading-3 tracking-wider">Security rule</div>
+                            </div>
+                            <div className="justify-center text-color-azure-10-2 text-sm font-normal font-['Geist'] leading-5">Generation and download are themselves auditable events, subject to<br/>least privilege, data minimization and applicable retention and privacy<br/>rules.</div>
+                        </div>
+                    </div>
+                </div>
+                <div className="self-stretch h-52 inline-flex flex-col justify-start items-start">
+                    <div className="self-stretch pt-3.5 border-t border-color-orange-79-3 inline-flex flex-col justify-start items-start gap-1">
+                        <div className="self-stretch flex flex-col justify-start items-start">
+                            <div className="self-stretch justify-center text-color-cyan-22-2 text-xs font-normal font-['Geist_Mono'] uppercase leading-4 tracking-wide">Contracts</div>
+                        </div>
+                        <div className="self-stretch flex flex-col justify-start items-start">
+                            <div className="self-stretch justify-center text-color-azure-10-2 text-base font-['Geist'] leading-6">Contract / SOW versions</div>
+                        </div>
+                        <div className="self-stretch flex flex-col justify-start items-start">
+                            <div className="self-stretch justify-center text-color-grey-37 text-sm font-normal font-['Geist'] leading-5">Executed, current and historical versions with related change<br/>records.</div>
+                        </div>
+                    </div>
+                    <div className="self-stretch pt-3.5 border-t border-color-orange-79-3 inline-flex flex-col justify-start items-start gap-1">
+                        <div className="self-stretch flex flex-col justify-start items-start">
+                            <div className="self-stretch justify-center text-color-cyan-22-2 text-xs font-normal font-['Geist_Mono'] uppercase leading-4 tracking-wide">Approval Workflows</div>
+                        </div>
+                        <div className="self-stretch flex flex-col justify-start items-start">
+                            <div className="self-stretch justify-center text-color-azure-10-2 text-base font-['Geist'] leading-6">Approval decisions</div>
+                        </div>
+                        <div className="self-stretch flex flex-col justify-start items-start">
+                            <div className="self-stretch justify-center text-color-grey-37 text-sm font-normal font-['Geist'] leading-5">Decision metadata, authority and permitted reason/evidence<br/>references.</div>
+                        </div>
+                    </div>
+                    <div className="self-stretch pt-3.5 border-t border-color-orange-79-3 inline-flex flex-col justify-start items-start gap-1">
+                        <div className="self-stretch flex flex-col justify-start items-start">
+                            <div className="self-stretch justify-center text-color-cyan-22-2 text-xs font-normal font-['Geist_Mono'] uppercase leading-4 tracking-wide">Policy Engine</div>
+                        </div>
+                        <div className="self-stretch flex flex-col justify-start items-start">
+                            <div className="self-stretch justify-center text-color-azure-10-2 text-base font-['Geist'] leading-6">Policy context</div>
+                        </div>
+                        <div className="self-stretch flex flex-col justify-start items-start">
+                            <div className="self-stretch justify-center text-color-grey-37 text-sm font-normal font-['Geist'] leading-5">Policy profile/version references and evaluated results where<br/>permitted.</div>
+                        </div>
+                    </div>
+                    <div className="self-stretch pt-3.5 border-t border-color-orange-79-3 inline-flex flex-col justify-start items-start gap-1">
+                        <div className="self-stretch flex flex-col justify-start items-start">
+                            <div className="self-stretch justify-center text-color-cyan-22-2 text-xs font-normal font-['Geist_Mono'] uppercase leading-4 tracking-wide">Delivery</div>
+                        </div>
+                        <div className="self-stretch flex flex-col justify-start items-start">
+                            <div className="self-stretch justify-center text-color-azure-10-2 text-base font-['Geist'] leading-6">Milestones &amp; acceptance</div>
+                        </div>
+                        <div className="self-stretch flex flex-col justify-start items-start">
+                            <div className="self-stretch justify-center text-color-grey-37 text-sm font-normal font-['Geist'] leading-5">Accepted, rejected and submitted states with evidence metadata.</div>
+                        </div>
+                    </div>
+                    <div className="self-stretch pt-3.5 border-t border-color-orange-79-3 inline-flex flex-col justify-start items-start gap-1">
+                        <div className="self-stretch flex flex-col justify-start items-start">
+                            <div className="self-stretch justify-center text-color-cyan-22-2 text-xs font-normal font-['Geist_Mono'] uppercase leading-4 tracking-wide">Payment Protection</div>
+                        </div>
+                        <div className="self-stretch flex flex-col justify-start items-start">
+                            <div className="self-stretch justify-center text-color-azure-10-2 text-base font-['Geist'] leading-6">Payment-state references</div>
+                        </div>
+                        <div className="self-stretch flex flex-col justify-start items-start">
+                            <div className="self-stretch justify-center text-color-grey-37 text-sm font-normal font-['Geist'] leading-5">Only authorized state references — no new financial truth.</div>
+                        </div>
+                    </div>
+                    <div className="self-stretch pt-3.5 border-t border-color-orange-79-3 inline-flex flex-col justify-start items-start gap-1">
+                        <div className="self-stretch flex flex-col justify-start items-start">
+                            <div className="self-stretch justify-center text-color-cyan-22-2 text-xs font-normal font-['Geist_Mono'] uppercase leading-4 tracking-wide">Audit &amp; Reporting</div>
+                        </div>
+                        <div className="self-stretch flex flex-col justify-start items-start">
+                            <div className="self-stretch justify-center text-color-azure-10-2 text-base font-['Geist'] leading-6">Audit manifest</div>
+                        </div>
+                        <div className="self-stretch flex flex-col justify-start items-start">
+                            <div className="self-stretch justify-center text-color-grey-37 text-sm font-normal font-['Geist'] leading-5">Package scope, generation, definitions, freshness and omissions.</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div className="w-[1344px] max-w-[1344px] px-8 left-[48px] top-[8738.20px] absolute inline-flex flex-col justify-start items-start gap-5">
+            <div className="self-stretch h-40 inline-flex flex-col justify-start items-start">
+                <div className="self-stretch inline-flex flex-col justify-start items-start gap-5">
+                    <div className="self-stretch inline-flex justify-start items-center gap-2.5">
+                        <div className="w-4 h-px bg-color-cyan-22-2" />
+                        <div className="justify-center text-color-cyan-22-2 text-xs font-normal font-['Geist_Mono'] uppercase leading-5 tracking-widest">Roles, privacy &amp; jurisdiction</div>
+                    </div>
+                    <div className="self-stretch h-32 relative">
+                        <div className="w-96 left-0 top-[2.50px] absolute justify-center text-color-azure-10-2 text-5xl font-['Geist'] leading-[56.16px]">Who sees what — </div>
+                        <div className="w-40 left-[436.30px] top-[-0.50px] absolute justify-center text-color-azure-10-2 text-6xl font-normal font-['Instrument_Serif'] leading-[60.65px]">decided</div>
+                        <div className="w-96 left-0 top-[60.15px] absolute justify-center text-color-azure-10-2 text-6xl font-normal font-['Instrument_Serif'] leading-[60.65px]">before the data leaves.</div>
+                    </div>
+                </div>
+                <div className="self-stretch inline-flex flex-col justify-start items-start">
+                    <div className="max-w-[656.37px] justify-center text-color-grey-37 text-base font-normal font-['Geist'] leading-6">Reporting permissions never confer operational<br/>decision rights.</div>
+                </div>
+            </div>
+            <div className="self-stretch h-96 pt-9 inline-flex flex-col justify-start items-start">
+                <div className="self-stretch inline-flex flex-col justify-start items-start gap-3.5">
+                    <div className="self-stretch h-14 relative">
+                        <div className="size- left-0 top-0 absolute inline-flex flex-col justify-center items-center">
+                            <div className="size- inline-flex justify-center items-start">
+                                <div className="text-center justify-center text-color-azure-10-2 text-base font-normal font-['Geist'] leading-7">Compliance / Audit Admin</div>
+                            </div>
+                        </div>
+                        <div className="size- left-[209.64px] top-0 absolute inline-flex flex-col justify-center items-center">
+                            <div className="size- inline-flex justify-center items-start">
+                                <div className="text-center justify-center text-color-azure-10-2 text-base font-normal font-['Geist'] leading-7">Auditor / Reviewer</div>
+                            </div>
+                        </div>
+                        <div className="size- left-[360.23px] top-0 absolute inline-flex flex-col justify-center items-center">
+                            <div className="size- inline-flex justify-center items-start">
+                                <div className="text-center justify-center text-color-azure-10-2 text-base font-normal font-['Geist'] leading-7">Procurement Lead</div>
+                            </div>
+                        </div>
+                        <div className="size- left-[508.84px] top-0 absolute inline-flex flex-col justify-center items-center">
+                            <div className="size- inline-flex justify-center items-start">
+                                <div className="text-center justify-center text-color-azure-10-2 text-base font-normal font-['Geist'] leading-7">Finance Reviewer</div>
+                            </div>
+                        </div>
+                        <div className="size- left-0 top-[32.34px] absolute inline-flex flex-col justify-center items-center">
+                            <div className="size- inline-flex justify-center items-start">
+                                <div className="text-center justify-center text-color-azure-10-2 text-base font-normal font-['Geist'] leading-7">Legal Reviewer</div>
+                            </div>
+                        </div>
+                        <div className="size- left-[124.31px] top-[32.34px] absolute inline-flex flex-col justify-center items-center">
+                            <div className="size- inline-flex justify-center items-start">
+                                <div className="text-center justify-center text-color-azure-10-2 text-base font-normal font-['Geist'] leading-7">Report Builder</div>
+                            </div>
+                        </div>
+                        <div className="size- left-[241.97px] top-[32.34px] absolute inline-flex flex-col justify-center items-center">
+                            <div className="size- inline-flex justify-center items-start">
+                                <div className="text-center justify-center text-color-azure-10-2 text-base font-normal font-['Geist'] leading-7">Export Approver</div>
+                            </div>
+                        </div>
+                        <div className="size- left-[373.44px] top-[32.34px] absolute inline-flex flex-col justify-center items-center">
+                            <div className="size- inline-flex justify-center items-start">
+                                <div className="text-center justify-center text-color-azure-10-2 text-base font-normal font-['Geist'] leading-7">Professional / Firm</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div className="self-stretch bg-color-white-solid rounded-3xl outline outline-1 outline-offset-[-1px] outline-color-orange-86-3 inline-flex justify-start items-start overflow-hidden">
+                        <div className="w-56 h-60 min-h-60 relative bg-color-orange-82 overflow-hidden">
+                            <div className="w-56 h-60 left-0 top-0 absolute bg-color-white--0_2% shadow-[inset_0px_0px_0px_1px_rgba(20,26,33,0.06)]" />
+                        </div>
+                        <div className="flex-1 px-5 pt-5 pb-24 inline-flex flex-col justify-start items-start gap-3">
+                            <div className="self-stretch flex flex-col justify-start items-start">
+                                <div className="self-stretch justify-center text-color-azure-10-2 text-xl font-['Geist'] leading-9">Auditor / Reviewer</div>
+                            </div>
+                            <div className="self-stretch inline-flex justify-start items-start gap-4">
+                                <div className="w-4 h-5 pt-[3px] inline-flex flex-col justify-start items-start">
+                                    <div className="size-4 relative overflow-hidden">
+                                        <div className="w-2.5 h-1.5 left-[3.33px] top-[5px] absolute outline outline-1 outline-offset-[-0.53px] outline-color-cyan-22-2" />
+                                    </div>
+                                </div>
+                                <div className="flex-1 inline-flex flex-col justify-start items-start">
+                                    <div className="self-stretch justify-center text-color-azure-10-2 text-sm font-normal font-['Geist'] leading-5">Read-only reports, timeline inspection and approved exports.</div>
+                                </div>
+                            </div>
+                            <div className="self-stretch h-11 relative">
+                                <div className="w-4 h-5 pt-[3px] left-0 top-0 absolute inline-flex flex-col justify-start items-start">
+                                    <div className="size-4 relative overflow-hidden">
+                                        <div className="size-2 left-[4px] top-[4px] absolute outline outline-1 outline-offset-[-0.53px] outline-color-red-37" />
+                                    </div>
+                                </div>
+                                <div className="w-96 left-[32px] top-[-0.63px] absolute inline-flex flex-col justify-start items-start">
+                                    <div className="justify-center text-color-azure-10-2 text-sm font-normal font-['Geist'] leading-5">No changes to contracts, policies, approvals, payments, disputes<br/>or trust state.</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div className="self-stretch p-5 bg-color-azure-8 rounded-3xl inline-flex flex-col justify-start items-start">
+                    <div className="self-stretch pb-3.5 flex flex-col justify-start items-start">
+                        <div className="self-stretch flex flex-col justify-start items-start">
+                            <div className="self-stretch justify-center text-color-white-solid text-lg font-['Geist'] leading-7">Permission evaluation order</div>
+                        </div>
+                    </div>
+                    <div className="self-stretch pb-3.5 relative inline-flex justify-start items-start gap-3">
+                        <div className="size-7 pt-1 pb-1.5 bg-color-azure-12-4 rounded-2xl outline outline-1 outline-offset-[-1px] outline-color-azure-27-2 inline-flex flex-col justify-center items-center">
+                            <div className="text-center justify-center text-color-cyan-73 text-xs font-normal font-['Geist_Mono'] leading-4">1</div>
+                        </div>
+                        <div className="w-px h-3 left-[14px] top-[30px] absolute bg-color-azure-21" />
+                        <div className="justify-center text-color-azure-88 text-sm font-normal font-['Geist'] leading-5">Authenticate actor and organization context.</div>
+                    </div>
+                    <div className="self-stretch pb-3.5 relative inline-flex justify-start items-start gap-3">
+                        <div className="size-7 pt-1 pb-1.5 bg-color-azure-12-4 rounded-2xl outline outline-1 outline-offset-[-1px] outline-color-azure-27-2 inline-flex flex-col justify-center items-center">
+                            <div className="text-center justify-center text-color-cyan-73 text-xs font-normal font-['Geist_Mono'] leading-4">2</div>
+                        </div>
+                        <div className="w-px h-3 left-[14px] top-[30px] absolute bg-color-azure-21" />
+                        <div className="justify-center text-color-azure-88 text-sm font-normal font-['Geist'] leading-5">Check base role and resource access.</div>
+                    </div>
+                    <div className="self-stretch pb-3.5 relative inline-flex justify-start items-start gap-3">
+                        <div className="size-7 pt-1 pb-1.5 bg-color-azure-12-4 rounded-2xl outline outline-1 outline-offset-[-1px] outline-color-azure-27-2 inline-flex flex-col justify-center items-center">
+                            <div className="text-center justify-center text-color-cyan-73 text-xs font-normal font-['Geist_Mono'] leading-4">3</div>
+                        </div>
+                        <div className="w-px h-3 left-[14px] top-[30px] absolute bg-color-azure-21" />
+                        <div className="justify-center text-color-azure-88 text-sm font-normal font-['Geist'] leading-5">Apply engagement / program scope.</div>
+                    </div>
+                    <div className="self-stretch pb-3.5 relative inline-flex justify-start items-start gap-3">
+                        <div className="size-7 pt-1 pb-1.5 bg-color-azure-12-4 rounded-2xl outline outline-1 outline-offset-[-1px] outline-color-azure-27-2 inline-flex flex-col justify-center items-center">
+                            <div className="text-center justify-center text-color-cyan-73 text-xs font-normal font-['Geist_Mono'] leading-4">4</div>
+                        </div>
+                        <div className="w-px h-3 left-[14px] top-[30px] absolute bg-color-azure-21" />
+                        <div className="justify-center text-color-azure-88 text-sm font-normal font-['Geist'] leading-5">Apply fi
+<truncated 72447 bytes>
+
+NOTE: The output was truncated because it was too long. Use a more targeted query or a smaller range to get the information you need.
