@@ -35,7 +35,7 @@ const contractItems: ContractItem[] = [
   {
     title: "Policy Engine",
     description: "Apply configurable enterprise engagement rules",
-    href: "/contracts-and-controls/engagement-controls",
+    href: "/policy-engine",
     icon: <SlidersHorizontal className="size-4 text-[#334155] group-hover/item:text-[#0B6E69] transition-colors" strokeWidth={1.5} />,
   },
   {
@@ -64,9 +64,11 @@ export default function ContractsControlsDropdown() {
 
         {/* Title and Subtitle */}
         <div className="flex flex-col justify-start items-start">
-          <h3 className="text-lg font-bold text-black font-['Schibsted_Grotesk'] leading-7">
-            Contracts &amp; Controls
-          </h3>
+          <Link href="/contract-controls" className="hover:text-[#0B6E69] transition-colors">
+            <h3 className="text-lg font-bold text-black font-['Schibsted_Grotesk'] leading-7">
+              Contracts &amp; Controls
+            </h3>
+          </Link>
           <p className="text-sm font-normal text-[#52606D] font-['Schibsted_Grotesk'] leading-6 mt-0.5">
             Agreements, acceptance criteria and the rules that govern who can approve what.
           </p>
