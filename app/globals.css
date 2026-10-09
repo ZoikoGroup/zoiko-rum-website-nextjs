@@ -22,6 +22,9 @@
   --color-brand-teal: var(--color-brand-teal);
   --color-brand-cyan: var(--color-brand-cyan);
   --font-sans: var(--font-schibsted);
+  --font-serif: var(--font-instrument-serif), 'Instrument Serif', Georgia, serif;
+  --font-mono: var(--font-jetbrains-mono), 'JetBrains Mono', monospace;
+  --font-jakarta: var(--font-plus-jakarta), 'Plus Jakarta Sans', sans-serif;
 }
 
 body {
@@ -29,4 +32,12 @@ body {
   color: var(--foreground);
   font-family: var(--font-schibsted);
   overflow-x: hidden;
+}
+
+[class*="Instrument_Serif"] {
+  font-family: var(--font-instrument-serif), 'Instrument Serif', Georgia, serif !important;
+}
+
+[class*="Geist_Mono"] {
+  font-family: var(--font-jetbrains-mono), 'JetBrains Mono', monospace !important;
 }
