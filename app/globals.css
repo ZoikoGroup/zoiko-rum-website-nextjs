@@ -34,8 +34,11 @@ body {
   overflow-x: hidden;
 }
 
-[class*="Geist"]:not([class*="Geist_Mono"]) {
-  font-family: var(--font-schibsted), 'Schibsted Grotesk', -apple-system, sans-serif !important;
+@utility no-scrollbar {
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
 }
 
 [class*="Instrument_Serif"] {
