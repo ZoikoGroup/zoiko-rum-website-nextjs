@@ -1,26 +1,26 @@
 "use client";
 
 import React, { useState } from "react";
-import { Check, X, Undo2, HelpCircle, ShieldCheck } from "lucide-react";
+import { Check, Undo2, X, HelpCircle } from "lucide-react";
 
 export default function ApprovalWorkflowsDecisionPacket() {
-  const [status, setStatus] = useState<"pending" | "approved" | "returned" | "rejected">("pending");
+  const [decisionState, setDecisionState] = useState<"pending" | "approved" | "returned" | "rejected">("pending");
 
   return (
-    <section id="decision-packet" className="w-full bg-[#F4F3EF] py-24 border-b border-stone-200">
-      <div className="max-w-[1344px] mx-auto px-4 sm:px-6 lg:px-8">
+    <section id="decision-packet" className="w-full bg-[#F4F3EF] py-20 border-b border-stone-200">
+      <div className="max-w-[1344px] mx-auto px-4 sm:px-6 lg:px-8 flex flex-col gap-12">
         {/* Section Header */}
-        <div className="flex flex-col mb-12">
-          <div className="flex items-center gap-2.5 mb-4">
+        <div className="flex flex-col gap-4">
+          <div className="flex items-center gap-2.5">
             <div className="w-4 h-px bg-teal-800" />
-            <span className="text-teal-800 text-xs font-normal uppercase tracking-widest">
+            <span className="text-teal-800 text-xs font-normal font-['Geist_Mono'] uppercase leading-5 tracking-widest">
               DECISION PACKET · APPROVER WORKSPACE
             </span>
           </div>
 
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-end">
             <div className="lg:col-span-7">
-              <h2 className="text-gray-900 text-4xl sm:text-5xl font-semibold   leading-[1.1] tracking-tight">
+              <h2 className="text-gray-900 text-4xl sm:text-5xl font-semibold font-['Geist'] leading-[51.56px] tracking-tight">
                 Everything needed to <br />
                 <span className="font-['Instrument_Serif'] font-normal italic">
                   decide — in one place.
@@ -28,183 +28,247 @@ export default function ApprovalWorkflowsDecisionPacket() {
               </h2>
             </div>
             <div className="lg:col-span-5">
-              <p className="text-gray-600 text-base font-normal   leading-relaxed">
-                Approvers see the governed object, precise redline diff, reason for required review, and supporting
-                evidence. No hunting through emails or drive folders.
+              <p className="text-gray-600 text-base font-normal font-['Geist'] leading-6 pb-[0.63px]">
+                Approvers see context, diffs, and authority boundaries. Decisions submitted against
+                outdated revisions are automatically prevented.
               </p>
             </div>
           </div>
         </div>
 
-        {/* Workspace Card */}
-        <div className="bg-white rounded-3xl outline outline-1 outline-stone-300 shadow-md overflow-hidden">
+        {/* 3-Column Decision Workspace Card */}
+        <div className="w-full bg-white rounded-3xl shadow-[0px_50px_80px_-50px_rgba(15,21,27,0.35)] outline outline-1 outline-offset-[-1px] outline-stone-300 flex flex-col justify-start items-start overflow-hidden">
           {/* Top Bar */}
-          <div className="px-6 sm:px-8 py-5 border-b border-stone-200 bg-stone-50/70 flex flex-wrap items-center justify-between gap-4">
-            <div className="flex flex-col">
-              <span className="text-zinc-500 text-[11px] font-normal uppercase tracking-wider">
-                DECISION REQUEST: REQ-2026-0884
-              </span>
-              <div className="text-gray-900 text-base sm:text-lg font-semibold   mt-0.5">
-                SOW-2026-0884 Amendment #02 · Strategic Cloud Migration
+          <div className="w-full px-6 py-4 bg-stone-100 border-b border-stone-300 flex flex-wrap justify-between items-center gap-3">
+            <div className="flex flex-wrap items-center gap-2.5">
+              <div className="text-gray-900 text-base font-bold font-['Geist'] leading-7">
+                Contract Approval · Contract v4 + SOW v2
+              </div>
+              <div className="px-2 pt-[3px] pb-1 bg-orange-100 rounded-md outline outline-1 outline-offset-[-1px] outline-orange-200 flex items-center">
+                <span className="text-yellow-800 text-xs font-normal font-['Geist_Mono'] leading-4 tracking-tight">
+                  {decisionState === "approved" ? "Approved" : "In Review"}
+                </span>
+              </div>
+              <div className="px-1.5 py-0.5 bg-orange-100 rounded-[5px] outline outline-1 outline-offset-[-1px] outline-orange-200 flex items-center">
+                <span className="text-yellow-800 text-[10px] font-normal font-['Geist_Mono'] uppercase leading-4 tracking-wide">
+                  INTERACTIVE PREVIEW
+                </span>
               </div>
             </div>
-
-            <div className="flex items-center gap-3">
-              <div className="px-3 py-1 bg-stone-200/80 rounded-md text-gray-800 text-xs">
-                Cost Center: CC-FIN-4802
-              </div>
-              <div className="px-3 py-1 bg-teal-50 border border-teal-200 text-teal-800 rounded-md text-xs font-medium">
-                Quorum: Dual Authority
-              </div>
+            <div className="text-gray-600 text-xs font-normal font-['Geist_Mono'] leading-5">
+              Assigned to Elena Vance (Legal)
             </div>
           </div>
 
-          {/* Main Grid: Decision Content on Left (8 cols) + Audit Trail on Right (4 cols) */}
-          <div className="grid grid-cols-1 lg:grid-cols-12 divide-y lg:divide-y-0 lg:divide-x divide-stone-200">
-            {/* Left Content Column */}
-            <div className="lg:col-span-8 p-6 sm:p-8 flex flex-col gap-6">
-              {/* Reason For Approval */}
-              <div className="p-4 bg-stone-50 rounded-xl outline outline-1 outline-stone-300">
-                <div className="text-zinc-500 text-[10px] font-normal uppercase tracking-wide">
-                  WHY APPROVAL IS REQUIRED
-                </div>
-                <p className="text-gray-900 text-sm font-normal   mt-1 leading-relaxed">
-                  Policy Profile <span className="font-semibold">Regulated Advisory v6</span> requires explicit legal
-                  concurrence for custom indemnification caps exceeding standard rate schedules.
-                </p>
+          {/* 3 Columns Grid */}
+          <div className="w-full grid grid-cols-1 lg:grid-cols-12 divide-y lg:divide-y-0 lg:divide-x divide-stone-300">
+            {/* Column 1: Engagement Context (3 cols) */}
+            <div className="lg:col-span-3 p-6 flex flex-col gap-3">
+              <div className="text-zinc-500 text-xs font-semibold font-['Geist_Mono'] uppercase leading-4 tracking-wide">
+                ENGAGEMENT CONTEXT
               </div>
 
-              {/* Material Changes Diff Table */}
-              <div className="p-4 bg-white rounded-xl outline outline-1 outline-stone-300">
-                <div className="text-zinc-500 text-[10px] font-normal uppercase tracking-wide mb-3">
+              {/* Engagement & Object */}
+              <div className="px-3.5 py-3 bg-white rounded-xl outline outline-1 outline-offset-[-1px] outline-stone-300 flex flex-col gap-1">
+                <div className="text-zinc-500 text-[10px] font-normal font-['Geist_Mono'] uppercase leading-4 tracking-wide">
+                  ENGAGEMENT &amp; OBJECT
+                </div>
+                <div className="text-gray-900 text-sm font-bold font-['Geist'] leading-5">
+                  External Finance Advisory
+                  <br />
+                  Contract v4 + SOW v2 ·
+                  <br />
+                  Requester: D. Miller
+                </div>
+              </div>
+
+              {/* Service Provider */}
+              <div className="px-3.5 py-3 bg-white rounded-xl outline outline-1 outline-offset-[-1px] outline-stone-300 flex flex-col gap-1">
+                <div className="text-zinc-500 text-[10px] font-normal font-['Geist_Mono'] uppercase leading-4 tracking-wide">
+                  SERVICE PROVIDER
+                </div>
+                <div className="text-gray-900 text-sm font-bold font-['Geist'] leading-5">
+                  Stratton Global Consulting LLC
+                  <br />
+                  Verified Tier 1 Enterprise Firm
+                </div>
+              </div>
+
+              {/* Commercial Scope */}
+              <div className="px-3.5 pt-2.5 pb-3 bg-white rounded-xl outline outline-1 outline-offset-[-1px] outline-stone-300 flex flex-col gap-1">
+                <div className="text-zinc-500 text-[10px] font-normal font-['Geist_Mono'] uppercase leading-4 tracking-wide">
+                  COMMERCIAL SCOPE
+                </div>
+                <div className="text-gray-900 text-sm font-bold font-['Geist'] leading-5">
+                  $145,000 USD Total Fee Cap
+                  <br />
+                  Cost Center: CC-FIN-4802
+                </div>
+              </div>
+            </div>
+
+            {/* Column 2: Required Decision & Version Diff (6 cols) */}
+            <div className="lg:col-span-6 p-6 flex flex-col gap-3">
+              <div className="text-zinc-500 text-xs font-semibold font-['Geist_Mono'] uppercase leading-4 tracking-wide">
+                REQUIRED DECISION &amp; VERSION DIFF
+              </div>
+
+              {/* Why approval is required */}
+              <div className="px-3.5 pt-2.5 pb-3 bg-white rounded-xl outline outline-1 outline-offset-[-1px] outline-stone-300 flex flex-col gap-1">
+                <div className="text-zinc-500 text-[10px] font-normal font-['Geist_Mono'] uppercase leading-4 tracking-wide">
+                  WHY APPROVAL IS REQUIRED
+                </div>
+                <div className="text-gray-900 text-sm font-normal font-['Geist'] leading-5">
+                  Policy Profile{" "}
+                  <span className="font-semibold">Regulated Advisory v6</span>{" "}
+                  requires explicit legal concurrence for custom indemnification caps.
+                </div>
+              </div>
+
+              {/* Material Changes Table */}
+              <div className="px-3.5 pt-2.5 pb-3 bg-white rounded-xl outline outline-1 outline-offset-[-1px] outline-stone-300 flex flex-col">
+                <div className="pb-1 text-zinc-500 text-[10px] font-normal font-['Geist_Mono'] uppercase leading-4 tracking-wide">
                   MATERIAL CHANGES · V3 → V4
                 </div>
 
-                <div className="divide-y divide-stone-200 text-xs sm:text-sm">
-                  {/* Fee Cap */}
-                  <div className="py-2.5 flex items-center justify-between">
-                    <span className="text-zinc-500 uppercase tracking-wider w-28">FEE CAP</span>
-                    <span className="text-gray-400 line-through">$120,000</span>
-                    <span className="text-teal-800 font-semibold">$145,000 USD (+20.8%)</span>
+                {/* Fee Cap */}
+                <div className="py-1.5 border-b border-stone-300 flex items-center justify-between text-xs">
+                  <div className="w-28 text-zinc-500 font-normal font-['Geist_Mono'] uppercase tracking-wide">
+                    FEE CAP
                   </div>
-
-                  {/* Liability */}
-                  <div className="py-2.5 flex items-center justify-between">
-                    <span className="text-zinc-500 uppercase tracking-wider w-28">LIABILITY</span>
-                    <span className="text-gray-400 line-through">1X FEES</span>
-                    <span className="text-teal-800 font-semibold">2X FEES (STANDARD)</span>
+                  <div className="flex-1 text-gray-600 line-through font-['Geist_Mono'] tracking-wide">
+                    $120,000
                   </div>
+                  <div className="flex-1 text-zinc-800 font-semibold font-['Geist_Mono'] tracking-wide">
+                    $145,000
+                  </div>
+                </div>
 
-                  {/* Delivery */}
-                  <div className="py-2.5 flex items-center justify-between">
-                    <span className="text-zinc-500 uppercase tracking-wider w-28">DELIVERY</span>
-                    <span className="text-gray-400 line-through">OCT 15, 2026</span>
-                    <span className="text-teal-800 font-semibold">OCT 31, 2026 (+16 DAYS)</span>
+                {/* Liability */}
+                <div className="py-1.5 border-b border-stone-300 flex items-center justify-between text-xs">
+                  <div className="w-28 text-zinc-500 font-normal font-['Geist_Mono'] uppercase tracking-wide">
+                    LIABILITY
+                  </div>
+                  <div className="flex-1 text-gray-600 line-through font-['Geist_Mono'] tracking-wide">
+                    1X FEES
+                  </div>
+                  <div className="flex-1 text-zinc-800 font-semibold font-['Geist_Mono'] tracking-wide">
+                    2X FEES (STANDARD)
+                  </div>
+                </div>
+
+                {/* Delivery */}
+                <div className="py-1.5 flex items-center justify-between text-xs">
+                  <div className="w-28 text-zinc-500 font-normal font-['Geist_Mono'] uppercase tracking-wide">
+                    DELIVERY
+                  </div>
+                  <div className="flex-1 text-gray-600 line-through font-['Geist_Mono'] tracking-wide">
+                    OCT 15
+                  </div>
+                  <div className="flex-1 text-zinc-800 font-semibold font-['Geist_Mono'] tracking-wide">
+                    OCT 31
                   </div>
                 </div>
               </div>
 
               {/* Action Buttons */}
-              <div className="flex flex-col gap-3">
-                <div className="flex flex-wrap items-center gap-3">
-                  <button
-                    onClick={() => setStatus("approved")}
-                    className={`min-h-11 px-5 py-2.5 rounded-[10px] font-semibold   text-sm transition-all flex items-center gap-2 cursor-pointer ${
-                      status === "approved"
-                        ? "bg-emerald-600 text-white ring-2 ring-emerald-400"
-                        : "bg-gray-900 hover:bg-black text-white"
-                    }`}
-                  >
-                    <Check className="size-4" />
-                    <span>{status === "approved" ? "Approved by You" : "Approve Document"}</span>
-                  </button>
+              <div className="pt-2 flex flex-wrap gap-2.5">
+                <button
+                  onClick={() => setDecisionState("approved")}
+                  className={`min-h-11 px-4 pt-2 pb-2.5 rounded-[10px] text-sm font-semibold font-['Geist'] leading-6 cursor-pointer transition-colors ${
+                    decisionState === "approved"
+                      ? "bg-emerald-700 text-white outline outline-1 outline-emerald-700"
+                      : "bg-gray-900 hover:bg-black text-white outline outline-1 outline-gray-900"
+                  }`}
+                >
+                  {decisionState === "approved" ? "✓ Approved" : "Approve Document"}
+                </button>
 
-                  <button
-                    onClick={() => setStatus("returned")}
-                    className={`min-h-11 px-4 py-2.5 rounded-[10px] outline outline-1 outline-stone-300 font-semibold   text-sm transition-colors flex items-center gap-1.5 cursor-pointer ${
-                      status === "returned"
-                        ? "bg-amber-100 text-amber-900 outline-amber-300"
-                        : "bg-white hover:bg-stone-50 text-gray-800"
-                    }`}
-                  >
-                    <Undo2 className="size-4" />
-                    <span>Return for Changes</span>
-                  </button>
+                <button
+                  onClick={() => setDecisionState("returned")}
+                  className={`min-h-11 px-4 pt-2 pb-2.5 rounded-[10px] text-sm font-semibold font-['Geist'] leading-6 outline outline-1 outline-offset-[-1px] cursor-pointer transition-colors ${
+                    decisionState === "returned"
+                      ? "bg-orange-100 text-yellow-900 outline-orange-300"
+                      : "bg-white hover:bg-stone-50 text-gray-900 outline-stone-300"
+                  }`}
+                >
+                  Return for Changes
+                </button>
 
-                  <button
-                    onClick={() => setStatus("rejected")}
-                    className={`min-h-11 px-4 py-2.5 rounded-[10px] outline outline-1 outline-stone-300 font-semibold   text-sm transition-colors flex items-center gap-1.5 cursor-pointer ${
-                      status === "rejected"
-                        ? "bg-rose-100 text-rose-900 outline-rose-300"
-                        : "bg-white hover:bg-stone-50 text-gray-800"
-                    }`}
-                  >
-                    <X className="size-4" />
-                    <span>Reject Request</span>
-                  </button>
+                <button
+                  onClick={() => setDecisionState("rejected")}
+                  className={`min-h-11 px-4 pt-2 pb-2.5 rounded-[10px] text-sm font-semibold font-['Geist'] leading-6 outline outline-1 outline-offset-[-1px] cursor-pointer transition-colors ${
+                    decisionState === "rejected"
+                      ? "bg-rose-100 text-rose-900 outline-rose-300"
+                      : "bg-white hover:bg-stone-50 text-gray-900 outline-stone-300"
+                  }`}
+                >
+                  Reject Request
+                </button>
 
-                  <button className="min-h-11 px-4 py-2.5 rounded-[10px] outline outline-1 outline-stone-300 bg-white hover:bg-stone-50 font-semibold   text-sm text-gray-800 transition-colors flex items-center gap-1.5 cursor-pointer">
-                    <HelpCircle className="size-4" />
-                    <span>Request Context</span>
-                  </button>
-                </div>
-
-                {status !== "pending" && (
-                  <div className="text-xs text-teal-800 bg-teal-50 px-3 py-2 rounded-md border border-teal-200">
-                    Decision simulated: Action recorded to immutable audit log with cryptographic timestamp.
-                  </div>
-                )}
+                <button
+                  onClick={() => alert("Context requested from project stakeholders")}
+                  className="min-h-11 px-4 pt-2 pb-2.5 bg-white hover:bg-stone-50 rounded-[10px] outline outline-1 outline-offset-[-1px] outline-stone-300 text-gray-900 text-sm font-semibold font-['Geist'] leading-6 cursor-pointer transition-colors"
+                >
+                  Request Context
+                </button>
               </div>
+
+              {decisionState !== "pending" && (
+                <div className="text-xs text-teal-800 bg-teal-50 px-3 py-2 rounded-md border border-teal-200 mt-1">
+                  Simulation updated: Decision state recorded with cryptographic timestamp SHA256:8B4E...A91C.
+                </div>
+              )}
             </div>
 
-            {/* Right Column: Route & Audit Trail */}
-            <div className="lg:col-span-4 p-6 sm:p-8 bg-[#FAFAF8] flex flex-col justify-between gap-6">
-              <div className="flex flex-col gap-3">
-                <div className="text-zinc-500 text-xs font-semibold uppercase tracking-wide">
-                  ROUTE &amp; AUDIT TRAIL
+            {/* Column 3: Route & Audit Trail (3 cols) */}
+            <div className="lg:col-span-3 p-6 flex flex-col gap-3">
+              <div className="text-zinc-500 text-xs font-semibold font-['Geist_Mono'] uppercase leading-4 tracking-wide">
+                ROUTE &amp; AUDIT TRAIL
+              </div>
+
+              {/* Trail Items */}
+              <div className="flex flex-col gap-1.5">
+                <div className="px-2 py-1 bg-slate-200 rounded-md outline outline-1 outline-offset-[-1px] outline-slate-300 flex justify-between items-center text-xs font-normal font-['Geist_Mono'] text-teal-800 tracking-tight">
+                  <span>1. Procurement Lead</span>
+                  <span>10:42 AM</span>
                 </div>
 
-                <div className="space-y-2">
-                  {/* Step 1 */}
-                  <div className="px-3 py-2 bg-slate-200 border border-slate-300 rounded-md flex items-center justify-between text-xs">
-                    <span className="text-teal-800 font-medium">1. Procurement Lead</span>
-                    <span className="text-teal-800">10:42 AM</span>
-                  </div>
+                <div className="px-2 py-1 bg-slate-200 rounded-md outline outline-1 outline-offset-[-1px] outline-slate-300 flex justify-between items-center text-xs font-normal font-['Geist_Mono'] text-teal-800 tracking-tight">
+                  <span>2a. Budget Owner</span>
+                  <span>11:06 AM</span>
+                </div>
 
-                  {/* Step 2a */}
-                  <div className="px-3 py-2 bg-slate-200 border border-slate-300 rounded-md flex items-center justify-between text-xs">
-                    <span className="text-teal-800 font-medium">2a. Budget Owner</span>
-                    <span className="text-teal-800">11:06 AM</span>
-                  </div>
+                <div
+                  className={`px-2 py-1 rounded-md outline outline-1 outline-offset-[-1px] flex justify-between items-center text-xs font-normal font-['Geist_Mono'] tracking-tight ${
+                    decisionState === "approved"
+                      ? "bg-slate-200 outline-slate-300 text-teal-800"
+                      : "bg-orange-100 outline-orange-200 text-yellow-800"
+                  }`}
+                >
+                  <span>2b. Legal (You)</span>
+                  <span>{decisionState === "approved" ? "Approved" : "Pending"}</span>
+                </div>
 
-                  {/* Step 2b */}
-                  <div className="px-3 py-2 bg-orange-100 border border-orange-200 rounded-md flex items-center justify-between text-xs">
-                    <span className="text-yellow-800 font-semibold">2b. Legal (You)</span>
-                    <span className="text-yellow-800 font-medium">
-                      {status === "approved" ? "Approved" : "Pending"}
-                    </span>
-                  </div>
-
-                  {/* Step 3 */}
-                  <div className="px-3 py-2 bg-white border border-stone-300 rounded-md flex items-center justify-between text-xs">
-                    <span className="text-gray-500">3. Execution State</span>
-                    <span className="text-gray-500">Queued</span>
-                  </div>
+                <div className="px-2 py-1 bg-white rounded-md outline outline-1 outline-offset-[-1px] outline-stone-300 flex justify-between items-center text-xs font-normal font-['Geist_Mono'] text-gray-600 tracking-tight">
+                  <span>3. Execution State</span>
+                  <span>Queued</span>
                 </div>
               </div>
 
               {/* Audit Signature Card */}
-              <div className="p-4 bg-white rounded-xl outline outline-1 outline-stone-300 flex flex-col gap-1.5 shadow-2xs">
-                <div className="flex items-center gap-1.5 text-zinc-500 text-[10px] font-normal uppercase tracking-wide">
-                  <ShieldCheck className="size-3.5 text-teal-800" />
-                  <span>AUDIT SIGNATURE</span>
+              <div className="pt-2">
+                <div className="px-3.5 py-3 bg-white rounded-xl outline outline-1 outline-offset-[-1px] outline-stone-300 flex flex-col gap-1">
+                  <div className="text-zinc-500 text-[10px] font-normal font-['Geist_Mono'] uppercase leading-4 tracking-wide">
+                    AUDIT SIGNATURE
+                  </div>
+                  <div className="text-zinc-700 text-xs font-bold font-['Geist_Mono'] uppercase leading-4 tracking-wide">
+                    SHA256:8B4E...A91C
+                  </div>
+                  <div className="text-gray-600 text-xs font-normal font-['Geist'] leading-4 pt-1">
+                    Will record actor ID, authority role, timestamp &amp; version hash.
+                  </div>
                 </div>
-                <div className="text-gray-800 text-xs font-normal uppercase tracking-wider font-semibold">
-                  SHA256:8B4E...A91C
-                </div>
-                <p className="text-gray-500 text-xs font-normal   leading-snug mt-1">
-                  Will record actor ID, authority role, timestamp &amp; version hash.
-                </p>
               </div>
             </div>
           </div>
@@ -213,3 +277,4 @@ export default function ApprovalWorkflowsDecisionPacket() {
     </section>
   );
 }
+
