@@ -23,25 +23,25 @@ const paymentItems: PaymentItem[] = [
   {
     title: "Escrow Protection",
     description: "Milestone-linked funding and controlled release",
-    href: "/payment-protection",
+    href: "/escrow-protection",
     icon: <ShieldCheck className="size-4 text-[#334155] group-hover/item:text-[#0B6E69] transition-colors" strokeWidth={1.5} />,
   },
   {
     title: "Payments & Payouts",
     description: "Funding, settlement and professional payouts",
-    href: "/payment-protection/billing",
+    href: "/payments-payouts",
     icon: <CreditCard className="size-4 text-[#334155] group-hover/item:text-[#0B6E69] transition-colors" strokeWidth={1.5} />,
   },
   {
     title: "Dispute Resolution",
     description: "Evidence-led holds, mediation and governed resolution",
-    href: "/payment-protection/releases",
+    href: "/dispute-resolution",
     icon: <Scale className="size-4 text-[#334155] group-hover/item:text-[#0B6E69] transition-colors" strokeWidth={1.5} />,
   },
   {
     title: "Refunds & Cancellations",
     description: "Policy-based cancellation and refund handling",
-    href: "/payment-protection/releases",
+    href: "/refund-cancellation",
     icon: <RotateCcw className="size-4 text-[#334155] group-hover/item:text-[#0B6E69] transition-colors" strokeWidth={1.5} />,
   },
   {
@@ -171,14 +171,14 @@ export default function PaymentProtectionDropdown() {
           {/* Action Buttons */}
           <div className="mt-4 flex flex-col items-center">
             <Link
-              href="/payment-protection"
+              href="/escrow-protection"
               className="w-full h-11 bg-[#0F172A] hover:bg-[#1E293B] text-white rounded-full flex items-center justify-center gap-2 text-sm font-bold font-['Schibsted_Grotesk'] transition-all shadow-md group/btn"
             >
               <span>How Escrow Works</span>
               <ArrowRight className="size-4 text-white group-hover/btn:translate-x-1 transition-transform" strokeWidth={1.75} />
             </Link>
             <Link
-              href="/payment-protection/releases"
+              href="/dispute-resolution"
               className="text-sm font-semibold text-[#52606D] hover:text-[#0F172A] font-['Schibsted_Grotesk'] leading-5 text-center mt-2.5 py-1 transition-colors"
             >
               Dispute resolution

@@ -1,0 +1,13 @@
+export { PaymentsHero } from './PaymentsHero';
+export { PaymentsSubNav } from './PaymentsSubNav';
+export { PaymentsConfidence } from './PaymentsConfidence';
+export { PaymentsHowItWorks } from './PaymentsHowItWorks';
+export { PaymentsBuyerFunding } from './PaymentsBuyerFunding';
+export { PaymentsPayoutWorkspace } from './PaymentsPayoutWorkspace';
+export { PaymentsDependencies } from './PaymentsDependencies';
+export { PaymentsFees } from './PaymentsFees';
+export { PaymentsRecords } from './PaymentsRecords';
+export { PaymentsAvailability } from './PaymentsAvailability';
+export { PaymentsImageStrip } from './PaymentsImageStrip';
+export { PaymentsFaq } from './PaymentsFaq';
+export { PaymentsCtaBanner } from './PaymentsCtaBanner';
