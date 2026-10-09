@@ -47,7 +47,7 @@ const contractItems: ContractItem[] = [
   {
     title: "Audit & Reporting",
     description: "Trace decisions, changes, approvals and engagement history",
-    href: "/contracts-and-controls/engagement-controls",
+    href: "/audit-and-reporting",
     icon: <BarChart3 className="size-4 text-[#334155] group-hover/item:text-[#0B6E69] transition-colors" strokeWidth={1.5} />,
   },
 ];
