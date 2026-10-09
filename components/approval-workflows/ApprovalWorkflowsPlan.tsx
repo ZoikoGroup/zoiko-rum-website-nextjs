@@ -1,24 +1,24 @@
 "use client";
 
 import React from "react";
-import { Check, Database } from "lucide-react";
+import { Check } from "lucide-react";
 
 export default function ApprovalWorkflowsPlan() {
   return (
-    <section id="approval-plan" className="w-full bg-white py-24 border-b border-stone-200">
+    <section id="approval-plan" className="w-full bg-white py-24 border-t border-b border-stone-300">
       <div className="max-w-[1344px] mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
-        <div className="flex flex-col mb-12">
-          <div className="flex items-center gap-2.5 mb-4">
+        <div className="flex flex-col gap-4 mb-12">
+          <div className="flex items-center gap-2.5">
             <div className="w-4 h-px bg-teal-800" />
-            <span className="text-teal-800 text-xs font-normal uppercase tracking-widest">
+            <span className="text-teal-800 text-xs font-normal font-['Geist_Mono'] uppercase leading-5 tracking-widest">
               APPROVAL PLAN
             </span>
           </div>
 
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-end">
             <div className="lg:col-span-7">
-              <h2 className="text-gray-900 text-4xl sm:text-5xl font-semibold   leading-[1.1] tracking-tight">
+              <h2 className="text-gray-900 text-4xl sm:text-5xl font-semibold font-['Geist'] leading-[51.56px] tracking-tight">
                 The resolved route <br />
                 <span className="font-['Instrument_Serif'] font-normal italic">
                   for one specific decision.
@@ -26,9 +26,9 @@ export default function ApprovalWorkflowsPlan() {
               </h2>
             </div>
             <div className="lg:col-span-5">
-              <p className="text-gray-600 text-base font-normal   leading-relaxed">
-                Policy determines whether an approval is needed. Approval Workflows resolves who must decide, in what
-                order, and under what conditions.
+              <p className="text-gray-600 text-base font-normal font-['Geist'] leading-6">
+                An Approval Plan is derived from policy rules and engagement context,
+                then frozen for the request. Material changes trigger a re-plan.
               </p>
             </div>
           </div>
@@ -37,96 +37,124 @@ export default function ApprovalWorkflowsPlan() {
         {/* 2-Column Content Grid */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
           {/* Left Column (7 cols): Stages Sequence + Fallback Strip */}
-          <div className="lg:col-span-7 bg-[#FBFBFA] rounded-3xl outline outline-1 outline-stone-300 overflow-hidden shadow-xs">
-            <div className="p-6 sm:p-7 flex flex-col gap-3.5">
-              {/* Stage 1: Completed */}
-              <div className="p-4 bg-white rounded-2xl outline outline-1 outline-stone-300 flex items-start justify-between gap-4">
-                <div className="flex items-start gap-4">
-                  <div className="size-11 rounded-xl bg-slate-200 border border-slate-300 flex items-center justify-center shrink-0 mt-0.5">
-                    <Check className="size-5 text-teal-800 stroke-[2.5]" />
-                  </div>
-                  <div>
-                    <h3 className="text-gray-900 text-base font-semibold  ">
-                      Stage 1: Procurement Validation
-                    </h3>
-                    <p className="text-gray-600 text-xs sm:text-sm font-normal   mt-1">
-                      Sequential · Procurement approval role · Approved by Sarah Jenkins (10:42 AM)
-                    </p>
-                  </div>
+          <div className="lg:col-span-7 bg-white rounded-3xl shadow-[0px_40px_70px_-40px_rgba(15,21,27,0.25)] outline outline-1 outline-offset-[-1px] outline-stone-300 overflow-hidden flex flex-col justify-start items-start">
+            {/* Top Bar */}
+            <div className="w-full px-6 py-4 bg-stone-100 border-b border-stone-300 flex flex-wrap justify-between items-center gap-3">
+              <div className="flex flex-col justify-start items-start">
+                <div className="text-gray-900 text-base font-bold font-['Geist'] leading-7">
+                  Approval Plan · Plan Version 3
                 </div>
-                <span className="shrink-0 px-2.5 py-1 bg-slate-200 border border-slate-300 text-teal-800 text-xs rounded-md font-medium">
-                  Completed
-                </span>
+                <div className="text-gray-600 text-xs font-normal font-['Geist'] leading-5">
+                  Derived from Regulated Advisory v6 &amp; Spend Control v2
+                </div>
               </div>
-
-              {/* Stage 2: Active (Dual Quorum) */}
-              <div className="p-4 bg-white rounded-2xl outline outline-2 outline-gray-900 shadow-md flex items-start justify-between gap-4 relative">
-                <div className="flex items-start gap-4">
-                  <div className="size-11 rounded-xl bg-orange-100 border border-orange-200 flex items-center justify-center shrink-0 mt-0.5 text-yellow-800 font-bold text-sm">
-                    02
-                  </div>
-                  <div>
-                    <h3 className="text-gray-900 text-base font-semibold  ">
-                      Stage 2: Budget Owner &amp; Legal Review
-                    </h3>
-                    <p className="text-gray-600 text-xs sm:text-sm font-normal   mt-1">
-                      Parallel — all required · Robert Chen approved (11:06 AM); Elena Vance in review
-                    </p>
-                  </div>
-                </div>
-                <span className="shrink-0 px-2.5 py-1 bg-orange-100 border border-orange-200 text-yellow-800 text-xs rounded-md font-medium">
-                  1 of 2 Complete
-                </span>
-              </div>
-
-              {/* Stage 3: Upcoming */}
-              <div className="p-4 bg-white rounded-2xl outline outline-1 outline-stone-300 flex items-start justify-between gap-4 opacity-80">
-                <div className="flex items-start gap-4">
-                  <div className="size-11 rounded-xl bg-stone-100 border border-stone-200 flex items-center justify-center shrink-0 mt-0.5 text-gray-500 text-sm font-medium">
-                    03
-                  </div>
-                  <div>
-                    <h3 className="text-gray-900 text-base font-semibold  ">
-                      Stage 3: Execution Readiness Checkpoint
-                    </h3>
-                    <p className="text-gray-600 text-xs sm:text-sm font-normal   mt-1">
-                      System state checkpoint · Signals Contracts to open signature execution
-                    </p>
-                  </div>
-                </div>
-                <span className="shrink-0 px-2.5 py-1 bg-stone-100 border border-stone-200 text-gray-600 text-xs rounded-md font-medium">
-                  Upcoming
+              <div className="px-2 pt-[3px] pb-1 bg-orange-100 rounded-md outline outline-1 outline-offset-[-1px] outline-orange-200 flex items-center">
+                <span className="text-yellow-800 text-xs font-normal font-['Geist_Mono'] leading-4 tracking-tight">
+                  In progress · Stage 2 Active
                 </span>
               </div>
             </div>
 
+            {/* Stages Content */}
+            <div className="w-full p-6 flex flex-col justify-start items-start gap-3">
+              {/* Stage 1: Procurement Validation */}
+              <div className="w-full p-3.5 bg-white rounded-2xl outline outline-1 outline-offset-[-1px] outline-stone-300 flex items-center justify-between gap-3.5">
+                <div className="flex items-center gap-3.5">
+                  <div className="size-11 py-3 bg-slate-200 rounded-xl outline outline-1 outline-offset-[-1px] outline-slate-300 flex items-center justify-center shrink-0">
+                    <Check className="size-4 text-teal-800 stroke-[2.5]" />
+                  </div>
+                  <div className="flex flex-col gap-0.5">
+                    <div className="text-gray-900 text-base font-semibold font-['Geist'] leading-6">
+                      Stage 1: Procurement Validation
+                    </div>
+                    <div className="text-gray-600 text-xs font-normal font-['Geist'] leading-5">
+                      Sequential · Procurement approval role · Approved by Sarah Jenkins (10:42 AM)
+                    </div>
+                  </div>
+                </div>
+                <div className="px-2 pt-[3px] pb-1 bg-slate-200 rounded-md outline outline-1 outline-offset-[-1px] outline-slate-300 shrink-0">
+                  <span className="text-teal-800 text-xs font-normal font-['Geist_Mono'] leading-4 tracking-tight">
+                    Completed
+                  </span>
+                </div>
+              </div>
+
+              {/* Stage 2: Budget Owner & Legal Review (Active) */}
+              <div className="w-full p-3.5 bg-white rounded-2xl outline outline-1 outline-offset-[-1px] outline-gray-900 shadow-[inset_0px_0px_0px_1px_rgba(20,26,33,1.00)] flex items-center justify-between gap-3.5">
+                <div className="flex items-center gap-3.5">
+                  <div className="size-11 py-3 bg-orange-100 rounded-xl outline outline-1 outline-offset-[-1px] outline-orange-200 flex items-center justify-center shrink-0">
+                    <span className="text-yellow-800 text-xs font-normal font-['Geist_Mono'] leading-5">
+                      02
+                    </span>
+                  </div>
+                  <div className="flex flex-col gap-0.5">
+                    <div className="text-gray-900 text-base font-semibold font-['Geist'] leading-6">
+                      Stage 2: Budget Owner &amp; Legal Review
+                    </div>
+                    <div className="text-gray-600 text-xs font-normal font-['Geist'] leading-5">
+                      Parallel — all required · Robert Chen approved (11:06 AM); Elena Vance in review
+                    </div>
+                  </div>
+                </div>
+                <div className="px-2 pt-[3px] pb-1 bg-orange-100 rounded-md outline outline-1 outline-offset-[-1px] outline-orange-200 shrink-0">
+                  <span className="text-yellow-800 text-xs font-normal font-['Geist_Mono'] leading-4 tracking-tight">
+                    1 of 2 Complete
+                  </span>
+                </div>
+              </div>
+
+              {/* Stage 3: Execution Readiness Checkpoint */}
+              <div className="w-full p-3.5 bg-white rounded-2xl outline outline-1 outline-offset-[-1px] outline-stone-300 flex items-center justify-between gap-3.5">
+                <div className="flex items-center gap-3.5">
+                  <div className="size-11 py-3 rounded-xl outline outline-1 outline-offset-[-1px] outline-stone-300 flex items-center justify-center shrink-0">
+                    <span className="text-gray-900 text-xs font-normal font-['Geist_Mono'] leading-5">
+                      03
+                    </span>
+                  </div>
+                  <div className="flex flex-col gap-0.5">
+                    <div className="text-gray-900 text-base font-semibold font-['Geist'] leading-6">
+                      Stage 3: Execution Readiness Checkpoint
+                    </div>
+                    <div className="text-gray-600 text-xs font-normal font-['Geist'] leading-5">
+                      System state checkpoint · Signals Contracts to open signature execution
+                    </div>
+                  </div>
+                </div>
+                <div className="px-2 pt-[3px] pb-1 bg-white rounded-md outline outline-1 outline-offset-[-1px] outline-stone-300 shrink-0">
+                  <span className="text-gray-600 text-xs font-normal font-['Geist_Mono'] leading-4 tracking-tight">
+                    Upcoming
+                  </span>
+                </div>
+              </div>
+            </div>
+
             {/* Bottom 3 Principles / Fallback strip */}
-            <div className="grid grid-cols-1 md:grid-cols-3 divide-y md:divide-y-0 md:divide-x divide-stone-300 border-t border-stone-300 bg-stone-100/70 p-5 sm:p-6">
-              <div className="pb-4 md:pb-0 md:pr-4 flex flex-col gap-1">
-                <span className="text-zinc-500 text-xs font-bold   uppercase tracking-wider">
+            <div className="w-full px-6 py-4 bg-stone-100 border-t border-stone-300 grid grid-cols-1 md:grid-cols-3 gap-4">
+              <div className="flex flex-col justify-start items-start gap-1">
+                <div className="text-zinc-500 text-xs font-bold font-['Geist'] uppercase leading-5">
                   FALLBACK
-                </span>
-                <p className="text-gray-900 text-sm font-normal   leading-snug">
+                </div>
+                <div className="text-gray-900 text-sm font-normal font-['Geist'] leading-5">
                   Authorized delegate where active
-                </p>
+                </div>
               </div>
 
-              <div className="py-4 md:py-0 md:px-4 flex flex-col gap-1">
-                <span className="text-zinc-500 text-xs font-bold   uppercase tracking-wider">
+              <div className="flex flex-col justify-start items-start gap-1">
+                <div className="text-zinc-500 text-xs font-bold font-['Geist'] uppercase leading-5">
                   ESCALATION
-                </span>
-                <p className="text-gray-900 text-sm font-normal   leading-snug">
+                </div>
+                <div className="text-gray-900 text-sm font-normal font-['Geist'] leading-5">
                   Reminder → escalation contact. Never auto-approves.
-                </p>
+                </div>
               </div>
 
-              <div className="pt-4 md:pt-0 md:pl-4 flex flex-col gap-1">
-                <span className="text-zinc-500 text-xs font-bold   uppercase tracking-wider">
+              <div className="flex flex-col justify-start items-start gap-1">
+                <div className="text-zinc-500 text-xs font-bold font-['Geist'] uppercase leading-5">
                   REAPPROVAL
-                </span>
-                <p className="text-gray-900 text-sm font-normal   leading-snug">
+                </div>
+                <div className="text-gray-900 text-sm font-normal font-['Geist'] leading-5">
                   Material contract change invalidates prior approval.
-                </p>
+                </div>
               </div>
             </div>
           </div>
@@ -134,51 +162,51 @@ export default function ApprovalWorkflowsPlan() {
           {/* Right Column (5 cols): Stage 2 Detail Dark Card + Recorded Metadata */}
           <div className="lg:col-span-5 flex flex-col gap-4">
             {/* Dark Card */}
-            <div className="bg-[#111822] rounded-3xl p-6 sm:p-7 text-white border border-slate-800 shadow-lg">
-              <div className="flex items-center gap-2.5 mb-3">
-                <div className="w-4 h-px bg-emerald-300" />
-                <span className="text-emerald-300 text-xs font-normal uppercase tracking-widest">
+            <div className="p-6 bg-neutral-900 rounded-3xl flex flex-col justify-start items-start gap-3.5 text-white">
+              <div className="flex items-center gap-2.5 pb-1">
+                <div className="w-4 h-px bg-emerald-200" />
+                <span className="text-emerald-200 text-xs font-normal font-['Geist_Mono'] uppercase leading-5 tracking-widest">
                   STAGE 2 DETAIL
                 </span>
               </div>
 
-              <h3 className="text-white text-xl font-semibold   mb-4">
+              <div className="text-white text-xl font-semibold font-['Geist'] leading-9">
                 Budget Owner &amp; Legal Review
-              </h3>
+              </div>
 
-              <div className="space-y-2.5">
-                <div className="p-3 bg-gray-900/90 rounded-xl border border-slate-800">
-                  <div className="text-gray-400 text-[10px] font-normal uppercase tracking-wider">
+              <div className="w-full flex flex-col gap-2.5">
+                <div className="px-3 pt-3 pb-4 bg-gray-900 rounded-xl outline outline-1 outline-offset-[-1px] outline-slate-800 flex flex-col gap-1">
+                  <div className="text-gray-400 text-[10px] font-normal font-['Geist_Mono'] uppercase leading-4 tracking-wide">
                     ROUTING MODE
                   </div>
-                  <div className="text-white text-sm font-medium   mt-0.5">
+                  <div className="text-white text-sm font-normal font-['Geist'] leading-5">
                     Parallel · All Required
                   </div>
                 </div>
 
-                <div className="p-3 bg-gray-900/90 rounded-xl border border-slate-800">
-                  <div className="text-gray-400 text-[10px] font-normal uppercase tracking-wider">
+                <div className="p-3 bg-gray-900 rounded-xl outline outline-1 outline-offset-[-1px] outline-slate-800 flex flex-col gap-1">
+                  <div className="text-gray-400 text-[10px] font-normal font-['Geist_Mono'] uppercase leading-4 tracking-wide">
                     REQUIRED AUTHORITY
                   </div>
-                  <div className="text-white text-sm font-medium   mt-0.5">
+                  <div className="text-white text-sm font-normal font-['Geist'] leading-5">
                     Cost Center Lead + Corporate Counsel
                   </div>
                 </div>
 
-                <div className="p-3 bg-gray-900/90 rounded-xl border border-slate-800">
-                  <div className="text-gray-400 text-[10px] font-normal uppercase tracking-wider">
+                <div className="p-3 bg-gray-900 rounded-xl outline outline-1 outline-offset-[-1px] outline-slate-800 flex flex-col gap-1">
+                  <div className="text-gray-400 text-[10px] font-normal font-['Geist_Mono'] uppercase leading-4 tracking-wide">
                     COMPLETION RULE
                   </div>
-                  <div className="text-white text-sm font-medium   mt-0.5">
+                  <div className="text-white text-sm font-normal font-['Geist'] leading-5">
                     Both parties must record positive approval
                   </div>
                 </div>
 
-                <div className="p-3 bg-gray-900/90 rounded-xl border border-slate-800">
-                  <div className="text-gray-400 text-[10px] font-normal uppercase tracking-wider">
+                <div className="px-3 pt-3 pb-4 bg-gray-900 rounded-xl outline outline-1 outline-offset-[-1px] outline-slate-800 flex flex-col gap-1">
+                  <div className="text-gray-400 text-[10px] font-normal font-['Geist_Mono'] uppercase leading-4 tracking-wide">
                     CURRENT STATUS
                   </div>
-                  <div className="text-white text-sm font-medium   mt-0.5">
+                  <div className="text-white text-sm font-normal font-['Geist'] leading-5">
                     1 Approved, 1 Pending
                   </div>
                 </div>
@@ -186,15 +214,14 @@ export default function ApprovalWorkflowsPlan() {
             </div>
 
             {/* Explanatory Info Card */}
-            <div className="bg-white rounded-2xl outline outline-1 outline-stone-300 p-5 flex flex-col gap-1.5 shadow-2xs">
-              <div className="flex items-center gap-2 text-gray-900 text-sm font-bold  ">
-                <Database className="size-4 text-teal-800" />
-                <span>Every Approval Plan Records:</span>
+            <div className="px-5 py-5 bg-white rounded-2xl outline outline-1 outline-offset-[-1px] outline-stone-300 flex flex-col justify-start items-start gap-2">
+              <div className="text-gray-900 text-sm font-bold font-['Geist'] leading-6">
+                Every Approval Plan Records:
               </div>
-              <p className="text-gray-600 text-sm font-normal   leading-relaxed">
+              <div className="text-gray-600 text-sm font-normal font-['Geist'] leading-5">
                 Request ID, Subject &amp; Version Hash, Rule Inputs, Plan Version, Step Sequence, Approver Roles,
                 Evidence Pointers, and Downstream Triggers.
-              </p>
+              </div>
             </div>
           </div>
         </div>
@@ -202,3 +229,4 @@ export default function ApprovalWorkflowsPlan() {
     </section>
   );
 }
+

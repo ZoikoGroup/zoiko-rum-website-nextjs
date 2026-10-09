@@ -28,7 +28,7 @@ export const primaryNav: NavGroup[] = [
       { label: "Smart Contracts", href: "/contracts-and-controls/contracts", description: "Enforceable cross-border digital contracts." },
       { label: "Statements of Work", href: "/contracts-and-controls/sow", description: "Defined scope, deliverables and timelines." },
       { label: "Milestones & Approvals", href: "/contracts-and-controls/milestones", description: "Structured check-ins and sign-offs." },
-      { label: "Engagement Controls", href: "/contracts-and-controls/engagement-controls", description: "Governance policies, audit trails and records." },
+      { label: "Engagement Controls", href: "/audit-and-reporting", description: "Governance policies, audit trails and records." },
     ],
   },
   {

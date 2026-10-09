@@ -34,6 +34,10 @@ body {
   overflow-x: hidden;
 }
 
+[class*="Geist"]:not([class*="Geist_Mono"]) {
+  font-family: var(--font-schibsted), 'Schibsted Grotesk', -apple-system, sans-serif !important;
+}
+
 [class*="Instrument_Serif"] {
   font-family: var(--font-instrument-serif), 'Instrument Serif', Georgia, serif !important;
 }
@@ -41,3 +45,4 @@ body {
 [class*="Geist_Mono"] {
   font-family: var(--font-jetbrains-mono), 'JetBrains Mono', monospace !important;
 }
+
