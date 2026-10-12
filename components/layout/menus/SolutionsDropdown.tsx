@@ -23,19 +23,19 @@ const solutionItems: SolutionItem[] = [
   {
     title: "Enterprise",
     description: "Procurement, policy, approvals and portfolio visibility",
-    href: "/enterprise",
+    href: "/enterprises",
     icon: <Building2 className="size-4 text-[#334155] group-hover/item:text-[#0B6E69] transition-colors" strokeWidth={1.5} />,
   },
   {
     title: "Teams",
     description: "Source and manage specialist capacity",
-    href: "/solutions/teams",
+    href: "/teams",
     icon: <Users className="size-4 text-[#334155] group-hover/item:text-[#0B6E69] transition-colors" strokeWidth={1.5} />,
   },
   {
     title: "Government & Public Sector",
     description: "Controlled procurement and auditable engagement",
-    href: "/solutions/government",
+    href: "/governments",
     icon: <Landmark className="size-4 text-[#334155] group-hover/item:text-[#0B6E69] transition-colors" strokeWidth={1.5} />,
   },
   {
