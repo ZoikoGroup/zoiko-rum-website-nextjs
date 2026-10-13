@@ -1,4 +1,4 @@
-name: Deploy zoikorum
+name: Deploy zoikorum-web
 
 on:
   push:
@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
 
 concurrency:
-  group: deploy-zoikorum
+  group: deploy-zoikorum-web
   cancel-in-progress: false
 
 jobs:
@@ -28,11 +28,12 @@ jobs:
       - name: Configure SSH
         env:
           VM_HOST: ${{ secrets.VM_HOST }}
-          VM_SSH_KEY: ${{ secrets.VM_SSH_KEY }}
+          VM_SSH_KEY_B64: ${{ secrets.VM_SSH_KEY_B64 }}
         run: |
           mkdir -p ~/.ssh
-          echo "$VM_SSH_KEY" > ~/.ssh/id_ed25519
+          echo "$VM_SSH_KEY_B64" | base64 -d > ~/.ssh/id_ed25519
           chmod 600 ~/.ssh/id_ed25519
+          ssh-keygen -y -f ~/.ssh/id_ed25519 > /dev/null
           ssh-keyscan -H "$VM_HOST" >> ~/.ssh/known_hosts
 
       - name: Sync files to VM
@@ -43,7 +44,7 @@ jobs:
           rsync -az --delete \
             --exclude node_modules --exclude .git --exclude .github \
             --exclude '.env*' --exclude .deployed-lock --exclude .next/cache \
-            ./ "$VM_USER@$VM_HOST:~/zoikorum/"
+            ./ "$VM_USER@$VM_HOST:~/zoikorum-web/"
 
       - name: Install deps if changed and restart
         env:
@@ -51,12 +52,12 @@ jobs:
           VM_USER: ${{ secrets.VM_USER }}
         run: |
           ssh "$VM_USER@$VM_HOST" 'set -e
-            cd ~/zoikorum
+            cd ~/zoikorum-web
             if ! cmp -s package-lock.json .deployed-lock; then
               npm ci
               cp package-lock.json .deployed-lock
             fi
-            pm2 restart zoikorum --update-env
+            pm2 restart zoikorum-web --update-env
             pm2 save'
 
       - name: Health check
