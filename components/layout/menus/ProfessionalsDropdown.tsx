@@ -24,7 +24,7 @@ const professionalItems: ProfessionalItem[] = [
   {
     title: "Find Professionals",
     description: "Search and compare professional expertise",
-    href: "/marketplace",
+    href: "/find-professionals",
     icon: <Search className="size-4 text-[#334155] group-hover/item:text-[#0B6E69] transition-colors" strokeWidth={1.5} />,
   },
   {
@@ -36,7 +36,7 @@ const professionalItems: ProfessionalItem[] = [
   {
     title: "Become a Professional",
     description: "Apply to offer services on Zoikorum",
-    href: "/professionals",
+    href: "/become-a-professional",
     icon: <UserPlus className="size-4 text-[#334155] group-hover/item:text-[#0B6E69] transition-colors" strokeWidth={1.5} />,
   },
   {
