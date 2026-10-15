@@ -26,9 +26,9 @@ export const primaryNav: NavGroup[] = [
     href: "/contracts-and-controls",
     links: [
       { label: "Smart Contracts", href: "/contracts-and-controls/contracts", description: "Enforceable cross-border digital contracts." },
-      { label: "Statements of Work", href: "/contracts-and-controls/sow", description: "Defined scope, deliverables and timelines." },
-      { label: "Milestones & Approvals", href: "/contracts-and-controls/milestones", description: "Structured check-ins and sign-offs." },
-      { label: "Engagement Controls", href: "/audit-and-reporting", description: "Governance policies, audit trails and records." },
+      { label: "Statements of Work", href: "/statements-of-work", description: "Defined scope, deliverables and timelines." },
+      { label: "Milestones & Approvals", href: "/milestones", description: "Structured check-ins and sign-offs." },
+      { label: "Engagement Controls", href: "/engagement-controls", description: "Governance policies, audit trails and records." },
     ],
   },
   {
@@ -105,11 +105,11 @@ export const footerRow1Columns = [
   {
     title: "Contracts & Controls",
     links: [
-      { label: "Contracts", href: "/contracts-and-controls/contracts" },
-      { label: "Statements of Work", href: "/contracts-and-controls/sow" },
-      { label: "Milestones", href: "/contracts-and-controls/milestones" },
-      { label: "Approvals", href: "/contracts-and-controls/approvals" },
-      { label: "Engagement Controls", href: "/contracts-and-controls/controls" },
+      { label: "Contracts", href: "/contracts-and-controls" },
+      { label: "Statements of Work", href: "/statements-of-work" },
+      { label: "Milestones", href: "/milestones" },
+      { label: "Approvals", href: "/approvals" },
+      { label: "Engagement Controls", href: "/engagement-controls" },
       { label: "Records & Exports", href: "/contracts-and-controls/records" },
     ],
   },
