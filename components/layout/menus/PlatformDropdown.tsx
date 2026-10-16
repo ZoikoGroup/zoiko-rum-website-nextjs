@@ -42,7 +42,7 @@ const platformItems: MenuItem[] = [
   {
     title: "Security & Compliance",
     description: "Security, privacy, governance and control framework",
-    href: "/security",
+    href: "/security-compliance",
     icon: <Lock className="size-4 text-[#334155] group-hover/item:text-[#0B6E69] transition-colors" strokeWidth={1.5} />,
   },
   {

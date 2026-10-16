@@ -23,13 +23,13 @@ const contractItems: ContractItem[] = [
   {
     title: "Contracts & SOWs",
     description: "Standard and custom engagement agreements",
-    href: "/contracts-and-controls/contracts",
+    href: "/statements-of-work",
     icon: <FileText className="size-4 text-[#334155] group-hover/item:text-[#0B6E69] transition-colors" strokeWidth={1.5} />,
   },
   {
     title: "Milestones & Deliverables",
     description: "Define acceptance criteria, evidence and delivery stages",
-    href: "/contracts-and-controls/milestones",
+    href: "/milestones",
     icon: <Flag className="size-4 text-[#334155] group-hover/item:text-[#0B6E69] transition-colors" strokeWidth={1.5} />,
   },
   {

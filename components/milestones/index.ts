@@ -1,0 +1,12 @@
+export { default as MilestonesAndDeliverables } from "./MilestonesAndDeliverables";
+export { default as WhatMilestonesMakeClear } from "./WhatMilestonesMakeClear";
+export { default as MilestoneLifecycle } from "./MilestoneLifecycle";
+export { default as MilestoneAnatomy } from "./MilestoneAnatomy";
+export { default as EvidenceSubmission } from "./EvidenceSubmission";
+export { default as MilestoneAcceptanceContext } from "./MilestoneAcceptanceContext";
+export { default as StaleStateAndVersioning } from "./StaleStateAndVersioning";
+export { default as PaymentRelationship } from "./PaymentRelationship";
+export { default as ForBuyersAndProfessionals } from "./ForBuyersAndProfessionals";
+export { default as ThreeImageCards } from "./ThreeImageCards";
+export { default as MilestoneFAQ } from "./MilestoneFAQ";
+export { default as MilestoneGetStarted } from "./MilestoneGetStarted";
