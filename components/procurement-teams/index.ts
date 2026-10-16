@@ -1,0 +1,14 @@
+export { default as SourceProfessionalExpertise } from "./SourceProfessionalExpertise";
+export { default as MarketplaceSpeedProcurementDiscipline } from "./MarketplaceSpeedProcurementDiscipline";
+export { default as ProcurementFollowsTheWholeEngagement } from "./ProcurementFollowsTheWholeEngagement";
+export { default as ReadTheRequirementsDontRewriteThem } from "./ReadTheRequirementsDontRewriteThem";
+export { default as DimensionsNotALowRiskScore } from "./DimensionsNotALowRiskScore";
+export { default as WhoCanDecideWhatOnWhichVersion } from "./WhoCanDecideWhatOnWhichVersion";
+export { default as CommercialControlsConnectedEachWithItsOwner } from "./CommercialControlsConnectedEachWithItsOwner";
+export { default as EveryActiveEngagementSourceLinked } from "./EveryActiveEngagementSourceLinked";
+export { default as WhenSomethingChangesTheRecordSaysSo } from "./WhenSomethingChangesTheRecordSaysSo";
+export { default as WhatProcurementCanRetainAndWhyItMatters } from "./WhatProcurementCanRetainAndWhyItMatters";
+export { default as EvaluateEnterpriseReadinessSafely } from "./EvaluateEnterpriseReadinessSafely";
+export { default as ChooseYourNextStep } from "./ChooseYourNextStep";
+export { default as ProcurementTeamsAnswered } from "./ProcurementTeamsAnswered";
+export { default as SourceExpertiseKeepControl } from "./SourceExpertiseKeepControl";
