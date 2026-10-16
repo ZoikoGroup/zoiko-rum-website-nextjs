@@ -32,6 +32,7 @@ export const primaryNav: NavGroup[] = [
       { label: "Statements of Work", href: "/statements-of-work", description: "Defined scope, deliverables and timelines." },
       { label: "Milestones & Approvals", href: "/milestones", description: "Structured check-ins and sign-offs." },
       { label: "Engagement Controls", href: "/engagement-controls", description: "Governance policies, audit trails and records." },
+      { label: "Records & Exports", href: "/records-and-exports", description: "Connected records and permissioned, scoped exports." },
     ],
   },
   {
@@ -103,7 +104,7 @@ export const footerRow1Columns = [
     title: "Enterprise",
     links: [
       { label: "Enterprise Access", href: "/enterprises" },
-      { label: "Request a Demo", href: "/enterprise/demo" },
+      { label: "Request a Demo", href: "/request-demo" },
       { label: "Procurement Teams", href: "/enterprise/procurement" },
       { label: "Legal & Compliance Teams", href: "/enterprise/compliance" },
       { label: "Finance Teams", href: "/enterprise/finance" },
@@ -118,7 +119,7 @@ export const footerRow1Columns = [
       { label: "Milestones", href: "/milestones" },
       { label: "Approvals", href: "/approvals" },
       { label: "Engagement Controls", href: "/engagement-controls" },
-      { label: "Records & Exports", href: "/audit-and-reporting" },
+      { label: "Records & Exports", href: "/records-and-exports" },
     ],
   },
   {

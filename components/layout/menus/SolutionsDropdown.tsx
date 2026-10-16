@@ -159,14 +159,14 @@ export default function SolutionsDropdown() {
           {/* Action Buttons */}
           <div className="mt-4 flex flex-col items-center">
             <Link
-              href="/enterprises"
+              href="/request-demo"
               className="w-full h-11 bg-[#0F172A] hover:bg-[#1E293B] text-white rounded-full flex items-center justify-center gap-2 text-sm font-bold font-['Schibsted_Grotesk'] transition-all shadow-md group/btn"
             >
               <span>Request Enterprise Demo</span>
               <ArrowRight className="size-4 text-white group-hover/btn:translate-x-1 transition-transform" strokeWidth={1.75} />
             </Link>
             <Link
-              href="/enterprises"
+              href="/request-demo"
               className="text-sm font-semibold text-[#52606D] hover:text-[#0F172A] font-['Schibsted_Grotesk'] leading-5 text-center mt-2.5 py-1 transition-colors"
             >
               Explore Enterprise

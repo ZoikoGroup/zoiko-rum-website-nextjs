@@ -10,6 +10,7 @@ import {
   BarChart3,
   ClipboardCheck,
   Gauge,
+  FileDown,
   ChevronRight,
   ArrowRight,
 } from "lucide-react";
@@ -63,6 +64,12 @@ const contractItems: ContractItem[] = [
     description: "Governance policies, limits and controls for every engagement",
     href: "/engagement-controls",
     icon: <Gauge className="size-4 text-[#334155] group-hover/item:text-[#0B6E69] transition-colors" strokeWidth={1.5} />,
+  },
+  {
+    title: "Records & Exports",
+    description: "Connected engagement records and permissioned, scoped exports",
+    href: "/records-and-exports",
+    icon: <FileDown className="size-4 text-[#334155] group-hover/item:text-[#0B6E69] transition-colors" strokeWidth={1.5} />,
   },
 ];
 
@@ -175,7 +182,7 @@ export default function ContractsControlsDropdown() {
           {/* Action Buttons */}
           <div className="mt-4 flex flex-col items-center">
             <Link
-              href="/enterprises"
+              href="/request-demo"
               className="w-full h-11 bg-[#0F172A] hover:bg-[#1E293B] text-white rounded-full flex items-center justify-center gap-2 text-sm font-bold font-['Schibsted_Grotesk'] transition-all shadow-md group/btn"
             >
               <span>Request Enterprise Demo</span>
