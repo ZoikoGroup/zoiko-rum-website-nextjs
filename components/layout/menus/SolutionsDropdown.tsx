@@ -8,6 +8,7 @@ import {
   Landmark,
   TrendingUp,
   Briefcase,
+  Scale,
   ChevronRight,
   ArrowRight,
 } from "lucide-react";
@@ -37,6 +38,12 @@ const solutionItems: SolutionItem[] = [
     description: "Controlled procurement and auditable engagement",
     href: "/governments",
     icon: <Landmark className="size-4 text-[#334155] group-hover/item:text-[#0B6E69] transition-colors" strokeWidth={1.5} />,
+  },
+  {
+    title: "Legal & Compliance",
+    description: "Authority, evidence and control for external expertise",
+    href: "/legal-compliance",
+    icon: <Scale className="size-4 text-[#334155] group-hover/item:text-[#0B6E69] transition-colors" strokeWidth={1.5} />,
   },
   {
     title: "Startups & Growth Companies",

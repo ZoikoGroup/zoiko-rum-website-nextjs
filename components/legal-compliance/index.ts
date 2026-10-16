@@ -1,0 +1,15 @@
+export { LegalHero } from './LegalHero';
+export { LegalProofs } from './LegalProofs';
+export { LegalTeams } from './LegalTeams';
+export { LegalLifecycle } from './LegalLifecycle';
+export { LegalRequirements } from './LegalRequirements';
+export { LegalQualification } from './LegalQualification';
+export { LegalAuthority } from './LegalAuthority';
+export { LegalContracts } from './LegalContracts';
+export { LegalWorkspace } from './LegalWorkspace';
+export { LegalPrivacy } from './LegalPrivacy';
+export { LegalExceptions } from './LegalExceptions';
+export { LegalEvidence } from './LegalEvidence';
+export { LegalCrossBorder } from './LegalCrossBorder';
+export { LegalIntegration } from './LegalIntegration';
+export { LegalFaq } from './LegalFaq';

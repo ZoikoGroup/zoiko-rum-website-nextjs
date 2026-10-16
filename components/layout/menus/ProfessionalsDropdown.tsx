@@ -28,9 +28,9 @@ const professionalItems: ProfessionalItem[] = [
     icon: <Search className="size-4 text-[#334155] group-hover/item:text-[#0B6E69] transition-colors" strokeWidth={1.5} />,
   },
   {
-    title: "Browse Categories",
-    description: "Explore professional-services categories",
-    href: "/find-professionals",
+    title: "Browse Services",
+    description: "Explore professional services by outcome or discipline",
+    href: "/browse-services",
     icon: <LayoutGrid className="size-4 text-[#334155] group-hover/item:text-[#0B6E69] transition-colors" strokeWidth={1.5} />,
   },
   {

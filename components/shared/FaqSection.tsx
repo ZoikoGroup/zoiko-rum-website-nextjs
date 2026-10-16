@@ -14,7 +14,7 @@ interface FaqSectionProps {
   /** Heading lines before the accent word, e.g. ["Escrow", "Protection,"] */
   titleLines: string[];
   accent: string;
-  image: { src: string; alt: string };
+  image?: { src: string; alt: string };
   link: { label: string; href: string };
   faqs: FaqItem[];
 }
@@ -48,15 +48,17 @@ export const FaqSection: React.FC<FaqSectionProps> = ({ titleLines, accent, imag
               </h2>
             </div>
 
-            <div className="relative h-72 rounded-3xl overflow-hidden bg-stone-300">
-              <Image
-                src={image.src}
-                alt={image.alt}
-                fill
-                className="object-cover"
-                sizes="(max-width: 1024px) 100vw, 410px"
-              />
-            </div>
+            {image && (
+              <div className="relative h-72 rounded-3xl overflow-hidden bg-stone-300">
+                <Image
+                  src={image.src}
+                  alt={image.alt}
+                  fill
+                  className="object-cover"
+                  sizes="(max-width: 1024px) 100vw, 410px"
+                />
+              </div>
+            )}
 
             <Link
               href={link.href}
