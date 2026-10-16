@@ -81,7 +81,7 @@ export const footerRow1Columns = [
     title: "Marketplace",
     links: [
       { label: "Find Professionals", href: "/find-professionals" },
-      { label: "Browse Services", href: "/marketplace/services" },
+      { label: "Browse Services", href: "/browse-services" },
       { label: "Browse Categories", href: "/marketplace/categories" },
       { label: "How Zoikorum Works", href: "/how-it-works" },
       { label: "Key Features", href: "/key-features" },
