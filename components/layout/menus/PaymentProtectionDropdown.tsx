@@ -47,7 +47,7 @@ const paymentItems: PaymentItem[] = [
   {
     title: "Payment Security",
     description: "Controls, reconciliation and transaction protection",
-    href: "/payment-protection",
+    href: "/escrow-protection",
     icon: <Lock className="size-4 text-[#334155] group-hover/item:text-[#0B6E69] transition-colors" strokeWidth={1.5} />,
   },
 ];
@@ -135,7 +135,7 @@ export default function PaymentProtectionDropdown() {
               Availability varies by jurisdiction and program terms.
             </span>
             <Link
-              href="/payment-protection"
+              href="/escrow-protection"
               className="text-sm font-bold text-[#0B6E69] font-['Schibsted_Grotesk'] leading-5 hover:underline transition-colors"
             >
               Read payment terms

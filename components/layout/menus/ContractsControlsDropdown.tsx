@@ -8,6 +8,8 @@ import {
   SlidersHorizontal,
   ListChecks,
   BarChart3,
+  ClipboardCheck,
+  Gauge,
   ChevronRight,
   ArrowRight,
 } from "lucide-react";
@@ -50,6 +52,18 @@ const contractItems: ContractItem[] = [
     href: "/audit-and-reporting",
     icon: <BarChart3 className="size-4 text-[#334155] group-hover/item:text-[#0B6E69] transition-colors" strokeWidth={1.5} />,
   },
+  {
+    title: "Approvals",
+    description: "Review, approve and sign off on milestones and deliverables",
+    href: "/approvals",
+    icon: <ClipboardCheck className="size-4 text-[#334155] group-hover/item:text-[#0B6E69] transition-colors" strokeWidth={1.5} />,
+  },
+  {
+    title: "Engagement Controls",
+    description: "Governance policies, limits and controls for every engagement",
+    href: "/engagement-controls",
+    icon: <Gauge className="size-4 text-[#334155] group-hover/item:text-[#0B6E69] transition-colors" strokeWidth={1.5} />,
+  },
 ];
 
 export default function ContractsControlsDropdown() {
@@ -64,7 +78,7 @@ export default function ContractsControlsDropdown() {
 
         {/* Title and Subtitle */}
         <div className="flex flex-col justify-start items-start">
-          <Link href="/contract-controls" className="hover:text-[#0B6E69] transition-colors">
+          <Link href="/contracts-and-controls" className="hover:text-[#0B6E69] transition-colors">
             <h3 className="text-lg font-bold text-black font-['Schibsted_Grotesk'] leading-7">
               Contracts &amp; Controls
             </h3>
@@ -125,7 +139,7 @@ export default function ContractsControlsDropdown() {
               Need controls for your organization?
             </span>
             <Link
-              href="/enterprise"
+              href="/enterprises"
               className="text-sm font-bold text-[#0B6E69] font-['Schibsted_Grotesk'] leading-5 hover:underline transition-colors"
             >
               Explore Enterprise
@@ -161,14 +175,14 @@ export default function ContractsControlsDropdown() {
           {/* Action Buttons */}
           <div className="mt-4 flex flex-col items-center">
             <Link
-              href="/enterprise"
+              href="/enterprises"
               className="w-full h-11 bg-[#0F172A] hover:bg-[#1E293B] text-white rounded-full flex items-center justify-center gap-2 text-sm font-bold font-['Schibsted_Grotesk'] transition-all shadow-md group/btn"
             >
               <span>Request Enterprise Demo</span>
               <ArrowRight className="size-4 text-white group-hover/btn:translate-x-1 transition-transform" strokeWidth={1.75} />
             </Link>
             <Link
-              href="/enterprise"
+              href="/enterprises"
               className="text-sm font-semibold text-[#52606D] hover:text-[#0F172A] font-['Schibsted_Grotesk'] leading-5 text-center mt-2.5 py-1 transition-colors"
             >
               Request procurement pack
