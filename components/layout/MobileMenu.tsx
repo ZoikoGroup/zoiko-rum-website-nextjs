@@ -101,7 +101,7 @@ export default function MobileMenu({ open, onClose }: MobileMenuProps) {
                 </SweepLink>
 
                 <SweepLink
-                  href="/enterprise"
+                  href="/enterprises"
                   onClick={onClose}
                   className="w-full justify-center gap-2 rounded-full border-2 border-[#10D096] bg-[#10D096] py-3 text-sm font-bold text-[#0B1520] shadow-[0_0_20px_rgba(16,208,150,0.3)]"
                   fillClassName="bg-white"

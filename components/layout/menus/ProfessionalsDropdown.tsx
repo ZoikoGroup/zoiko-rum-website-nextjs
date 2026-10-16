@@ -30,7 +30,7 @@ const professionalItems: ProfessionalItem[] = [
   {
     title: "Browse Categories",
     description: "Explore professional-services categories",
-    href: "/marketplace",
+    href: "/find-professionals",
     icon: <LayoutGrid className="size-4 text-[#334155] group-hover/item:text-[#0B6E69] transition-colors" strokeWidth={1.5} />,
   },
   {
@@ -42,7 +42,7 @@ const professionalItems: ProfessionalItem[] = [
   {
     title: "Verification & Trust Tiers",
     description: "Understand verification and trust status",
-    href: "/trust",
+    href: "/professional-tiers",
     icon: <Layers className="size-4 text-[#334155] group-hover/item:text-[#0B6E69] transition-colors" strokeWidth={1.5} />,
   },
   {
@@ -124,7 +124,7 @@ export default function ProfessionalsDropdown() {
               Looking for someone specific?
             </span>
             <Link
-              href="/marketplace"
+              href="/find-professionals"
               className="text-sm font-bold text-[#0B6E69] font-['Schibsted_Grotesk'] leading-5 hover:underline transition-colors"
             >
               Search the marketplace
@@ -160,14 +160,14 @@ export default function ProfessionalsDropdown() {
           {/* Action Buttons */}
           <div className="mt-4 flex flex-col items-center">
             <Link
-              href="/professionals"
+              href="/become-a-professional"
               className="w-full h-11 bg-[#0F172A] hover:bg-[#1E293B] text-white rounded-full flex items-center justify-center gap-2 text-sm font-bold font-['Schibsted_Grotesk'] transition-all shadow-md group/btn"
             >
               <span>Become a Professional</span>
               <ArrowRight className="size-4 text-white group-hover/btn:translate-x-1 transition-transform" strokeWidth={1.75} />
             </Link>
             <Link
-              href="/trust"
+              href="/professional-tiers"
               className="text-sm font-semibold text-[#52606D] hover:text-[#0F172A] font-['Schibsted_Grotesk'] leading-5 text-center mt-2.5 py-1 transition-colors"
             >
               See the verification process

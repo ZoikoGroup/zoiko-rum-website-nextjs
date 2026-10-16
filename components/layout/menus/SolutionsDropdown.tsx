@@ -41,13 +41,13 @@ const solutionItems: SolutionItem[] = [
   {
     title: "Startups & Growth Companies",
     description: "Access specialist expertise without permanent headcount",
-    href: "/solutions/startups",
+    href: "/startups",
     icon: <TrendingUp className="size-4 text-[#334155] group-hover/item:text-[#0B6E69] transition-colors" strokeWidth={1.5} />,
   },
   {
     title: "Professional Firms",
     description: "Extend delivery capacity with verified specialists",
-    href: "/professionals",
+    href: "/find-professionals",
     icon: <Briefcase className="size-4 text-[#334155] group-hover/item:text-[#0B6E69] transition-colors" strokeWidth={1.5} />,
   },
 ];
@@ -159,14 +159,14 @@ export default function SolutionsDropdown() {
           {/* Action Buttons */}
           <div className="mt-4 flex flex-col items-center">
             <Link
-              href="/enterprise"
+              href="/enterprises"
               className="w-full h-11 bg-[#0F172A] hover:bg-[#1E293B] text-white rounded-full flex items-center justify-center gap-2 text-sm font-bold font-['Schibsted_Grotesk'] transition-all shadow-md group/btn"
             >
               <span>Request Enterprise Demo</span>
               <ArrowRight className="size-4 text-white group-hover/btn:translate-x-1 transition-transform" strokeWidth={1.75} />
             </Link>
             <Link
-              href="/enterprise"
+              href="/enterprises"
               className="text-sm font-semibold text-[#52606D] hover:text-[#0F172A] font-['Schibsted_Grotesk'] leading-5 text-center mt-2.5 py-1 transition-colors"
             >
               Explore Enterprise

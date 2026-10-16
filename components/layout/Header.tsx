@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useRef, useEffect } from "react";
+import { useState, useRef } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Container, Logo, SweepLink } from "@/components/shared";
@@ -13,11 +13,13 @@ export default function Header() {
   const [activeDropdown, setActiveDropdown] = useState<string | null>(null);
   const timeoutRef = useRef<NodeJS.Timeout | null>(null);
   const pathname = usePathname();
+  const [prevPathname, setPrevPathname] = useState(pathname);
 
   // Close dropdown on route change
-  useEffect(() => {
+  if (prevPathname !== pathname) {
+    setPrevPathname(pathname);
     setActiveDropdown(null);
-  }, [pathname]);
+  }
 
   const handleMouseEnter = (label: string) => {
     if (timeoutRef.current) {
@@ -106,7 +108,7 @@ export default function Header() {
 
           {/* Enterprise Access button with signature sweep */}
           <SweepLink
-            href="/enterprise"
+            href="/enterprises"
             className="items-center justify-center gap-2 rounded-full border-2 border-[#10D096] bg-[#10D096] px-5 py-2.5 text-sm font-bold text-[#0B1520] shadow-[0_0_20px_rgba(16,208,150,0.3)] transition-all duration-300 hover:shadow-[0_0_25px_rgba(16,208,150,0.5)]"
             fillClassName="bg-white"
             hoverTextClassName="group-hover/sweep:text-[#0B1520]"

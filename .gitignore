@@ -42,3 +42,24 @@ next-env.d.ts
 
 # scratch
 scratch/
+
+# OS / editor temp files
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.swp
+*.swo
+*~
+
+# logs and temp
+*.log
+*.tmp
+*.bak
+*.orig
+.eslintcache
+
+# local tooling (machine-specific)
+.claude/settings.local.json
+.mcp.json

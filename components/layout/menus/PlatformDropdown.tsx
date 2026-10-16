@@ -3,7 +3,6 @@
 import Image from "next/image";
 import Link from "next/link";
 import {
-  Phone,
   Store,
   ShieldCheck,
   Lock,
@@ -11,6 +10,9 @@ import {
   ChevronRight,
   ArrowRight,
   Route,
+  Sparkles,
+  Trophy,
+  Info,
 } from "lucide-react";
 
 interface MenuItem {
@@ -30,13 +32,13 @@ const platformItems: MenuItem[] = [
   {
     title: "Marketplace",
     description: "Discover expertise by category, capability, location and availability",
-    href: "/marketplace",
+    href: "/find-professionals",
     icon: <Store className="size-4 text-[#334155] group-hover/item:text-[#0B6E69] transition-colors" strokeWidth={1.5} />,
   },
   {
     title: "Trust & Verification",
     description: "Identity, credentials, eligibility and trust signals",
-    href: "/trust",
+    href: "/professional-tiers",
     icon: <ShieldCheck className="size-4 text-[#334155] group-hover/item:text-[#0B6E69] transition-colors" strokeWidth={1.5} />,
   },
   {
@@ -48,10 +50,29 @@ const platformItems: MenuItem[] = [
   {
     title: "Pricing",
     description: "Buyer, professional and enterprise commercial model",
-    href: "/pricing",
+    href: "/pricing-plans",
     icon: <Tag className="size-4 text-[#334155] group-hover/item:text-[#0B6E69] transition-colors" strokeWidth={1.5} />,
   },
+  {
+    title: "Key Features",
+    description: "Discovery, vetting, scope, payments and governance in one platform",
+    href: "/key-features",
+    icon: <Sparkles className="size-4 text-[#334155] group-hover/item:text-[#0B6E69] transition-colors" strokeWidth={1.5} />,
+  },
+  {
+    title: "Success Stories",
+    description: "How teams run governed engagements on Zoikorum",
+    href: "/success-stories",
+    icon: <Trophy className="size-4 text-[#334155] group-hover/item:text-[#0B6E69] transition-colors" strokeWidth={1.5} />,
+  },
+  {
+    title: "About Zoikorum",
+    description: "Who we are and why we built governed professional services",
+    href: "/about-us",
+    icon: <Info className="size-4 text-[#334155] group-hover/item:text-[#0B6E69] transition-colors" strokeWidth={1.5} />,
+  },
 ];
+
 
 export default function PlatformDropdown() {
   return (
@@ -124,7 +145,7 @@ export default function PlatformDropdown() {
               Not sure where to start?
             </span>
             <Link
-              href="/marketplace"
+              href="/find-professionals"
               className="text-sm font-bold text-[#0B6E69] font-['Schibsted_Grotesk'] leading-5 hover:underline transition-colors"
             >
               Search the marketplace
