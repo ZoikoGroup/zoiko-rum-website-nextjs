@@ -83,10 +83,10 @@ export const footerRow1Columns = [
     links: [
       { label: "Find Professionals", href: "/find-professionals" },
       { label: "Browse Services", href: "/browse-services" },
-      { label: "Browse Categories", href: "/marketplace/categories" },
+      { label: "Browse Categories", href: "/browse-categories" },
       { label: "How Zoikorum Works", href: "/how-it-works" },
       { label: "Key Features", href: "/key-features" },
-      { label: "Post a Requirement", href: "/marketplace/post-requirement" },
+      { label: "Post a Requirement", href: "/post-a-requirement" },
     ],
   },
   {
@@ -105,7 +105,7 @@ export const footerRow1Columns = [
     links: [
       { label: "Enterprise Access", href: "/enterprises" },
       { label: "Request a Demo", href: "/request-demo" },
-      { label: "Procurement Teams", href: "/enterprise/procurement" },
+      { label: "Procurement Teams", href: "/procurement-teams" },
       { label: "Legal & Compliance Teams", href: "/enterprise/compliance" },
       { label: "Finance Teams", href: "/enterprise/finance" },
       { label: "Pricing Plans", href: "/pricing-plans" },
@@ -125,10 +125,10 @@ export const footerRow1Columns = [
   {
     title: "Payment Protection",
     links: [
-      { label: "How Payment Protection Works", href: "/escrow-protection" },
-      { label: "Milestone Funding", href: "/milestones" },
+      { label: "How Payment Protection Works", href: "/how-payment-protection-works" },
+      { label: "Milestone Funding", href: "/milestone-funding" },
       { label: "Releases", href: "/payments-payouts" },
-      { label: "Refunds", href: "/refund-cancellation" },
+      { label: "Refunds", href: "/refunds" },
       { label: "Fees & Billing", href: "/pricing-plans" },
       { label: "Payment Support", href: "/payment-protection/support" },
     ],
