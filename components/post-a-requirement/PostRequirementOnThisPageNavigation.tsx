@@ -52,7 +52,9 @@ export default function PostRequirementOnThisPageNavigation() {
         behavior: "smooth",
       });
     } else {
-      window.location.hash = id;
+      if (typeof window !== "undefined") {
+        window.history.pushState(null, "", `#${id}`);
+      }
     }
   };
 

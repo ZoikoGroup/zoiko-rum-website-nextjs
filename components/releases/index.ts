@@ -1,0 +1,13 @@
+export { default as ReleasesHero } from "./ReleasesHero";
+export { default as ReleasesOnThisPage } from "./ReleasesOnThisPage";
+export { default as ReleasesStateSeparation } from "./ReleasesStateSeparation";
+export { default as ReleasesHowItWorks } from "./ReleasesHowItWorks";
+export { default as ReleasesEligibility } from "./ReleasesEligibility";
+export { default as ReleasesReview } from "./ReleasesReview";
+export { default as ReleasesProcessing } from "./ReleasesProcessing";
+export { default as ReleasesForProfessionals } from "./ReleasesForProfessionals";
+export { default as ReleasesHolds } from "./ReleasesHolds";
+export { default as ReleasesEnterpriseControls } from "./ReleasesEnterpriseControls";
+export { default as ReleasesEvidence } from "./ReleasesEvidence";
+export { default as ReleasesFaq } from "./ReleasesFaq";
+export { default as ReleasesNextStep } from "./ReleasesNextStep";
