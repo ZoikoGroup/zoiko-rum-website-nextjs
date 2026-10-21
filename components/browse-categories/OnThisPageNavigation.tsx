@@ -56,7 +56,9 @@ export default function OnThisPageNavigation() {
       });
     } else {
       // Fallback anchor navigation if element is on another page
-      window.location.hash = id;
+      if (typeof window !== "undefined") {
+        window.history.pushState(null, "", `#${id}`);
+      }
     }
   };
 
