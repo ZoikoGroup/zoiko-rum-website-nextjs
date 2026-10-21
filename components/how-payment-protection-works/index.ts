@@ -1,0 +1,13 @@
+export { default as PaymentProtection } from "./PaymentProtection";
+export { default as OnThisPageNav } from "./OnThisPageNav";
+export { default as PaymentProtectionMeaning } from "./PaymentProtectionMeaning";
+export { default as PaymentProtectionFlow } from "./PaymentProtectionFlow";
+export { default as PaymentProtectionFunding } from "./PaymentProtectionFunding";
+export { default as PaymentProtectionAcceptance } from "./PaymentProtectionAcceptance";
+export { default as PaymentProtectionPayout } from "./PaymentProtectionPayout";
+export { default as PaymentProtectionHolds } from "./PaymentProtectionHolds";
+export { default as PaymentProtectionRefunds } from "./PaymentProtectionRefunds";
+export { default as PaymentProtectionFees } from "./PaymentProtectionFees";
+export { default as PaymentProtectionProfessionals } from "./PaymentProtectionProfessionals";
+export { default as PaymentProtectionRecords } from "./PaymentProtectionRecords";
+export { default as PaymentProtectionFAQ } from "./PaymentProtectionFAQ";
