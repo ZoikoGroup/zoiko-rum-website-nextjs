@@ -125,10 +125,10 @@ export const footerRow1Columns = [
   {
     title: "Payment Protection",
     links: [
-      { label: "How Payment Protection Works", href: "/escrow-protection" },
-      { label: "Milestone Funding", href: "/milestones" },
+      { label: "How Payment Protection Works", href: "/how-payment-protection-works" },
+      { label: "Milestone Funding", href: "/milestone-funding" },
       { label: "Releases", href: "/payments-payouts" },
-      { label: "Refunds", href: "/refund-cancellation" },
+      { label: "Refunds", href: "/refunds" },
       { label: "Fees & Billing", href: "/pricing-plans" },
       { label: "Payment Support", href: "/payment-protection/support" },
     ],
