@@ -1,0 +1,10 @@
+export { default as TrustProfileHero } from "./TrustProfileHero";
+export { default as TrustProfileNav } from "./TrustProfileNav";
+export { default as VerificationSignals } from "./VerificationSignals";
+export { default as StandingEligibility } from "./StandingEligibility";
+export { default as ProfessionalRecord } from "./ProfessionalRecord";
+export { default as OwnerPreview } from "./OwnerPreview";
+export { default as FirmVsIndividual } from "./FirmVsIndividual";
+export { default as CorrectionsSupport } from "./CorrectionsSupport";
+export { default as TrustProfileFaq } from "./TrustProfileFaq";
+export { default as TrustProfileNextStep } from "./TrustProfileNextStep";
