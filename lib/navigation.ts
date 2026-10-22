@@ -93,8 +93,8 @@ export const footerRow1Columns = [
     title: "Professionals",
     links: [
       { label: "Become a Professional", href: "/become-a-professional" },
-      { label: "Professional Membership", href: "/professional-tiers" },
-      { label: "Verification", href: "/professional-tiers" },
+      { label: "Professional Membership", href: "/professional-membership" },
+      { label: "Verification", href: "/verification" },
       { label: "Trust Profile", href: "/professional-tiers" },
       { label: "Availability & Services", href: "/professionals/availability" },
       { label: "Professional Tiers", href: "/professional-tiers" },
@@ -127,10 +127,10 @@ export const footerRow1Columns = [
     links: [
       { label: "How Payment Protection Works", href: "/how-payment-protection-works" },
       { label: "Milestone Funding", href: "/milestone-funding" },
-      { label: "Releases", href: "/payments-payouts" },
+      { label: "Releases", href: "/releases" },
       { label: "Refunds", href: "/refunds" },
-      { label: "Fees & Billing", href: "/pricing-plans" },
-      { label: "Payment Support", href: "/payment-protection/support" },
+      { label: "Fees & Billing", href: "/fees-and-billing" },
+      { label: "Payment Support", href: "/payment-support" },
     ],
   },
   {
