@@ -63,7 +63,7 @@ export const primaryNav: NavGroup[] = [
       { label: "Become a Professional", href: "/become-a-professional", description: "Apply to join the elite verified talent network." },
       { label: "Professional Membership", href: "/professional-tiers", description: "Tiers, benefits and global marketplace access." },
       { label: "Verification Process", href: "/professional-tiers", description: "Identity, credential and reputation vetting." },
-      { label: "Trust Profile", href: "/professional-tiers", description: "Showcase credentials and client ratings." },
+      { label: "Trust Profile", href: "/trust-profile", description: "Showcase credentials and client ratings." },
       { label: "Professional Tiers", href: "/professional-tiers", description: "Verification and trust tiers explained." },
     ],
   },
@@ -95,8 +95,8 @@ export const footerRow1Columns = [
       { label: "Become a Professional", href: "/become-a-professional" },
       { label: "Professional Membership", href: "/professional-membership" },
       { label: "Verification", href: "/verification" },
-      { label: "Trust Profile", href: "/professional-tiers" },
-      { label: "Availability & Services", href: "/professionals/availability" },
+      { label: "Trust Profile", href: "/trust-profile" },
+      { label: "Availability & Services", href: "/availability-services" },
       { label: "Professional Tiers", href: "/professional-tiers" },
     ],
   },
@@ -146,7 +146,7 @@ export const footerRow1Columns = [
   {
     title: "Security & Privacy",
     links: [
-      { label: "Security Overview", href: "/security-compliance" },
+      { label: "Security Overview", href: "/security-overview" },
       { label: "Data Protection", href: "/security/data-protection" },
       { label: "Privacy Center", href: "/privacy-center" },
       { label: "Responsible Disclosure", href: "/security/disclosure" },
