@@ -1,0 +1,11 @@
+export { default as ProfVerificationHero } from "./ProfVerificationHero";
+export { default as ProfVerificationNav } from "./ProfVerificationNav";
+export { default as Meaning } from "./Meaning";
+export { default as HowItWorks } from "./HowItWorks";
+export { default as Currentness } from "./Currentness";
+export { default as ForBuyers } from "./ForBuyers";
+export { default as ForProfessionals } from "./ForProfessionals";
+export { default as Privacy } from "./Privacy";
+export { default as RelatedSignals } from "./RelatedSignals";
+export { default as ProfFaq } from "./ProfFaq";
+export { default as ProfNextStep } from "./ProfNextStep";

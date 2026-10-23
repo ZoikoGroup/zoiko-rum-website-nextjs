@@ -17,7 +17,7 @@ export const primaryNav: NavGroup[] = [
     links: [
       { label: "Overview", href: "/how-it-works", description: "Complete platform ecosystem for governed professional engagements." },
       { label: "Marketplace", href: "/find-professionals", description: "Search, filter and find verified global professionals." },
-      { label: "Verification & Trust", href: "/professional-tiers", description: "Multi-jurisdiction vetting, credentials and compliance." },
+      { label: "Verification & Trust", href: "/verification", description: "Multi-jurisdiction vetting, credentials and compliance." },
       { label: "How It Works", href: "/how-it-works", description: "Step-by-step engagement workflow from post to release." },
       { label: "Key Features", href: "/key-features", description: "Discovery, vetting, scope, payments and governance in one place." },
       { label: "Pricing Plans", href: "/pricing-plans", description: "Buyer, professional and enterprise commercial model." },
@@ -50,7 +50,7 @@ export const primaryNav: NavGroup[] = [
     href: "/enterprises",
     links: [
       { label: "Legal", href: "/solutions/legal", description: "Jurisdiction-specific legal counsel and advisory." },
-      { label: "Finance & Accounting", href: "/solutions/finance", description: "Auditing, tax planning and CFO services." },
+      { label: "Finance & Accounting", href: "/finance-accounting", description: "Auditing, tax planning and CFO services." },
       { label: "Technology & Software", href: "/solutions/technology", description: "Engineering, architecture and cloud solutions." },
       { label: "Consulting & Strategy", href: "/solutions/consulting", description: "Executive guidance and corporate development." },
       { label: "Startups & Growth", href: "/startups", description: "Governed engagements for fast-moving companies." },
@@ -61,8 +61,8 @@ export const primaryNav: NavGroup[] = [
     href: "/become-a-professional",
     links: [
       { label: "Become a Professional", href: "/become-a-professional", description: "Apply to join the elite verified talent network." },
-      { label: "Professional Membership", href: "/professional-tiers", description: "Tiers, benefits and global marketplace access." },
-      { label: "Verification Process", href: "/professional-tiers", description: "Identity, credential and reputation vetting." },
+      { label: "Professional Membership", href: "/professional-membership", description: "Tiers, benefits and global marketplace access." },
+      { label: "Verification Process", href: "/verification", description: "Identity, credential and reputation vetting." },
       { label: "Trust Profile", href: "/trust-profile", description: "Showcase credentials and client ratings." },
       { label: "Professional Tiers", href: "/professional-tiers", description: "Verification and trust tiers explained." },
     ],
@@ -107,7 +107,7 @@ export const footerRow1Columns = [
       { label: "Request a Demo", href: "/request-demo" },
       { label: "Procurement Teams", href: "/procurement-teams" },
       { label: "Legal & Compliance Teams", href: "/enterprise/compliance" },
-      { label: "Finance Teams", href: "/enterprise/finance" },
+      { label: "Finance Teams", href: "/finance-accounting" },
       { label: "Pricing Plans", href: "/pricing-plans" },
     ],
   },
@@ -136,8 +136,8 @@ export const footerRow1Columns = [
   {
     title: "Trust & Safety",
     links: [
-      { label: "Trust Framework", href: "/security-compliance" },
-      { label: "Professional Verification", href: "/professional-tiers" },
+      { label: "Trust Framework", href: "/trust-framework" },
+      { label: "Professional Verification", href: "/professional-verification" },
       { label: "Reviews & Reputation", href: "/trust-and-safety/reputation" },
       { label: "Dispute Resolution", href: "/dispute-resolution" },
       { label: "Report a Concern", href: "/trust-and-safety/report" },
@@ -147,10 +147,10 @@ export const footerRow1Columns = [
     title: "Security & Privacy",
     links: [
       { label: "Security Overview", href: "/security-overview" },
-      { label: "Data Protection", href: "/security/data-protection" },
+      { label: "Data Protection", href: "/data-protection" },
       { label: "Privacy Center", href: "/privacy-center" },
-      { label: "Responsible Disclosure", href: "/security/disclosure" },
-      { label: "Service Status", href: "/status" },
+      { label: "Responsible Disclosure", href: "/responsible-disclosure" },
+      { label: "Service Status", href: "/service-status" },
     ],
   },
 ];
@@ -160,9 +160,9 @@ export const footerRow2Columns = [
     title: "Solutions",
     links: [
       { label: "Legal", href: "/solutions/legal" },
-      { label: "Finance & Accounting", href: "/solutions/finance" },
-      { label: "Technology", href: "/solutions/technology" },
-      { label: "Consulting", href: "/solutions/consulting" },
+      { label: "Finance & Accounting", href: "/finance-accounting" },
+      { label: "Technology", href: "/technology" },
+      { label: "Consulting", href: "/consulting" },
       { label: "Marketing & Creative", href: "/solutions/marketing" },
       { label: "Other Professional Services", href: "/solutions/other" },
       { label: "Startups & Growth", href: "/startups" },
