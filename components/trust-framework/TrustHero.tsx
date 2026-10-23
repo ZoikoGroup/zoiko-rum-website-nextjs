@@ -44,13 +44,15 @@ export default function TrustHero() {
               </div>
 
               {/* Headline with Pill Border Highlight */}
-              <h1 className="text-4xl sm:text-5xl lg:text-[56px] font-semibold tracking-tight text-white leading-[1.08] mb-6">
+              <h1 className="text-4xl sm:text-5xl lg:text-[56px] max-w-120 font-semibold tracking-tight text-white leading-[1.08] mb-6">
                 Trust you can{" "}
-                <span className="inline-block border border-[#9ED6CF] text-white px-4 py-0.5 rounded-full bg-[#9ED6CF]/10">
+                <span className="inline-block border border-[#9ED6CF] text-black px-4 py-0.5 rounded-full bg-[#9ED6CF]">
                   inspect,
                 </span>{" "}
-                not <br className="hidden sm:inline" />
-                just accept.
+                <span className="text-[#FFFFFF80]">
+                  not <br className="hidden sm:inline" />
+                  just accept.
+                </span>
               </h1>
 
               {/* Subheading Body Text */}
