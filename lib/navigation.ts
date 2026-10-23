@@ -136,8 +136,8 @@ export const footerRow1Columns = [
   {
     title: "Trust & Safety",
     links: [
-      { label: "Trust Framework", href: "/security-compliance" },
-      { label: "Professional Verification", href: "/professional-tiers" },
+      { label: "Trust Framework", href: "/trust-framework" },
+      { label: "Professional Verification", href: "/professional-verification" },
       { label: "Reviews & Reputation", href: "/trust-and-safety/reputation" },
       { label: "Dispute Resolution", href: "/dispute-resolution" },
       { label: "Report a Concern", href: "/trust-and-safety/report" },
@@ -161,8 +161,8 @@ export const footerRow2Columns = [
     links: [
       { label: "Legal", href: "/solutions/legal" },
       { label: "Finance & Accounting", href: "/solutions/finance" },
-      { label: "Technology", href: "/solutions/technology" },
-      { label: "Consulting", href: "/solutions/consulting" },
+      { label: "Technology", href: "/technology" },
+      { label: "Consulting", href: "/consulting" },
       { label: "Marketing & Creative", href: "/solutions/marketing" },
       { label: "Other Professional Services", href: "/solutions/other" },
       { label: "Startups & Growth", href: "/startups" },

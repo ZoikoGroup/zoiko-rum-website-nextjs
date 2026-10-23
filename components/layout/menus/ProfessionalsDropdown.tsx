@@ -167,7 +167,7 @@ export default function ProfessionalsDropdown() {
               <ArrowRight className="size-4 text-white group-hover/btn:translate-x-1 transition-transform" strokeWidth={1.75} />
             </Link>
             <Link
-              href="/professional-tiers"
+              href="/professional-verification"
               className="text-sm font-semibold text-[#52606D] hover:text-[#0F172A] font-['Schibsted_Grotesk'] leading-5 text-center mt-2.5 py-1 transition-colors"
             >
               See the verification process
