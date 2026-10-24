@@ -42,7 +42,7 @@ const professionalItems: ProfessionalItem[] = [
   {
     title: "Verification & Trust Tiers",
     description: "Understand verification and trust status",
-    href: "/professional-tiers",
+    href: "/verification",
     icon: <Layers className="size-4 text-[#334155] group-hover/item:text-[#0B6E69] transition-colors" strokeWidth={1.5} />,
   },
   {

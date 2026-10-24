@@ -38,7 +38,7 @@ const platformItems: MenuItem[] = [
   {
     title: "Trust & Verification",
     description: "Identity, credentials, eligibility and trust signals",
-    href: "/professional-tiers",
+    href: "/verification",
     icon: <ShieldCheck className="size-4 text-[#334155] group-hover/item:text-[#0B6E69] transition-colors" strokeWidth={1.5} />,
   },
   {
