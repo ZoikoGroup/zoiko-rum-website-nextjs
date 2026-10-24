@@ -49,10 +49,10 @@ export const primaryNav: NavGroup[] = [
     label: "Solutions",
     href: "/enterprises",
     links: [
-      { label: "Legal", href: "/solutions/legal", description: "Jurisdiction-specific legal counsel and advisory." },
+      { label: "Legal", href: "/legal-compliance", description: "Jurisdiction-specific legal counsel and advisory." },
       { label: "Finance & Accounting", href: "/finance-accounting", description: "Auditing, tax planning and CFO services." },
-      { label: "Technology & Software", href: "/solutions/technology", description: "Engineering, architecture and cloud solutions." },
-      { label: "Consulting & Strategy", href: "/solutions/consulting", description: "Executive guidance and corporate development." },
+      { label: "Technology & Software", href: "/technology", description: "Engineering, architecture and cloud solutions." },
+      { label: "Consulting & Strategy", href: "/consulting", description: "Executive guidance and corporate development." },
       { label: "Startups & Growth", href: "/startups", description: "Governed engagements for fast-moving companies." },
     ],
   },
@@ -106,7 +106,7 @@ export const footerRow1Columns = [
       { label: "Enterprise Access", href: "/enterprises" },
       { label: "Request a Demo", href: "/request-demo" },
       { label: "Procurement Teams", href: "/procurement-teams" },
-      { label: "Legal & Compliance Teams", href: "/enterprise/compliance" },
+      { label: "Legal & Compliance Teams", href: "/legal-compliance" },
       { label: "Finance Teams", href: "/finance-accounting" },
       { label: "Pricing Plans", href: "/pricing-plans" },
     ],
@@ -138,9 +138,9 @@ export const footerRow1Columns = [
     links: [
       { label: "Trust Framework", href: "/trust-framework" },
       { label: "Professional Verification", href: "/professional-verification" },
-      { label: "Reviews & Reputation", href: "/trust-and-safety/reputation" },
-      { label: "Dispute Resolution", href: "/dispute-resolution" },
-      { label: "Report a Concern", href: "/trust-and-safety/report" },
+      { label: "Reviews & Reputation", href: "/reviews-reputation" },
+      { label: "Dispute Resolution", href: "/disputes" },
+      { label: "Report a Concern", href: "/report-a-concern" },
     ],
   },
   {
@@ -159,7 +159,7 @@ export const footerRow2Columns = [
   {
     title: "Solutions",
     links: [
-      { label: "Legal", href: "/solutions/legal" },
+      { label: "Legal", href: "/legal-compliance" },
       { label: "Finance & Accounting", href: "/finance-accounting" },
       { label: "Technology", href: "/technology" },
       { label: "Consulting", href: "/consulting" },
@@ -228,7 +228,7 @@ export const footerRow2Columns = [
       { label: "Contact Sales", href: "/sales" },
       { label: "Customer Support", href: "/support/customer" },
       { label: "Professional Support", href: "/support/professional" },
-      { label: "Enterprise Support", href: "/support/enterprise" },
+      { label: "Enterprise Support", href: "/enterprises" },
       { label: "Headquarters", href: "/contact#us-hq" },
       { label: "European Headquarters", href: "/contact#eu-hq" },
     ],
