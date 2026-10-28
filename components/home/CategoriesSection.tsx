@@ -20,8 +20,9 @@ const categories = [
     name: "Strategy & Consulting",
     group: "business",
     image: "/images/home/Gradient.png",
-    description: "Corporate strategy, operations, transformation, market research, PMO",
-    href: "/marketplace/strategy-consulting",
+    description:
+      "Corporate strategy, operations, transformation, market research, PMO",
+    href: "/consulting",
   },
   {
     id: "tech-ai",
@@ -29,7 +30,7 @@ const categories = [
     group: "technology",
     image: "/images/home/Gradient (1).png",
     description: "Software, AI/ML, data, cloud, product, cybersecurity",
-    href: "/marketplace/technology-ai",
+    href: "/technology",
   },
   {
     id: "finance",
@@ -37,7 +38,7 @@ const categories = [
     group: "finance-legal",
     image: "/images/home/Gradient (2).png",
     description: "CFO advisory, FP&A, accounting, audit support, transactions",
-    href: "/marketplace/finance-accounting",
+    href: "/finance-accounting",
   },
   {
     id: "legal",
@@ -45,7 +46,7 @@ const categories = [
     group: "finance-legal",
     image: "/images/home/Gradient (3).png",
     description: "Commercial, corporate, employment, privacy, regulatory",
-    href: "/marketplace/legal-compliance",
+    href: "/legal-compliance",
   },
   {
     id: "marketing",
@@ -53,7 +54,7 @@ const categories = [
     group: "creative",
     image: "/images/home/Gradient (4).png",
     description: "Brand, performance, research, CRM, communications",
-    href: "/marketplace/marketing-growth",
+    href: "/solutions/marketing",
   },
   {
     id: "design",
@@ -61,23 +62,25 @@ const categories = [
     group: "creative",
     image: "/images/home/Gradient (5).png",
     description: "Product design, UX/UI, brand identity, content, production",
-    href: "/marketplace/design-creative",
+    href: "/design-creative",
   },
   {
     id: "hr",
     name: "People & HR",
     group: "finance-legal",
     image: "/images/home/Gradient (6).png",
-    description: "HR strategy, talent, compensation, L&D, organizational design",
-    href: "/marketplace/people-hr",
+    description:
+      "HR strategy, talent, compensation, L&D, organizational design",
+    href: "/people-hr",
   },
   {
     id: "engineering",
     name: "Engineering & Architecture",
     group: "technology",
     image: "/images/home/Gradient (7).png",
-    description: "Mechanical, electrical, civil, architecture, technical consulting",
-    href: "/marketplace/engineering-architecture",
+    description:
+      "Mechanical, electrical, civil, architecture, technical consulting",
+    href: "/technology",
   },
 ];
 
@@ -114,7 +117,8 @@ export default function CategoriesSection() {
 
             {/* Subtitle */}
             <p className="mt-3 text-lg sm:text-xl font-normal text-[#475569] font-['Schibsted_Grotesk'] leading-8 max-w-[640px]">
-              Browse by outcome and discipline, or search within the categories below.
+              Browse by outcome and discipline, or search within the categories
+              below.
             </p>
           </div>
 
@@ -163,7 +167,12 @@ export default function CategoriesSection() {
                 viewBox="0 0 24 24"
                 stroke="currentColor"
               >
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+                <path
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  strokeWidth={2}
+                  d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"
+                />
               </svg>
               <input
                 type="text"
@@ -218,7 +227,12 @@ export default function CategoriesSection() {
                           viewBox="0 0 24 24"
                           stroke="currentColor"
                         >
-                          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                          <path
+                            strokeLinecap="round"
+                            strokeLinejoin="round"
+                            strokeWidth={2}
+                            d="M14 5l7 7m0 0l-7 7m7-7H3"
+                          />
                         </svg>
                       </div>
 

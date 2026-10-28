@@ -49,3 +49,10 @@ body {
   font-family: var(--font-jetbrains-mono), 'JetBrains Mono', monospace !important;
 }
 
+
+/* Developers integration map: moving dashes along connection paths */
+@keyframes dev-dash {
+  to {
+    stroke-dashoffset: -34;
+  }
+}
