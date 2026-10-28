@@ -70,45 +70,38 @@ export const primaryNav: NavGroup[] = [
 ];
 
 export const socialLinks = [
-  { label: "LinkedIn", href: "https://linkedin.com", icon: "linkedin" as const },
-  { label: "X", href: "https://x.com", icon: "x" as const },
-  { label: "YouTube", href: "https://youtube.com", icon: "youtube" as const },
-  { label: "Instagram", href: "https://instagram.com", icon: "instagram" as const },
-  { label: "Facebook", href: "https://facebook.com", icon: "facebook" as const },
-];
+  { label: "LinkedIn", href: "https://linkedin.com", icon: "linkedin" },
+  { label: "X", href: "https://x.com", icon: "x" },
+  { label: "YouTube", href: "https://youtube.com", icon: "youtube" },
+  { label: "Instagram", href: "https://instagram.com", icon: "instagram" },
+] as const;
+
+export const footerCtas = [
+  { label: "Find Professionals", href: "/find-professionals", primary: true },
+  { label: "Join as a Professional", href: "/become-a-professional", primary: false },
+  { label: "Enterprise Access", href: "/enterprises", primary: false },
+] as const;
 
 export const footerRow1Columns = [
   {
     title: "Marketplace",
     links: [
-      { label: "Find Professionals", href: "/find-professionals" },
+      { label: "Browse Professionals", href: "/find-professionals" },
+      { label: "Browse Firms", href: "/browse-firms" },
       { label: "Browse Services", href: "/browse-services" },
-      { label: "Browse Categories", href: "/browse-categories" },
-      { label: "How Zoikorum Works", href: "/how-it-works" },
-      { label: "Key Features", href: "/key-features" },
       { label: "Post a Requirement", href: "/post-a-requirement" },
+      { label: "Saved Searches", href: "/saved-searches" },
     ],
   },
   {
-    title: "Professionals",
+    title: "Solutions",
     links: [
-      { label: "Become a Professional", href: "/become-a-professional" },
-      { label: "Professional Membership", href: "/professional-membership" },
-      { label: "Verification", href: "/verification" },
-      { label: "Trust Profile", href: "/trust-profile" },
-      { label: "Availability & Services", href: "/availability-services" },
-      { label: "Professional Tiers", href: "/professional-tiers" },
-    ],
-  },
-  {
-    title: "Enterprise",
-    links: [
-      { label: "Enterprise Access", href: "/enterprises" },
-      { label: "Request a Demo", href: "/request-demo" },
-      { label: "Procurement Teams", href: "/procurement-teams" },
-      { label: "Legal & Compliance Teams", href: "/legal-compliance" },
-      { label: "Finance Teams", href: "/finance-accounting" },
-      { label: "Pricing Plans", href: "/pricing-plans" },
+      { label: "Legal", href: "/legal-compliance" },
+      { label: "Finance & Accounting", href: "/finance-accounting" },
+      { label: "Technology", href: "/technology" },
+      { label: "Consulting", href: "/consulting" },
+      { label: "Marketing & Creative", href: "/solutions/marketing" },
+      { label: "Other Professional Services", href: "/solutions/other" },
     ],
   },
   {
@@ -123,6 +116,37 @@ export const footerRow1Columns = [
     ],
   },
   {
+    title: "For Buyers",
+    links: [
+      { label: "Find Expertise", href: "/find-expertise" },
+      { label: "Compare Professionals", href: "/compare-professionals" },
+      { label: "Request Proposals", href: "/request-proposals" },
+      { label: "Payment Protection", href: "/how-payment-protection-works" },
+      { label: "Buyer Guides", href: "/resources/guides" },
+    ],
+  },
+  {
+    title: "Professionals",
+    links: [
+      { label: "Become a Professional", href: "/become-a-professional" },
+      { label: "Professional Membership", href: "/professional-membership" },
+      { label: "Verification", href: "/verification" },
+      { label: "Trust Profile", href: "/trust-profile" },
+      { label: "Availability & Services", href: "/availability-services" },
+    ],
+  },
+  {
+    title: "Enterprise",
+    links: [
+      { label: "Enterprise Procurement", href: "/procurement-teams" },
+      { label: "Policy Controls", href: "/policy-engine" },
+      { label: "Approvals & Authority", href: "/approvals" },
+      { label: "SSO & Integrations", href: "/sso-integrations" },
+      { label: "Reporting & Exports", href: "/records-and-exports" },
+      { label: "Request Demo", href: "/request-demo" },
+    ],
+  },
+  {
     title: "Payment Protection",
     links: [
       { label: "How Payment Protection Works", href: "/how-payment-protection-works" },
@@ -133,16 +157,9 @@ export const footerRow1Columns = [
       { label: "Payment Support", href: "/payment-support" },
     ],
   },
-  {
-    title: "Trust & Safety",
-    links: [
-      { label: "Trust Framework", href: "/trust-framework" },
-      { label: "Professional Verification", href: "/professional-verification" },
-      { label: "Reviews & Reputation", href: "/reviews-reputation" },
-      { label: "Dispute Resolution", href: "/disputes" },
-      { label: "Report a Concern", href: "/report-a-concern" },
-    ],
-  },
+] as const;
+
+export const footerRow2Columns = [
   {
     title: "Security & Privacy",
     links: [
@@ -153,19 +170,14 @@ export const footerRow1Columns = [
       { label: "Service Status", href: "/service-status" },
     ],
   },
-];
-
-export const footerRow2Columns = [
   {
-    title: "Solutions",
+    title: "Developers",
     links: [
-      { label: "Legal", href: "/legal-compliance" },
-      { label: "Finance & Accounting", href: "/finance-accounting" },
-      { label: "Technology", href: "/technology" },
-      { label: "Consulting", href: "/consulting" },
-      { label: "Marketing & Creative", href: "/solutions/marketing" },
-      { label: "Other Professional Services", href: "/solutions/other" },
-      { label: "Startups & Growth", href: "/startups" },
+      { label: "API Documentation", href: "/api-documentation" },
+      { label: "Webhooks", href: "/developers/webhooks" },
+      { label: "Integrations", href: "/developers/guides" },
+      { label: "Developer Status", href: "/developers/status" },
+      { label: "Changelog", href: "/developers/changelog" },
     ],
   },
   {
@@ -180,73 +192,84 @@ export const footerRow2Columns = [
     ],
   },
   {
-    title: "Developers",
-    links: [
-      { label: "Developer Overview", href: "/developers" },
-      { label: "API Documentation", href: "/api-documentation" },
-      { label: "Webhooks", href: "/developers/webhooks" },
-      { label: "Integration Guides", href: "/developers/guides" },
-      { label: "API Status", href: "/developers/status" },
-    ],
-  },
-  {
     title: "Company",
     links: [
-      { label: "About Zoikorum", href: "/about-us" },
-      { label: "Why Zoikorum", href: "/why-zoikorum" },
-      { label: "Success Stories", href: "/success-stories" },
-      { label: "Corporate Structure", href: "/company/corporate-structure" },
+      { label: "About ZoikoRum", href: "/about-us" },
+      { label: "Leadership", href: "/leadership" },
       { label: "Careers", href: "/careers" },
       { label: "Press & Media", href: "/press" },
       { label: "Contact", href: "/contact" },
     ],
   },
   {
-    title: "Governance",
+    title: "Support",
     links: [
-      { label: "Governance Model", href: "/governance/model" },
-      { label: "Policy Engine", href: "/policy-engine" },
-      { label: "AI Transparency", href: "/governance/ai-transparency" },
-      { label: "Ethics & Code of Conduct", href: "/governance/ethics" },
-      { label: "Auditability", href: "/governance/auditability" },
+      { label: "Help Center", href: "/resources/help" },
+      { label: "Payment Support", href: "/payment-support" },
+      { label: "System Status", href: "/service-status" },
+      { label: "Report an Issue", href: "/report-a-concern" },
+      { label: "Contact Sales", href: "/sales" },
+    ],
+  },
+  {
+    title: "Trust & Safety",
+    links: [
+      { label: "Trust Framework", href: "/trust-framework" },
+      { label: "Professional Verification", href: "/professional-verification" },
+      { label: "Reviews & Reputation", href: "/reviews-reputation" },
+      { label: "Dispute Resolution", href: "/disputes" },
+      { label: "Report a Concern", href: "/report-a-concern" },
     ],
   },
   {
     title: "Legal",
     links: [
-      { label: "Terms of Service", href: "/terms" },
-      { label: "Privacy Policy", href: "/privacy" },
-      { label: "Cookie Policy", href: "/cookies" },
+      { label: "Terms", href: "/terms" },
+      { label: "Privacy Notice", href: "/privacy" },
+      { label: "Legal", href: "/legal-notices" },
+      { label: "Cookie Notice", href: "/cookies" },
+      { label: "Dispute Terms", href: "/dispute-resolution" },
       { label: "Accessibility", href: "/accessibility" },
-      { label: "Legal & Regulatory Notices", href: "/legal-notices" },
-      { label: "Professional Disclaimer", href: "/disclaimer" },
     ],
   },
-  {
-    title: "Global & Support",
-    links: [
-      { label: "Contact Sales", href: "/sales" },
-      { label: "Customer Support", href: "/support/customer" },
-      { label: "Professional Support", href: "/support/professional" },
-      { label: "Enterprise Support", href: "/enterprises" },
-      { label: "Headquarters", href: "/contact#us-hq" },
-      { label: "European Headquarters", href: "/contact#eu-hq" },
-    ],
-  },
-];
+] as const;
 
 export const headquarters = [
   {
-    label: "US Headquarters",
-    lines: ["1401 21st Street, Suite R", "Sacramento, CA 95811, USA"],
-    mapHref: "https://maps.google.com/?q=1401+21st+Street+Suite+R+Sacramento+CA+95811",
+    label: "U.S. Headquarters",
+    lines: [
+      "1401 21st Street, Suite R",
+      "Sacramento, CA 95811",
+      "United States",
+    ],
+    mapHref:
+      "https://maps.google.com/?q=1401+21st+Street+Suite+R+Sacramento+CA+95811",
+    image: "/images/footer/1.png",
   },
   {
     label: "European Headquarters",
-    lines: ["167–169 Great Portland Street, 5th Floor", "London W1W 5PF, United Kingdom"],
-    mapHref: "https://maps.google.com/?q=167+Great+Portland+Street+London+W1W+5PF",
+    lines: [
+      "167–169 Great Portland Street, 5th Floor",
+      "London W1W 5PF",
+      "United Kingdom",
+    ],
+    mapHref:
+      "https://maps.google.com/?q=167+Great+Portland+Street+London+W1W+5PF",
+    image: "/images/footer/2.png",
   },
-];
+  {
+    label: "India Office",
+    lines: [
+      "No. 17, 2nd Floor, 7th Main Road",
+      "Hoysala Nagar, Indiranagar",
+      "Bengaluru, Karnataka 560038",
+      "India",
+    ],
+    mapHref:
+      "https://maps.google.com/?q=Indiranagar+Bengaluru+Karnataka+560038",
+    image: "/images/footer/3.png",
+  },
+] as const;
 
 export const bottomLegalLinks = [
   { label: "Terms of Service", href: "/terms" },
@@ -256,4 +279,4 @@ export const bottomLegalLinks = [
   { label: "Legal & Regulatory Notices", href: "/legal-notices" },
   { label: "Dispute Resolution", href: "/dispute-resolution" },
   { label: "Security", href: "/security-compliance" },
-];
+] as const;
