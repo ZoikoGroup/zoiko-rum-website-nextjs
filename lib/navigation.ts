@@ -183,7 +183,7 @@ export const footerRow2Columns = [
     title: "Developers",
     links: [
       { label: "Developer Overview", href: "/developers" },
-      { label: "API Documentation", href: "/developers/api" },
+      { label: "API Documentation", href: "/api-documentation" },
       { label: "Webhooks", href: "/developers/webhooks" },
       { label: "Integration Guides", href: "/developers/guides" },
       { label: "API Status", href: "/developers/status" },
