@@ -91,7 +91,7 @@ export default function MobileMenu({ open, onClose }: MobileMenuProps) {
               {/* Action Buttons for Mobile */}
               <div className="mt-6 flex flex-col gap-3 pt-2">
                 <SweepLink
-                  href="/signin"
+                  href="https://app.zoikorum.com/login"
                   onClick={onClose}
                   className="w-full justify-center rounded-full border border-white/20 py-3 text-sm font-semibold text-white transition-colors hover:border-white/40"
                   fillClassName="bg-white/10"

@@ -98,7 +98,7 @@ export default function Header() {
         <div className="hidden lg:flex lg:items-center lg:gap-3">
           {/* Sign In button */}
           <SweepLink
-            href="/signin"
+            href="https://app.zoikorum.com/login"
             className="items-center justify-center rounded-full border border-white/20 px-5 py-2.5 text-sm font-semibold text-white transition-all duration-300 hover:border-white/40"
             fillClassName="bg-white/10"
             hoverTextClassName="group-hover/sweep:text-white"
