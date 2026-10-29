@@ -52,7 +52,7 @@ export const PaymentsFaq: React.FC = () => (
       src: '/images/payments-payouts/phone-payment-wallet.webp',
       alt: 'A phone payment confirmation beside a wallet',
     }}
-    link={{ label: 'Payment Support', href: '/contact' }}
+    link={{ label: 'Payment Support', href: '/payment-support' }}
     faqs={faqs}
   />
 );

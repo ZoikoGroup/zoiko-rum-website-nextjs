@@ -33,7 +33,7 @@ export default function ContractCtaBanner() {
               Create an Agreement
             </Link>
             <Link
-              href="/contact"
+              href="/request-demo"
               className="px-25 py-3.5 border border-slate-700 hover:bg-slate-800 text-white text-sm font-semibold rounded-[10px] text-center transition-colors"
             >
               Contact Enterprise Sales

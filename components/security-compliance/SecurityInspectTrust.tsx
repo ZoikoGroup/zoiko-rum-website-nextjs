@@ -14,19 +14,19 @@ const ACTION_CARDS = [
   {
     tag: "Enterprise buyer",
     title: "Start an enterprise security review.",
-    href: "/enterprise",
+    href: "/enterprises",
     isPrimary: false,
   },
   {
     tag: "Professional or firm",
     title: "See what's public and how verification works.",
-    href: "/trust",
+    href: "/trust-framework",
     isPrimary: false,
   },
   {
     tag: "Existing customer",
     title: "Check status, privacy or get support.",
-    href: "/status",
+    href: "/service-status",
     isPrimary: false,
   },
 ];

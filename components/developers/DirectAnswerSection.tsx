@@ -16,7 +16,7 @@ const QUESTIONS = [
     q: "Can I receive events?",
     a: "Webhooks documents source-approved events and their delivery and security semantics, where available.",
     cta: "Go to Webhooks",
-    href: "/developers/webhooks",
+    href: "/api-documentation",
   },
   {
     q: "How do I connect my system?",
@@ -28,7 +28,7 @@ const QUESTIONS = [
     q: "Is the API operational?",
     a: "API Status is the live source for operational state — health is never hard-coded on this page.",
     cta: "Check API Status",
-    href: "/developers/status",
+    href: "/service-status",
   },
   {
     q: "Can our enterprise integrate?",

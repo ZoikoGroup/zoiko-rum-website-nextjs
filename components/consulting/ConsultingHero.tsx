@@ -59,7 +59,7 @@ export default function ConsultingHero() {
               </Link>
 
               <Link
-                href="/post-requirement?category=consulting"
+                href="/post-a-requirement?category=consulting"
                 className="inline-flex items-center justify-center bg-white hover:bg-gray-50 text-[#111827] border border-black/10 text-xs sm:text-[13px] font-semibold px-6 py-3.5 rounded-xl transition-colors shadow-2xs"
               >
                 Post a Consulting Requirement

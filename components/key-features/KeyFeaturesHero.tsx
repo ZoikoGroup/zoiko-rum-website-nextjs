@@ -61,7 +61,7 @@ export default function KeyFeaturesHero() {
             </Link>
 
             <Link
-              href="/marketplace/post-requirement"
+              href="/post-a-requirement"
               className="inline-flex items-center justify-center px-6 py-3.5 rounded-full text-white font-medium text-sm md:text-base border border-white/20 hover:bg-white/10 hover:border-white/30 transition-all gap-2"
             >
               <Plus className="w-4 h-4 text-[#63D6A6]" />

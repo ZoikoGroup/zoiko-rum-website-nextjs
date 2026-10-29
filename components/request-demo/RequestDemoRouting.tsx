@@ -60,7 +60,7 @@ const rows: Row[] = [
     d: ["Not claimed unless an authoritative source defines it."],
     m: ["Not claimed unless an authoritative source defines", "it."],
     cta: "Privacy Center",
-    href: "/privacy",
+    href: "/privacy-center",
   },
 ];
 

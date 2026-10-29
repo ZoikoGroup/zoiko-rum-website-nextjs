@@ -15,7 +15,7 @@ export default function DevelopersFinalCta() {
       routes={[
         { tag: "Contracts", label: "Explore API Documentation", href: "/api-documentation" },
         { tag: "Patterns", label: "Browse Integration Guides", href: "/developers/guides" },
-        { tag: "Health", label: "Check API Status", href: "/developers/status" },
+        { tag: "Health", label: "Check API Status", href: "/service-status" },
       ]}
       boundary="Authentication methods, endpoints, schemas, events, limits, environments and organization-specific access are shown only when authoritative sources establish them. Technical access does not replace contract, approval, payment, verification or dispute authority."
       image={{

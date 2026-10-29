@@ -22,7 +22,7 @@ const ACTIONS: ActionLink[] = [
   {
     tag: "ORGANIZATIONS",
     label: "Enterprise Access →",
-    href: "/enterprise",
+    href: "/enterprises",
   },
 ] as const;
 

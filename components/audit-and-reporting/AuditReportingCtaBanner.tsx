@@ -45,14 +45,14 @@ export default function AuditReportingCtaBanner() {
               {/* Action Buttons */}
               <div className="flex flex-wrap items-center gap-2.5 pt-3">
                 <Link
-                  href="/contact"
+                  href="/request-demo"
                   className="min-h-11 px-5 py-2.5 bg-white hover:bg-stone-100 text-gray-900 rounded-[10px] text-base font-semibold font-['Geist'] transition-colors shadow-xs inline-flex items-center justify-center cursor-pointer"
                 >
                   Request Enterprise Demo
                 </Link>
 
                 <Link
-                  href="/login"
+                  href="https://app.zoikorum.com/login"
                   className="min-h-11 px-5 py-2.5 rounded-[10px] border border-white/20 hover:border-white/40 text-white text-base font-medium font-['Geist'] transition-colors inline-flex items-center justify-center cursor-pointer"
                 >
                   Enterprise Access
@@ -96,7 +96,7 @@ export default function AuditReportingCtaBanner() {
 
               {/* Card 3: Trust */}
               <Link
-                href="/trust"
+                href="/trust-framework"
                 className="p-4 bg-[#0F1D28] hover:bg-[#142634] rounded-2xl border border-white/10 hover:border-[#5EEAD4]/40 transition-colors flex flex-col justify-between group cursor-pointer"
               >
                 <span className="text-[#5EEAD4] text-xs font-normal font-['Geist_Mono'] uppercase tracking-wider">

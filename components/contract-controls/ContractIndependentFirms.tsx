@@ -116,7 +116,7 @@ export default function ContractIndependentFirms() {
 
             {/* CTA Button */}
             <Link
-              href="/professionals"
+              href="/become-a-professional"
               className="px-5 py-3 bg-teal-800 hover:bg-teal-900 text-white text-sm font-semibold rounded-[10px] transition-colors shadow-sm"
             >
               Join as a Verified Professional

@@ -8,9 +8,9 @@ export const EscrowCtaBanner: React.FC = () => (
     accentLines={['clearer', 'payment conditions.']}
     body="Find the right professional, agree milestones, and see what must happen before funds move."
     links={[
-      { tag: 'Buyers', label: 'Find Professionals', href: '/professionals' },
-      { tag: 'Buyers', label: 'Post a Requirement', href: '/post-requirement' },
-      { tag: 'Enterprise', label: 'Enterprise Access', href: '/enterprise' },
+      { tag: 'Buyers', label: 'Find Professionals', href: '/find-professionals' },
+      { tag: 'Buyers', label: 'Post a Requirement', href: '/post-a-requirement' },
+      { tag: 'Enterprise', label: 'Enterprise Access', href: '/enterprises' },
     ]}
     image={{
       src: '/images/escrow-protection/team-reviewing-deliverables.webp',

@@ -65,7 +65,7 @@ export const LegalTeams: React.FC = () => {
               </div>
               <p className="text-[#0F151B] text-xl sm:text-2xl font-medium leading-8">&ldquo;{team.quote}&rdquo;</p>
               <Link
-                href="/contact"
+                href="/request-demo"
                 className="w-fit min-h-11 px-5 bg-[#0F151B] hover:bg-[#1E2730] text-white text-base font-medium rounded-[10px] inline-flex items-center transition-colors"
               >
                 Request a Demo

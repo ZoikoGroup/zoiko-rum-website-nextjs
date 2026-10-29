@@ -19,7 +19,7 @@ export default function ApiDocsFinalCta() {
       routes={[
         { tag: "Contracts", label: "Browse API Documentation", href: "#browse" },
         { tag: "Patterns", label: "Explore Integration Guides", href: "/developers/guides" },
-        { tag: "Health", label: "Check API Status", href: "/developers/status" },
+        { tag: "Health", label: "Check API Status", href: "/service-status" },
       ]}
       boundary="ZoikoRum API Documentation presents API contract details approved for publication. It does not create endpoints, authentication, access or availability. Exact endpoint syntax, authentication, schemas, versions, errors, limits and examples appear only when current technical sources establish them. Organization entitlement, business authority and live service health remain separate, source-owned decisions."
       image={{

@@ -87,7 +87,7 @@ export default function ForProfessionalsSection() {
             {/* CTAs matching Figma */}
             <div className="mt-8 flex flex-col sm:flex-row items-stretch sm:items-center gap-4 w-full">
               <SweepLink
-                href="/join"
+                href="/become-a-professional"
                 className="inline-flex items-center justify-center gap-2 rounded-full bg-[#0B6E69] px-6 py-3 text-sm font-semibold text-white shadow-md transition-all duration-300"
                 fillClassName="bg-[#10D096]"
                 hoverTextClassName="group-hover/sweep:text-[#0A1A24]"
@@ -95,7 +95,7 @@ export default function ForProfessionalsSection() {
                 <span>Join as a Professional</span>
               </SweepLink>
               <SweepLink
-                href="/join-firm"
+                href="/become-a-professional"
                 className="inline-flex items-center justify-center gap-2 rounded-full border border-gray-300 bg-white px-6 py-3 text-sm font-semibold text-gray-900 shadow-sm hover:border-gray-900 transition-all duration-300"
                 fillClassName="bg-[#0B1520]"
                 hoverTextClassName="group-hover/sweep:text-white"

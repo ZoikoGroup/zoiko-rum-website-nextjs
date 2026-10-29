@@ -49,14 +49,14 @@ export default function AboutHero() {
             {/* CTAs */}
             <div className="flex flex-wrap items-center gap-4">
               <Link
-                href="/marketplace"
+                href="/find-professionals"
                 className="inline-flex items-center justify-center gap-3 px-8 py-4 rounded-[999px] bg-emerald-300 hover:bg-emerald-400 text-emerald-950 font-bold font-['Schibsted_Grotesk'] text-base transition-colors"
               >
                 <span>Find Professionals</span>
                 <ArrowRight className="w-4 h-4 stroke-[2.5]" />
               </Link>
               <Link
-                href="/platform"
+                href="/how-it-works"
                 className="inline-flex items-center justify-center px-8 py-4 rounded-[999px] border border-white/60 hover:border-white text-white font-semibold font-['Schibsted_Grotesk'] text-base transition-colors hover:bg-white/5"
               >
                 How Zoikorum Works

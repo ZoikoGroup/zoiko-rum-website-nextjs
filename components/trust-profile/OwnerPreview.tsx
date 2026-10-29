@@ -161,7 +161,7 @@ export default function OwnerPreview() {
               Manage verification
             </Link>
             <Link
-              href="/professionals/availability"
+              href="/availability-services"
               className="inline-flex items-center justify-center rounded-[10px] border border-[#D3CCBF] bg-white px-5 py-2.5 text-[15px] font-semibold tracking-[-0.005em] text-[#141A21]"
             >
               Manage services & availability

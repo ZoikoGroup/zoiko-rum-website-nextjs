@@ -17,7 +17,7 @@ const ROUTE_CARDS: RouteCard[] = [
     title: "Search vetted expertise",
     description:
       "Browse by service and see what was checked for each professional.",
-    href: "/marketplace/find-professionals",
+    href: "/find-professionals",
   },
   {
     tag: "Defined need",

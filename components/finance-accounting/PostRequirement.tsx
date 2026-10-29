@@ -121,7 +121,7 @@ export default function PostRequirement() {
               </div>
 
               <Link
-                href="/post-requirement"
+                href="/post-a-requirement"
                 className="inline-flex items-center justify-center bg-[#111827] hover:bg-black text-white text-xs font-semibold px-6 py-3 rounded-xl transition-colors shadow-xs"
               >
                 Continue to Post a Requirement

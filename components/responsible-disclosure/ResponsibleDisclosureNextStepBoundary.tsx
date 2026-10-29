@@ -19,7 +19,7 @@ const ACTION_ROUTES: ActionRoute[] = [
   {
     label: "PLATFORM",
     title: "Security Overview →",
-    href: "/security/overview",
+    href: "/security-overview",
   },
   {
     label: "OTHER",
@@ -29,7 +29,7 @@ const ACTION_ROUTES: ActionRoute[] = [
         Service Status →
       </>
     ),
-    href: "/privacy/center",
+    href: "/privacy-center",
   },
 ] as const;
 

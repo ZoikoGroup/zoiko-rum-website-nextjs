@@ -102,7 +102,7 @@ export default function FeaturedProfessionalsSection() {
           </div>
 
           <SweepLink
-            href="/marketplace"
+            href="/find-professionals"
             className="shrink-0 inline-flex items-center justify-center gap-2 rounded-full border border-gray-300 bg-white px-5 py-2.5 text-sm font-semibold text-gray-900 shadow-sm transition-all duration-300 hover:border-gray-900"
             fillClassName="bg-[#0B1520]"
             hoverTextClassName="group-hover/sweep:text-white"

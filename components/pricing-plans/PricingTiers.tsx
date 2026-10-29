@@ -192,7 +192,7 @@ export default function PricingTiers() {
 
               {/* CTA Button */}
               <Link
-                href="/contact"
+                href="/request-demo"
                 className="w-full inline-flex items-center justify-center py-3.5 px-5 rounded-full bg-[#10212B] text-white font-semibold text-sm hover:bg-[#1A313F] transition-colors text-center shadow-sm"
               >
                 Choose Business
@@ -263,7 +263,7 @@ export default function PricingTiers() {
 
               {/* CTA Button */}
               <Link
-                href="/enterprise"
+                href="/request-demo"
                 className="w-full inline-flex items-center justify-center py-3.5 px-5 rounded-full bg-[#63D6A6] text-[#0E2430] font-bold text-sm hover:bg-[#52C595] transition-colors text-center shadow-md"
               >
                 Talk to Enterprise Sales

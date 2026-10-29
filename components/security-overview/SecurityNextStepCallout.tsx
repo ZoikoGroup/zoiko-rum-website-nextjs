@@ -12,7 +12,7 @@ const ACTIONS: ActionLink[] = [
   {
     tag: "ORGANIZATIONS",
     label: "Explore Enterprise →",
-    href: "/enterprise",
+    href: "/enterprises",
   },
   {
     tag: "MARKETPLACE",

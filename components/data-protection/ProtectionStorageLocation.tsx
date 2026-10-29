@@ -71,7 +71,7 @@ export default function ProtectionStorageLocation() {
               </p>
 
               <Link
-                href="/security/overview"
+                href="/security-overview"
                 className="inline-flex items-center justify-center bg-white hover:bg-gray-100 text-[#111827] text-xs sm:text-sm font-semibold px-6 py-3 rounded-xl transition-colors shadow-xs"
               >
                 Security Overview

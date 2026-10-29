@@ -8,9 +8,9 @@ export const PaymentsCtaBanner: React.FC = () => (
     accentLines={['accounted for.']}
     body="Fund engagements, track payouts, or govern payments across your organization."
     links={[
-      { tag: 'Buyers', label: 'Find Professionals', href: '/professionals' },
-      { tag: 'Professionals', label: 'Join as a Professional', href: '/professionals' },
-      { tag: 'Enterprise', label: 'Enterprise Access', href: '/enterprise' },
+      { tag: 'Buyers', label: 'Find Professionals', href: '/find-professionals' },
+      { tag: 'Professionals', label: 'Join as a Professional', href: '/become-a-professional' },
+      { tag: 'Enterprise', label: 'Enterprise Access', href: '/enterprises' },
     ]}
     image={{
       src: '/images/payments-payouts/team-planning-engagement.webp',

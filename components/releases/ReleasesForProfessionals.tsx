@@ -213,7 +213,7 @@ export default function ReleasesForProfessionals() {
               Become a Professional
             </Link>
             <Link
-              href="/payment-protection/support"
+              href="/payment-support"
               className="flex h-[46px] items-center justify-center rounded-[10px] border border-[#d3ccbf] bg-white px-5 text-[15px] font-[520] leading-[23.25px] tracking-[-0.075px] text-[#141a21]"
             >
               Payment Support

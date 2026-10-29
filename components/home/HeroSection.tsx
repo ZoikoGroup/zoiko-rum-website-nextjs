@@ -70,7 +70,7 @@ export default function HeroSection() {
 
               {/* Button 2: Browse Verified Professionals with search icon */}
               <SweepLink
-                href="/marketplace"
+                href="/find-professionals"
                 className="inline-flex min-h-14 items-center justify-center gap-2.5 rounded-full border border-white/40 bg-transparent px-7 py-3.5 text-base font-semibold text-white transition-all duration-300 font-['Schibsted_Grotesk'] hover:border-white/80"
                 fillClassName="bg-white/10"
                 hoverTextClassName="group-hover/sweep:text-white"

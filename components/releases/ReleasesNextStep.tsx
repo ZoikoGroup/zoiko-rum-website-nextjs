@@ -35,7 +35,7 @@ function Eyebrow({
 const LINKS = [
   { eyebrow: "Start", label: "Post a Requirement →", href: "/post-a-requirement" },
   { eyebrow: "Organizations", label: "Enterprise Access →", href: "/enterprises" },
-  { eyebrow: "Help", label: "Payment Support →", href: "/payment-protection/support" },
+  { eyebrow: "Help", label: "Payment Support →", href: "/payment-support" },
 ] as const;
 
 // Present in the 412px Figma frame only — the 1440px frame has no equivalent

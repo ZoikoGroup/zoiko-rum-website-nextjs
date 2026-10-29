@@ -53,7 +53,7 @@ const ROUTE_OPTIONS: RouteOption[] = [
     neverWarning:
       "Never: treating technical vulnerability forms as privacy access.",
     buttonText: "Go to Privacy Center",
-    buttonHref: "/privacy/center",
+    buttonHref: "/privacy-center",
   },
   {
     id: "data-incident",
@@ -79,7 +79,7 @@ const ROUTE_OPTIONS: RouteOption[] = [
     neverWarning:
       "Never: sharing full payment credentials in vulnerability disclosures.",
     buttonText: "Contact Payment Support",
-    buttonHref: "/payments/support",
+    buttonHref: "/payment-support",
   },
   {
     id: "abuse-harassment",
@@ -92,7 +92,7 @@ const ROUTE_OPTIONS: RouteOption[] = [
     neverWarning:
       "Never: routing marketplace conduct reports to engineering disclosure channels.",
     buttonText: "Report to Trust & Safety",
-    buttonHref: "/trust-safety/report",
+    buttonHref: "/report-a-concern",
   },
   {
     id: "contested-facts",
@@ -105,7 +105,7 @@ const ROUTE_OPTIONS: RouteOption[] = [
     neverWarning:
       "Never: submitting contract grievances to vulnerability triage.",
     buttonText: "Go to Dispute Resolution",
-    buttonHref: "/disputes/resolution",
+    buttonHref: "/dispute-resolution",
   },
   {
     id: "outage-degraded",
@@ -118,7 +118,7 @@ const ROUTE_OPTIONS: RouteOption[] = [
     neverWarning:
       "Never: reporting routine uptime interruptions as security vulnerabilities.",
     buttonText: "View System Status",
-    buttonHref: "/status",
+    buttonHref: "/service-status",
   },
 ] as const;
 

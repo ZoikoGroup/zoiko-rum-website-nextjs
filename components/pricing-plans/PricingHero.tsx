@@ -49,7 +49,7 @@ export default function PricingHero() {
             </Link>
 
             <Link
-              href="/enterprise"
+              href="/request-demo"
               className="inline-flex items-center justify-center px-6 py-3.5 rounded-full text-white font-medium text-sm md:text-base border border-white/20 hover:bg-white/10 hover:border-white/30 transition-all"
             >
               <span>Talk to Enterprise Sales</span>

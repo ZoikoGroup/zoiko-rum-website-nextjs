@@ -49,7 +49,7 @@ export default function EnterpriseAccessBanner() {
               </h2>
 
               <Link
-                href="/enterprise"
+                href="/enterprises"
                 className="inline-flex items-center justify-center bg-white hover:bg-gray-100 text-[#111827] text-xs font-bold px-6 py-3.5 rounded-xl transition-colors shadow-xs"
               >
                 Explore Enterprise Access

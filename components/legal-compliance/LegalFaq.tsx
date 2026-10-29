@@ -58,7 +58,7 @@ export const LegalFaq: React.FC = () => (
   <FaqSection
     titleLines={['Legal &', 'compliance,']}
     accent="answered."
-    link={{ label: 'Request a Demo', href: '/contact' }}
+    link={{ label: 'Request a Demo', href: '/request-demo' }}
     faqs={faqs}
   />
 );

@@ -69,7 +69,7 @@ export default function ResponsibleAiSection() {
               {/* Action Button matching Figma */}
               <div className="mt-5">
                 <SweepLink
-                  href="/create-brief"
+                  href="/post-a-requirement"
                   className="w-xm flex items-center justify-center gap-2 rounded-full bg-[#0B6E69] px-6 py-3.5 text-sm font-semibold text-white shadow-md transition-all duration-300 hover:bg-[#085551]"
                   fillClassName="bg-[#10D096]"
                   hoverTextClassName="group-hover/sweep:text-[#0A1A24]"

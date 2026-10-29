@@ -63,7 +63,7 @@ export default function EnterpriseSection() {
                 </h2>
 
                 <Link
-                  href="/enterprise/access"
+                  href="/enterprises"
                   className="inline-flex items-center justify-center rounded-xl bg-white px-6 py-3 text-xs font-bold text-[#111827] hover:bg-gray-100 transition-colors shadow-sm"
                 >
                   Enterprise Access

@@ -63,7 +63,7 @@ const ACTION_INTENTS: ActionIntent[] = [
     whatItWontDo:
       "DOESN'T ERASE RECORDS SUBJECT TO LEGAL OR TAX HOLD REQUIREMENTS.",
     buttonText: "Privacy Center",
-    buttonHref: "/privacy/center",
+    buttonHref: "/privacy-center",
   },
 ] as const;
 

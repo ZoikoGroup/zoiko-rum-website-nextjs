@@ -19,7 +19,7 @@ const SIGNAL_CARDS: SignalCard[] = [
     title: "Reviews & Reputation",
     description: "Complements verification — never replaces it.",
     linkText: "Reviews & Reputation",
-    href: "/trust/reviews",
+    href: "/reviews-reputation",
     imageSrc: "/images/tech/14.png",
     imageAlt: "People having a professional discussion in a modern office",
   },
@@ -28,7 +28,7 @@ const SIGNAL_CARDS: SignalCard[] = [
     title: "Dispute Resolution",
     description: "An open dispute isn't a finding of fault.",
     linkText: "Dispute Resolution",
-    href: "/trust/disputes",
+    href: "/dispute-resolution",
     imageSrc: "/images/cons/1.png",
     imageAlt:
       "Professional reviewing documents on a laptop in a quiet workspace",
@@ -38,7 +38,7 @@ const SIGNAL_CARDS: SignalCard[] = [
     title: "Report a Concern",
     description: "A governed route for misrepresentation or safety issues.",
     linkText: "Report a Concern",
-    href: "/trust/report-concern",
+    href: "/report-a-concern",
     imageSrc: "/images/cons/11.png",
     imageAlt:
       "Modern structured interior representing platform safety and integrity",

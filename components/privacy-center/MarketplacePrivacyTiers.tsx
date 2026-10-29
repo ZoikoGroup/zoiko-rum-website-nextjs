@@ -32,7 +32,7 @@ const PRIVACY_TIER_CARDS: PrivacyTierCard[] = [
     description:
       "Contracts, milestones and messages — visible to the engagement only.",
     linkText: "Records & Exports →",
-    href: "/records-exports",
+    href: "/records-and-exports",
     imageSrc: "/images/priv/13.png",
     imageAlt:
       "Engagement participants reviewing shared contract and milestone records on laptops",

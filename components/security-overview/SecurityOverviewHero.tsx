@@ -50,7 +50,7 @@ export default function SecurityOverviewHero() {
             {/* Action Buttons */}
             <div className="flex flex-wrap items-center gap-3">
               <Link
-                href="/enterprise"
+                href="/enterprises"
                 className="inline-flex items-center justify-center gap-2 bg-white hover:bg-gray-100 text-[#111827] text-xs sm:text-sm font-semibold px-6 py-3.5 rounded-xl transition-colors shadow-xs"
               >
                 <span>Explore Enterprise</span>

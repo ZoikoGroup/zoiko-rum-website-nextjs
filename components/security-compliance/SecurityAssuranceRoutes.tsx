@@ -25,7 +25,7 @@ const ASSURANCE_CARDS: AssuranceCard[] = [
     title: "Security Overview",
     description:
       "The published platform-security posture and available assurance material.",
-    href: "/security/overview",
+    href: "/security-overview",
     icon: Shield,
     iconBg: "bg-[#E6F4EA]",
     iconColor: "text-[#0B6657]",
@@ -33,7 +33,7 @@ const ASSURANCE_CARDS: AssuranceCard[] = [
   {
     title: "Data Protection",
     description: "How data-handling principles and controls are described.",
-    href: "/security/data-protection",
+    href: "/data-protection",
     icon: Lock,
     iconBg: "bg-[#E8F0FE]",
     iconColor: "text-[#1D4ED8]",
@@ -51,7 +51,7 @@ const ASSURANCE_CARDS: AssuranceCard[] = [
     title: "Responsible Disclosure",
     description:
       "The approved route for reporting a potential security issue.",
-    href: "/security/disclosure",
+    href: "/responsible-disclosure",
     icon: Flag,
     iconBg: "bg-[#FEF3E2]",
     iconColor: "text-[#B45309]",
@@ -60,7 +60,7 @@ const ASSURANCE_CARDS: AssuranceCard[] = [
     title: "Service Status",
     description:
       "The current service state, from the authoritative status system.",
-    href: "/status",
+    href: "/service-status",
     icon: Activity,
     iconBg: "bg-[#E6F4EA]",
     iconColor: "text-[#0B6657]",
