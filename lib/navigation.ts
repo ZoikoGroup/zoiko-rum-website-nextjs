@@ -118,7 +118,7 @@ export const footerRow1Columns = [
   {
     title: "For Buyers",
     links: [
-      { label: "Find Expertise", href: "/find-expertise" },
+      { label: "Find Expertise", href: "/find-professionals" },
       { label: "Compare Professionals", href: "/compare-professionals" },
       { label: "Request Proposals", href: "/request-proposals" },
       { label: "Payment Protection", href: "/how-payment-protection-works" },
@@ -174,9 +174,9 @@ export const footerRow2Columns = [
     title: "Developers",
     links: [
       { label: "API Documentation", href: "/api-documentation" },
-      { label: "Webhooks", href: "/developers/webhooks" },
+      { label: "Webhooks", href: "/api-documentation" },
       { label: "Integrations", href: "/developers/guides" },
-      { label: "Developer Status", href: "/developers/status" },
+      { label: "Developer Status", href: "/service-status" },
       { label: "Changelog", href: "/developers/changelog" },
     ],
   },
@@ -208,7 +208,7 @@ export const footerRow2Columns = [
       { label: "Payment Support", href: "/payment-support" },
       { label: "System Status", href: "/service-status" },
       { label: "Report an Issue", href: "/report-a-concern" },
-      { label: "Contact Sales", href: "/sales" },
+      { label: "Contact Sales", href: "/request-demo" },
     ],
   },
   {

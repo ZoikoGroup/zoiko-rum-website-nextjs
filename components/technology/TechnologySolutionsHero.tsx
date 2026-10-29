@@ -67,7 +67,7 @@ export default function TechnologySolutionsHero() {
                   </Link>
 
                   <Link
-                    href="/post-requirement"
+                    href="/post-a-requirement"
                     className="inline-flex items-center justify-center bg-white hover:bg-gray-50 text-[#111827] border border-black/10 text-xs sm:text-sm font-semibold px-6 py-3.5 rounded-xl transition-colors shadow-2xs"
                   >
                     Post a Technology Requirement

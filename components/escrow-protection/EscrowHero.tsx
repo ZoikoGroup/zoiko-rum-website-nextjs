@@ -52,7 +52,7 @@ export function EscrowHero() {
                 <ArrowRight className="w-4 h-4" />
               </Link>
               <Link
-                href="/professionals"
+                href="/find-professionals"
                 className="min-h-11 px-5 bg-white hover:bg-stone-50 text-[#0F151B] text-base font-medium rounded-[10px] outline outline-1 outline-offset-[-1px] outline-[#D9D2C5] inline-flex items-center transition-colors"
               >
                 Find Professionals

@@ -17,12 +17,12 @@ const ACTIONS: ActionLink[] = [
   {
     tag: "DESCRIBE",
     label: "Post a requirement →",
-    href: "/post-requirement",
+    href: "/post-a-requirement",
   },
   {
     tag: "ORGANIZATIONS",
     label: "Enterprise Access →",
-    href: "/enterprise",
+    href: "/enterprises",
   },
 ] as const;
 

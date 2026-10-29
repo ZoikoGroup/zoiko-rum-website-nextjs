@@ -38,13 +38,13 @@ export const PolicyEngineCtaBanner: React.FC = () => {
             {/* Action Buttons */}
             <div className="flex flex-wrap items-center gap-3">
               <Link
-                href="/contact"
+                href="/request-demo"
                 className="min-h-11 px-5 bg-white hover:bg-stone-100 rounded-[10px] inline-flex justify-center items-center text-gray-900 text-base font-semibold transition-colors shadow-sm"
               >
                 Request Enterprise Demo
               </Link>
               <Link
-                href="/contact"
+                href="/request-demo"
                 className="min-h-11 px-5 rounded-[10px] border border-gray-700 hover:bg-neutral-800 inline-flex justify-center items-center text-white text-base font-semibold transition-colors"
               >
                 Talk to Sales
@@ -55,7 +55,7 @@ export const PolicyEngineCtaBanner: React.FC = () => {
             <div className="pt-2 border-t border-slate-800/80">
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
                 <Link
-                  href="/enterprise"
+                  href="/enterprises"
                   className="p-4 bg-gray-900 rounded-2xl border border-slate-800 hover:border-slate-700 transition-colors flex flex-col justify-start items-start gap-1 group"
                 >
                   <div className="text-emerald-300 text-xs font-mono uppercase tracking-wide leading-4">
@@ -83,7 +83,7 @@ export const PolicyEngineCtaBanner: React.FC = () => {
                 </Link>
 
                 <Link
-                  href="/professionals"
+                  href="/become-a-professional"
                   className="p-4 bg-gray-900 rounded-2xl border border-slate-800 hover:border-slate-700 transition-colors flex flex-col justify-start items-start gap-1 group"
                 >
                   <div className="text-emerald-300 text-xs font-mono uppercase tracking-wide leading-4">

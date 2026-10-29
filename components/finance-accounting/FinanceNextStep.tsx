@@ -19,12 +19,12 @@ const NEXT_STEP_ACTIONS: ActionLink[] = [
   {
     tag: "STRUCTURE",
     label: "Post a requirement →",
-    href: "/post-requirement",
+    href: "/post-a-requirement",
   },
   {
     tag: "ORGANIZATIONS",
     label: "Enterprise Finance Teams →",
-    href: "/enterprise/finance-teams",
+    href: "/enterprises",
   },
 ] as const;
 

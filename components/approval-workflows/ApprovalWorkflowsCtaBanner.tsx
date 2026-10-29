@@ -38,7 +38,7 @@ export default function ApprovalWorkflowsCtaBanner() {
               {/* Action Buttons */}
               <div className="flex flex-wrap items-center gap-3 pt-2">
                 <Link
-                  href="/book-demo"
+                  href="/request-demo"
                   className="min-h-11 px-5 bg-white hover:bg-stone-100 text-gray-900 rounded-[10px] font-semibold font-['Geist'] text-base leading-6 transition-colors inline-flex items-center justify-center shadow-xs"
                 >
                   Request Enterprise Demo

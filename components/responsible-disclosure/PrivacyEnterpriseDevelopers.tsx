@@ -28,20 +28,20 @@ const HANDLING_ROWS: HandlingRow[] = [
     label: "Enterprise diligence",
     description: "Security posture and evidence routes.",
     linkText: "Security Overview →",
-    href: "/security/overview",
+    href: "/security-overview",
   },
   {
     label: "Developers / API",
     description: "Integration security in developer documentation.",
     linkText: "Developer Overview →",
-    href: "/developers/overview",
+    href: "/developers",
   },
   {
     label: "Live outages",
     description:
       "Not a vulnerability channel — current status lives elsewhere.",
     linkText: "Service Status →",
-    href: "/status",
+    href: "/service-status",
   },
 ] as const;
 

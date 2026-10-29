@@ -59,7 +59,7 @@ export default function ProfessionalTiersHero() {
             </Link>
 
             <Link
-              href="/professionals/become"
+              href="/become-a-professional"
               className="inline-flex items-center justify-center px-[26px] py-[16px] rounded-full border border-white text-white font-semibold text-[15px] leading-none transition-all duration-200 hover:bg-white/10 active:scale-[0.98]"
             >
               Become a Professional

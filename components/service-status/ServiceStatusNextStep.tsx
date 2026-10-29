@@ -22,7 +22,7 @@ const ACTIONS: ActionLink[] = [
   {
     tag: "DEVELOPERS",
     label: "API Status →",
-    href: "/developers/api-status",
+    href: "/service-status",
   },
 ] as const;
 

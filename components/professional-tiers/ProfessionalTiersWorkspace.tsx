@@ -48,7 +48,7 @@ export default function ProfessionalTiersWorkspace() {
                 until you sign in.
               </p>
               <Link
-                href="/login"
+                href="https://app.zoikorum.com/login"
                 className="inline-flex items-center justify-center px-7 py-3.5 rounded-full bg-[#10212B] text-white font-semibold text-[15px] leading-none transition-all duration-200 hover:bg-[#1C3240] hover:shadow-md active:scale-[0.98]"
               >
                 Sign In

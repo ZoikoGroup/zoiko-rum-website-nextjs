@@ -154,7 +154,7 @@ export default function TrustSignalsOverview() {
               </p>
 
               <Link
-                href="/trust/reviews"
+                href="/reviews-reputation"
                 className="inline-flex items-center justify-center bg-white hover:bg-gray-100 text-[#111827] text-xs font-semibold px-5 py-2.5 rounded-xl transition-colors shadow-xs"
               >
                 Reviews & Reputation

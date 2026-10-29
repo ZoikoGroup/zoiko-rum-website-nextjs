@@ -60,7 +60,7 @@ export default function AuditReportingHero() {
             {/* Primary Action Buttons */}
             <div className="flex flex-wrap items-center gap-3.5 pt-2">
               <Link
-                href="/enterprise"
+                href="/request-demo"
                 className="min-h-12 px-6 bg-white hover:bg-stone-100 text-[#07131B] rounded-[10px] font-semibold font-['Geist'] text-base transition-all duration-200 inline-flex items-center justify-center gap-2 shadow-lg shadow-black/20 group"
               >
                 <span>Request Enterprise Demo</span>

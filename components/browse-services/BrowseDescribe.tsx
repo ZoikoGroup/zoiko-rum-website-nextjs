@@ -54,7 +54,7 @@ export const BrowseDescribe: React.FC<{ service: Service }> = ({ service }) => {
 
           <div className="mt-4 flex flex-wrap gap-2.5">
             <Link
-              href="/contact"
+              href="/post-a-requirement"
               className="min-h-11 px-5 bg-[#0F151B] hover:bg-[#1E2730] text-white text-base font-medium rounded-[10px] inline-flex items-center transition-colors"
             >
               Post a Requirement

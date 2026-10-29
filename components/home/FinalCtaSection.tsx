@@ -39,7 +39,7 @@ export default function FinalCtaSection() {
 
             <div className="mt-8 pt-4">
               <SweepLink
-                href="/marketplace"
+                href="/find-professionals"
                 className="inline-flex items-center justify-center gap-2 rounded-full bg-white px-6 py-3 text-sm font-semibold text-gray-950 shadow-md transition-all duration-300"
                 fillClassName="bg-[#10D096]"
                 hoverTextClassName="group-hover/sweep:text-[#0A1A24]"
@@ -72,7 +72,7 @@ export default function FinalCtaSection() {
 
             <div className="mt-8 pt-4">
               <SweepLink
-                href="/join"
+                href="/become-a-professional"
                 className="inline-flex items-center justify-center gap-2 rounded-full bg-[#0A1A24] px-6 py-3 text-sm font-semibold text-white shadow-md transition-all duration-300 hover:bg-black"
                 fillClassName="bg-[#10D096]"
                 hoverTextClassName="group-hover/sweep:text-[#0A1A24]"
@@ -104,7 +104,7 @@ evidence for every engagement.              </p>
 
             <div className="mt-8 pt-4">
               <SweepLink
-                href="/join"
+                href="/enterprises"
                 className="inline-flex items-center justify-center gap-2 rounded-full bg-white px-6 py-3 text-sm font-semibold text-black shadow-md transition-all duration-300 hover:bg-black"
                 fillClassName="bg-[#10D096]"
                 hoverTextClassName="group-hover/sweep:text-[#0A1A24]"

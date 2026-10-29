@@ -48,14 +48,14 @@ export function PolicyEngineHero() {
             {/* Actions */}
             <div className="flex flex-wrap items-center gap-3.5 mb-6">
               <Link
-                href="/enterprise"
+                href="/request-demo"
                 className="px-5 py-3 bg-white hover:bg-stone-100 text-gray-900 text-base font-semibold rounded-[10px] inline-flex items-center gap-2 transition-colors shadow-sm"
               >
                 <span>Request Enterprise Demo</span>
                 <ArrowRight className="w-4 h-4 text-gray-900" />
               </Link>
               <Link
-                href="/contract-controls"
+                href="/contracts-and-controls"
                 className="px-5 py-3 rounded-[10px] outline outline-1 outline-offset-[-1px] outline-gray-700 hover:bg-white/5 text-white text-base transition-colors"
               >
                 Explore Contracts &amp; Controls

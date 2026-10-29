@@ -78,21 +78,21 @@ const INTEGRATION_ROWS: IntegrationRow[] = [
     label: "API authentication",
     description: "High-level, source-approved model and access boundary.",
     linkText: "API Documentation",
-    href: "/docs/api-auth",
+    href: "/api-documentation",
   },
   {
     label: "Authorization scopes",
     description:
       "Least-privilege, scoped access — where the source supports it.",
     linkText: "Developer Overview",
-    href: "/docs/developer-overview",
+    href: "/developers",
   },
   {
     label: "Webhooks & callbacks",
     description:
       "Validation and replay/idempotency principles only if approved.",
     linkText: "Webhooks",
-    href: "/docs/webhooks",
+    href: "/api-documentation",
   },
   {
     label: "Integration data",

@@ -52,7 +52,7 @@ export const RefundFaq: React.FC = () => (
       src: '/images/refund-cancellation/professional-reading-terms.webp',
       alt: 'A professional reading terms',
     }}
-    link={{ label: 'Payment Support', href: '/contact' }}
+    link={{ label: 'Payment Support', href: '/payment-support' }}
     faqs={faqs}
   />
 );

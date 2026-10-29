@@ -17,13 +17,13 @@ const SHARING_ROWS: SharingRow[] = [
     description:
       "Category-level and source-backed — no invented vendor or subprocessor lists.",
     linkText: "Privacy Center →",
-    href: "/privacy/center",
+    href: "/privacy-center",
   },
   {
     title: "Purpose of sharing",
     description: "Tied to an approved operational purpose.",
     linkText: "Privacy Center →",
-    href: "/privacy/center",
+    href: "/privacy-center",
   },
   {
     title: "International transfers",
@@ -36,7 +36,7 @@ const SHARING_ROWS: SharingRow[] = [
     title: "Organization data",
     description: "Enterprise-specific terms through the diligence route.",
     linkText: "Enterprise Access →",
-    href: "/enterprise/access",
+    href: "/enterprises",
   },
 ] as const;
 

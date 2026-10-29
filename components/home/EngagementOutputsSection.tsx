@@ -10,31 +10,31 @@ const outputCards = [
     category: "Trust",
     title: "Verification record",
     description: "Due diligence and trust clarity.",
-    href: "/records/verification",
+    href: "/records-and-exports",
   },
   {
     category: "Commercial",
     title: "Engagement dossier",
     description: "One coherent commercial record.",
-    href: "/records/commercial",
+    href: "/records-and-exports",
   },
   {
     category: "Financial",
     title: "Payment record",
     description: "Reconciliation and financial traceability.",
-    href: "/records/payment",
+    href: "/records-and-exports",
   },
   {
     category: "Resolution",
     title: "Dispute record",
     description: "Structured evidence when things go wrong.",
-    href: "/records/dispute",
+    href: "/records-and-exports",
   },
   {
     category: "Enterprise",
     title: "Audit export",
     description: "Enterprise audit, review and recordkeeping.",
-    href: "/records/audit",
+    href: "/records-and-exports",
   },
 ];
 
@@ -158,7 +158,7 @@ export default function EngagementOutputsSection() {
         {/* CTA Button matching Figma */}
         <div className="mt-8">
           <SweepLink
-            href="/records"
+            href="/records-and-exports"
             className="inline-flex items-center justify-center gap-2 rounded-full bg-[#0A1A24] px-6 py-3 text-sm font-semibold text-white shadow-md transition-all duration-300"
             fillClassName="bg-[#10D096]"
             hoverTextClassName="group-hover/sweep:text-[#0A1A24]"

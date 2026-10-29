@@ -83,7 +83,7 @@ export default function MonitoringIncidentServiceHealth() {
               </p>
 
               <Link
-                href="/status"
+                href="/service-status"
                 className="inline-flex items-center justify-center bg-white hover:bg-gray-100 text-[#111827] text-xs font-bold px-5 py-3 rounded-xl transition-colors shadow-xs"
               >
                 Service Status

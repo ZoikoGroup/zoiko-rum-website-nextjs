@@ -125,7 +125,7 @@ export default function CategoriesSection() {
           {/* View all services Pill Button matching Figma */}
           <div className="shrink-0 mb-1">
             <SweepLink
-              href="/marketplace"
+              href="/browse-services"
               className="inline-flex min-h-12 items-center justify-center rounded-full border border-[#CBD5E1] bg-white px-5 py-2.5 text-base font-semibold text-[#0E2938] font-['Schibsted_Grotesk'] leading-6 shadow-sm transition-all duration-300 hover:border-gray-900"
               fillClassName="bg-[#0E2938]"
               hoverTextClassName="group-hover/sweep:text-white"

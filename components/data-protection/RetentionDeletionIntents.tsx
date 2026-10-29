@@ -64,7 +64,7 @@ const INTENTS: DeletionIntent[] = [
     whatItWontDo:
       "DOESN'T INSTANTLY PURGE ACTIVE CONTRACTUAL ENGAGEMENT RECORDS.",
     buttonText: "Privacy Center",
-    buttonHref: "/privacy/center",
+    buttonHref: "/privacy-center",
   },
 ] as const;
 

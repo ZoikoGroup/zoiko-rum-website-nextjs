@@ -40,7 +40,7 @@ const PROBLEM_OPTIONS: ProblemOption[] = [
     description:
       "Payment execution errors, pending transfers, and invoicing queries belong in Payment Support.",
     ctaText: "Contact Payment Support",
-    ctaHref: "/support/payments",
+    ctaHref: "/payment-support",
   },
   {
     id: "unauthorized-payment",
@@ -64,7 +64,7 @@ const PROBLEM_OPTIONS: ProblemOption[] = [
     description:
       "Behavioral misconduct, threat, impersonation, or platform abuse routes directly to Trust & Safety.",
     ctaText: "Report a Concern",
-    ctaHref: "/trust-safety/report",
+    ctaHref: "/report-a-concern",
   },
   {
     id: "unfair-review",
@@ -76,7 +76,7 @@ const PROBLEM_OPTIONS: ProblemOption[] = [
     description:
       "Feedback accuracy concerns or review policy violations follow the Review Moderation path.",
     ctaText: "Request Review Moderation",
-    ctaHref: "/reviews/moderation",
+    ctaHref: "/reviews-reputation",
   },
   {
     id: "cancel-refund",
@@ -88,7 +88,7 @@ const PROBLEM_OPTIONS: ProblemOption[] = [
     description:
       "Uncontested mutual cancellations or routine refund requests follow standard contract controls.",
     ctaText: "View Cancellation Terms",
-    ctaHref: "/engagements/cancellation",
+    ctaHref: "/refund-cancellation",
   },
 ];
 

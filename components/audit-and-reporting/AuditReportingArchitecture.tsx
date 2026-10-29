@@ -174,14 +174,14 @@ export default function AuditReportingArchitecture() {
         {/* Bottom CTA Action Strip */}
         <div className="flex items-center gap-3 pt-2">
           <Link
-            href="/contact"
+            href="/request-demo"
             className="inline-flex items-center justify-center min-h-11 px-5 py-2.5 bg-white hover:bg-stone-100 text-gray-900 rounded-xl text-base font-semibold font-['Geist'] transition-colors shadow-xs"
           >
             Request Enterprise Demo
           </Link>
 
           <Link
-            href="/login"
+            href="https://app.zoikorum.com/login"
             className="inline-flex items-center justify-center min-h-11 px-5 py-2.5 bg-transparent hover:bg-white/10 border border-white/30 text-white rounded-xl text-base font-medium font-['Geist'] transition-colors"
           >
             Enterprise Access

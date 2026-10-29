@@ -10,7 +10,7 @@ export const DisputeCtaBanner: React.FC = () => (
     links={[
       { tag: 'Case', label: 'Get dispute support', href: '/contact' },
       { tag: 'Payments', label: 'Payment help', href: '/escrow-protection' },
-      { tag: 'Enterprise', label: 'Enterprise Access', href: '/enterprise' },
+      { tag: 'Enterprise', label: 'Enterprise Access', href: '/enterprises' },
     ]}
     image={{
       src: '/images/dispute-resolution/team-next-steps.webp',

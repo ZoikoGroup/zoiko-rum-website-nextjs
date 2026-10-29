@@ -219,7 +219,7 @@ export default function EnterpriseGovernanceSection() {
 
                 <div className="flex flex-col sm:flex-row gap-2.5">
                   <SweepLink
-                    href="/marketplace"
+                    href="/find-professionals"
                     className="flex-1 flex items-center justify-center gap-1.5 rounded-full bg-[#0A1A24] px-4 py-2.5 text-xs font-semibold text-white shadow-sm"
                     fillClassName="bg-[#10D096]"
                     hoverTextClassName="group-hover/sweep:text-[#0A1A24]"
@@ -227,7 +227,7 @@ export default function EnterpriseGovernanceSection() {
                     <span>View eligible professionals</span>
                   </SweepLink>
                   <SweepLink
-                    href="/policy-rules"
+                    href="/policy-engine"
                     className="flex-1 flex items-center justify-center gap-1.5 rounded-full border border-gray-300 bg-white px-4 py-2.5 text-xs font-semibold text-gray-800 hover:bg-gray-100"
                     fillClassName="bg-gray-100"
                     hoverTextClassName="group-hover/sweep:text-gray-950"

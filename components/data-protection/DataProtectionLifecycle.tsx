@@ -181,7 +181,7 @@ export default function DataProtectionLifecycle() {
               </Link>
 
               <Link
-                href="/privacy/center"
+                href="/privacy-center"
                 className="inline-flex items-center justify-center bg-white hover:bg-gray-100 text-[#111827] border border-black/10 text-xs sm:text-sm font-semibold px-6 py-3.5 rounded-xl transition-colors shadow-2xs"
               >
                 Privacy Center

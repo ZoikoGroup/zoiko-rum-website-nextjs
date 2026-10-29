@@ -43,7 +43,7 @@ export function LegalHero() {
 
             <div className="flex flex-wrap items-center gap-2.5">
               <Link
-                href="/contact"
+                href="/request-demo"
                 className="min-h-11 px-5 bg-[#0F151B] hover:bg-[#1E2730] text-white text-base font-medium rounded-[10px] inline-flex items-center gap-2.5 transition-colors"
               >
                 Request a Demo

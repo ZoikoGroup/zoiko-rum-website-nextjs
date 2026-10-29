@@ -23,7 +23,7 @@ const SYSTEM_ACTIONS = [
     tag: "I manage professional services at scale",
     title:
       "Add authority, policy, controls, records and integrations around external expertise.",
-    href: "/enterprise",
+    href: "/enterprises",
     isPrimary: false,
   },
 ];

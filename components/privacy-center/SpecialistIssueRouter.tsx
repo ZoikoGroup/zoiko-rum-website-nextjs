@@ -35,7 +35,7 @@ const ROUTE_CARDS: SpecialistRouteCard[] = [
     title: "Marketplace safety concern",
     description: "Trust & Safety reporting.",
     linkText: "Report a Concern →",
-    href: "/trust-safety/report",
+    href: "/report-a-concern",
     imageSrc: "/images/priv/19.png",
     imageAlt: "Modern interior meeting nook for safety reporting",
   },
@@ -43,7 +43,7 @@ const ROUTE_CARDS: SpecialistRouteCard[] = [
     title: "Engagement dispute",
     description: "Handled by Dispute Resolution.",
     linkText: "Dispute Resolution →",
-    href: "/disputes/resolution",
+    href: "/dispute-resolution",
     imageSrc: "/images/priv/20.png",
     imageAlt:
       "Digital tablet workspace displaying dispute management interface",
@@ -52,7 +52,7 @@ const ROUTE_CARDS: SpecialistRouteCard[] = [
     title: "Payment issue",
     description: "Handled by Payment Support.",
     linkText: "Payment Support →",
-    href: "/payments/support",
+    href: "/payment-support",
     imageSrc: "/images/priv/21.png",
     imageAlt: "Minimal workstation setup for billing and payment support",
   },
@@ -139,7 +139,7 @@ export default function SpecialistIssueRouter() {
               </p>
 
               <Link
-                href="/security/overview"
+                href="/security-overview"
                 className="inline-flex items-center justify-center bg-white hover:bg-gray-100 text-[#111827] text-xs sm:text-sm font-semibold px-6 py-3 rounded-xl transition-colors shadow-xs"
               >
                 Security Overview

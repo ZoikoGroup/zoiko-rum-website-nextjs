@@ -15,19 +15,19 @@ const DEV_ROUTES: DevRouteRow[] = [
     label: "API documentation",
     description: "Integration documentation for ZoikoRum itself.",
     linkText: "Developers",
-    href: "/docs/developers",
+    href: "/developers",
   },
   {
     label: "API Status",
     description: "API, webhook and integration health.",
     linkText: "API Status",
-    href: "/status/api",
+    href: "/service-status",
   },
   {
     label: "Service Status",
     description: "Current approved platform availability.",
     linkText: "Service Status",
-    href: "/status",
+    href: "/service-status",
   },
   {
     label: "Platform vulnerabilities",

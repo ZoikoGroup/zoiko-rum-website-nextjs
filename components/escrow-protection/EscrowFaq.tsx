@@ -62,7 +62,7 @@ export const EscrowFaq: React.FC = () => (
       src: '/images/escrow-protection/colleagues-discussing-milestone.webp',
       alt: 'Two colleagues discussing a milestone at their laptops',
     }}
-    link={{ label: 'Payment Support', href: '/contact' }}
+    link={{ label: 'Payment Support', href: '/payment-support' }}
     faqs={faqs}
   />
 );

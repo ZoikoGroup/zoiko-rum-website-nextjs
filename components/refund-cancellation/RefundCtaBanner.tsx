@@ -8,9 +8,9 @@ export const RefundCtaBanner: React.FC = () => (
     accentLines={['clarity —', 'even when plans change.']}
     body="Find the right professional, join as one, or govern engagements across your organization."
     links={[
-      { tag: 'Buyers', label: 'Find Professionals', href: '/professionals' },
-      { tag: 'Professionals', label: 'Join ZoikoRum', href: '/professionals' },
-      { tag: 'Enterprise', label: 'Enterprise Access', href: '/enterprise' },
+      { tag: 'Buyers', label: 'Find Professionals', href: '/find-professionals' },
+      { tag: 'Professionals', label: 'Join ZoikoRum', href: '/become-a-professional' },
+      { tag: 'Enterprise', label: 'Enterprise Access', href: '/enterprises' },
     ]}
     image={{
       src: '/images/refund-cancellation/team-planning-engagement.webp',

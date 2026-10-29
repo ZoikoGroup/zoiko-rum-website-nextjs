@@ -122,7 +122,7 @@ export const EscrowEnterprise: React.FC = () => {
 
         <div className="mt-8 flex flex-wrap gap-3">
           <Link
-            href="/enterprise"
+            href="/enterprises"
             className="min-h-11 px-5 bg-white hover:bg-stone-100 text-[#0F151B] text-base font-medium rounded-[10px] inline-flex items-center transition-colors"
           >
             Enterprise Access

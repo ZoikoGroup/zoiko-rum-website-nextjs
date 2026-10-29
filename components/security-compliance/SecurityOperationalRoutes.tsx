@@ -8,12 +8,12 @@ const ROUTES = [
   {
     title: "Responsible Disclosure",
     subtitle: "Found a potential security issue?",
-    href: "/security/disclosure",
+    href: "/responsible-disclosure",
   },
   {
     title: "Service Status",
     subtitle: "Need the current state?",
-    href: "/status",
+    href: "/service-status",
   },
   {
     title: "Accessibility",
@@ -23,7 +23,7 @@ const ROUTES = [
   {
     title: "Trust & Safety",
     subtitle: "Marketplace conduct or disputes?",
-    href: "/trust-and-safety/framework",
+    href: "/trust-framework",
   },
   {
     title: "Support",

@@ -109,7 +109,7 @@ export default function GlobalPresenceSection() {
           {/* Action Button */}
           <div className="mt-8">
             <SweepLink
-              href="/marketplace"
+              href="/find-professionals"
               className="inline-flex items-center justify-center gap-2 rounded-full border border-gray-300 bg-white px-6 py-3 text-sm font-semibold text-gray-900 shadow-sm transition-all duration-300 hover:border-gray-900"
               fillClassName="bg-[#0B1520]"
               hoverTextClassName="group-hover/sweep:text-white"
