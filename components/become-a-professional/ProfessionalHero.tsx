@@ -52,7 +52,7 @@ export default function ProfessionalHero() {
             </a>
 
             <a
-              href="#"
+              href="/verification"
               className="inline-flex items-center justify-center px-6 py-3.5 rounded-full text-white font-medium text-sm md:text-base border border-[#FFFFFF66] hover:bg-[#1C3647] hover:border-gray-600 transition-all"
             >
               <span>See verification process</span>
