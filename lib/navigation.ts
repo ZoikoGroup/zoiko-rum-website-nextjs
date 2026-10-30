@@ -197,7 +197,7 @@ export const footerRow2Columns = [
       { label: "About ZoikoRum", href: "/about-us" },
       { label: "Leadership", href: "/leadership" },
       { label: "Careers", href: "/careers" },
-      { label: "Press & Media", href: "/press" },
+      { label: "Press & Media", href: "/press-media" },
       { label: "Contact", href: "/contact" },
     ],
   },
@@ -208,7 +208,7 @@ export const footerRow2Columns = [
       { label: "Payment Support", href: "/payment-support" },
       { label: "System Status", href: "/service-status" },
       { label: "Report an Issue", href: "/report-a-concern" },
-      { label: "Contact Sales", href: "/request-demo" },
+      { label: "Contact Sales", href: "/contact-sales" },
     ],
   },
   {
