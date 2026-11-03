@@ -1,0 +1,12 @@
+export { default as GovernanceHeroSection } from "./GovernanceHeroSection";
+export { default as GovernanceModelExplanationSection } from "./GovernanceModelExplanationSection";
+export { default as GovernanceInOneViewSection } from "./GovernanceInOneViewSection";
+export { default as GovernanceLayersSection } from "./GovernanceLayersSection";
+export { default as AnatomyOfGovernedDecisionSection } from "./AnatomyOfGovernedDecisionSection";
+export { default as EngagementLifecycleHandoffsSection } from "./EngagementLifecycleHandoffsSection";
+export { default as ProvenanceStaysWithTheSourceSection } from "./ProvenanceStaysWithTheSourceSection";
+export { default as ExceptionsAndSafeFailureSection } from "./ExceptionsAndSafeFailureSection";
+export { default as AudienceViewsSection } from "./AudienceViewsSection";
+export { default as SpecialistDetailSection } from "./SpecialistDetailSection";
+export { default as GovernanceFaqSection } from "./GovernanceFaqSection";
+export { default as GovernanceModelClosingBoundary } from "./GovernanceModelClosingBoundary";
