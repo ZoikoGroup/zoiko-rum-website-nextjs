@@ -75,12 +75,57 @@ export function getClientKey(request: Request): string {
   return createHash("sha256").update(address).digest("hex").slice(0, 24);
 }
 
+function normalizeHost(value: string | null): string | undefined {
+  if (!value) return undefined;
+
+  const first = value.split(",")[0]?.trim();
+  if (!first) return undefined;
+
+  try {
+    const url = new URL(first.includes("://") ? first : `https://${first}`);
+    return url.host.toLowerCase();
+  } catch {
+    return undefined;
+  }
+}
+
 export function assertSameOrigin(request: Request): void {
   const origin = request.headers.get("origin");
   if (!origin) return;
 
-  const requestUrl = new URL(request.url);
-  if (origin !== requestUrl.origin) {
+  let originHost: string;
+  try {
+    const originUrl = new URL(origin);
+    if (originUrl.protocol !== "http:" && originUrl.protocol !== "https:") {
+      throw new Error("Unsupported origin protocol");
+    }
+    originHost = originUrl.host.toLowerCase();
+  } catch {
+    throw new HttpError(
+      403,
+      "ORIGIN_NOT_ALLOWED",
+      "This request origin is not allowed.",
+    );
+  }
+
+  const allowedHosts = new Set<string>();
+
+  const requestHost = normalizeHost(request.url);
+  if (requestHost) allowedHosts.add(requestHost);
+
+  const host = normalizeHost(request.headers.get("host"));
+  if (host) allowedHosts.add(host);
+
+  const forwardedHost = normalizeHost(request.headers.get("x-forwarded-host"));
+  if (forwardedHost) allowedHosts.add(forwardedHost);
+
+  const configured = (process.env.ASSISTANT_ALLOWED_ORIGINS ?? "").split(",");
+  for (const value of configured) {
+    const configuredHost = normalizeHost(value);
+    if (configuredHost) allowedHosts.add(configuredHost);
+  }
+
+  if (!allowedHosts.has(originHost)) {
     throw new HttpError(
       403,
       "ORIGIN_NOT_ALLOWED",
