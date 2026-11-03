@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Schibsted_Grotesk, Instrument_Serif, JetBrains_Mono } from "next/font/google";
 import { Header, Footer } from "@/components/layout";
+import { PublicAssistant } from "@/components/assistant";
 import "./globals.css";
 
 const schibstedGrotesk = Schibsted_Grotesk({
@@ -45,6 +46,7 @@ export default function RootLayout({
         <Header />
         <main className="flex-1">{children}</main>
         <Footer />
+        <PublicAssistant />
       </body>
     </html>
   );
