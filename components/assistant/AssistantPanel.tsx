@@ -693,23 +693,18 @@ export default function AssistantPanel({
       className="zkr-assistant-enter fixed bottom-6 right-6 z-[80] flex h-[min(720px,calc(100dvh-3rem))] w-[420px] flex-col overflow-hidden rounded-[28px] border border-slate-200 bg-white shadow-[0_28px_80px_rgba(7,19,27,0.35)] focus-visible:outline-none max-[599px]:inset-0 max-[599px]:h-[100dvh] max-[599px]:w-full max-[599px]:rounded-none max-[599px]:border-0"
     >
       <header className="flex shrink-0 items-center justify-between gap-3 bg-[#0B1520] px-3.5 py-3 text-white">
-        <div className="flex min-w-0 items-center gap-2">
-          <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#10D096] text-[#0B1520]">
-            <span aria-hidden="true" className="zkr-brand-symbol h-4 w-4" />
-          </span>
-          <div className="min-w-0">
-            <Logo
-              size="sm"
-              withTrademark={false}
-              className="rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#10D096] focus-visible:ring-offset-2 focus-visible:ring-offset-[#0B1520]"
-            />
-            <p className="mt-1 text-[9px] font-semibold uppercase tracking-[0.18em] text-[#10D096]">
-              {bootstrap.assistant.descriptor}
-            </p>
-            <h2 id="assistant-title" className="sr-only">
-              {bootstrap.assistant.name}
-            </h2>
-          </div>
+        <div className="min-w-0">
+          <Logo
+            size="sm"
+            withTrademark={false}
+            className="rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#10D096] focus-visible:ring-offset-2 focus-visible:ring-offset-[#0B1520]"
+          />
+          <p className="mt-1 text-[9px] font-semibold uppercase tracking-[0.18em] text-[#10D096]">
+            {bootstrap.assistant.descriptor}
+          </p>
+          <h2 id="assistant-title" className="sr-only">
+            {bootstrap.assistant.name}
+          </h2>
         </div>
 
         <div className="flex shrink-0 items-center gap-1">

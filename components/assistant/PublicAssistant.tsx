@@ -11,7 +11,7 @@ import {
   useState,
   type ReactNode,
 } from "react";
-import { AlertIcon, CloseIcon } from "./icons";
+import { AlertIcon, ChatIcon, CloseIcon } from "./icons";
 
 const AssistantPanel = lazy(() => import("./AssistantPanel"));
 
@@ -25,7 +25,7 @@ function AssistantLoadingPanel({ onClose }: { onClose: () => void }) {
       <header className="flex items-center justify-between gap-3 bg-[#0B1520] px-3.5 py-3 text-white">
         <div className="flex items-center gap-2">
           <span className="flex h-8 w-8 items-center justify-center rounded-full bg-[#10D096] text-[#0B1520]">
-            <span aria-hidden="true" className="zkr-brand-symbol h-4 w-4" />
+            <ChatIcon className="h-4 w-4" />
           </span>
           <p className="text-xs font-semibold">Zoikorum AI assistant</p>
         </div>
@@ -65,7 +65,7 @@ function AssistantLoadErrorPanel({ onClose }: { onClose: () => void }) {
       <header className="flex items-center justify-between gap-3 bg-[#0B1520] px-3.5 py-3 text-white">
         <div className="flex items-center gap-2">
           <span className="flex h-8 w-8 items-center justify-center rounded-full bg-[#10D096] text-[#0B1520]">
-            <span aria-hidden="true" className="zkr-brand-symbol h-4 w-4" />
+            <ChatIcon className="h-4 w-4" />
           </span>
           <p className="text-xs font-semibold">Zoikorum AI assistant</p>
         </div>
@@ -191,7 +191,7 @@ export default function PublicAssistant() {
           className="group fixed bottom-[calc(1rem+env(safe-area-inset-bottom))] right-4 z-[70] flex min-h-12 items-center gap-2 rounded-full border border-[#10D096]/40 bg-[#0B1520] py-2 pl-2 pr-3.5 text-sm font-semibold text-white shadow-[0_12px_40px_rgba(16,208,150,0.25)] transition-colors hover:border-[#10D096] hover:bg-[#0B6E69] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#10D096] focus-visible:ring-offset-2 focus-visible:ring-offset-[#0A1922] sm:bottom-[calc(1.25rem+env(safe-area-inset-bottom))] sm:right-5"
         >
           <span className="flex h-8 w-8 items-center justify-center rounded-full bg-[#10D096] text-[#0B1520] transition-colors group-hover:bg-white">
-            <span aria-hidden="true" className="zkr-brand-symbol h-4 w-4" />
+            <ChatIcon className="h-4 w-4" />
           </span>
           <span className="hidden min-[420px]:inline">Ask Zoikorum</span>
           <span className="min-[420px]:hidden">Ask</span>
