@@ -8,7 +8,7 @@ import type {
 
 export const POLICY_VERSION = "ZKR-PUB-AI-1.0";
 export const CONTENT_VERSION = "public-web-2026-10-26";
-export const ASSISTANT_NAME = "Zoikorum AI Concierge";
+export const ASSISTANT_NAME = "Zoikorum AI assistant";
 export const ASSISTANT_DESCRIPTOR = "Public information";
 export const ASSISTANT_DISCLOSURE =
   "I provide AI-assisted guidance from published Zoikorum pages. I cannot access accounts, contracts, payments, verification records, or support cases.";

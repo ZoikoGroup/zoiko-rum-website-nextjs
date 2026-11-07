@@ -24,25 +24,18 @@ function AssistantLoadingPanel({ onClose }: { onClose: () => void }) {
       className="zkr-assistant-enter fixed bottom-6 right-6 z-[80] flex h-[min(720px,calc(100dvh-3rem))] w-[420px] flex-col overflow-hidden rounded-[28px] border border-slate-200 bg-white shadow-[0_28px_80px_rgba(7,19,27,0.35)] max-[599px]:inset-0 max-[599px]:h-[100dvh] max-[599px]:w-full max-[599px]:rounded-none max-[599px]:border-0"
     >
       <header className="flex items-center justify-between gap-3 bg-[#0B1520] px-3.5 py-3 text-white">
-        <div className="flex items-center gap-2.5">
-          <Image
-            src="/icon-192.png"
-            alt=""
-            width={36}
-            height={36}
-            unoptimized
-            className="h-9 w-9 shrink-0 rounded-[9px] bg-white object-contain p-0.5"
-          />
-          <p className="text-[15px] font-semibold leading-tight">
-            Zoikorum AI Concierge
-          </p>
+        <div className="flex items-center gap-2">
+          <span className="flex h-8 w-8 items-center justify-center rounded-full bg-[#10D096] text-[#0B1520]">
+            <span aria-hidden="true" className="zkr-brand-symbol h-4 w-4" />
+          </span>
+          <p className="text-xs font-semibold">Zoikorum AI assistant</p>
         </div>
         <button
           type="button"
           onClick={onClose}
           autoFocus
           aria-label="Close Zoikorum assistant"
-          className="flex h-10 w-10 items-center justify-center rounded-[9px] text-white transition-colors hover:bg-white/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#10D096]"
+          className="flex h-9 w-9 items-center justify-center rounded-full border border-white/10 bg-white/5 text-white/80 transition-colors hover:bg-white/10 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#10D096]"
         >
           <CloseIcon className="h-4 w-4" />
         </button>
@@ -71,25 +64,18 @@ function AssistantLoadErrorPanel({ onClose }: { onClose: () => void }) {
       className="zkr-assistant-enter fixed bottom-6 right-6 z-[80] flex h-[min(720px,calc(100dvh-3rem))] w-[420px] flex-col overflow-hidden rounded-[28px] border border-slate-200 bg-white shadow-[0_28px_80px_rgba(7,19,27,0.35)] max-[599px]:inset-0 max-[599px]:h-[100dvh] max-[599px]:w-full max-[599px]:rounded-none max-[599px]:border-0"
     >
       <header className="flex items-center justify-between gap-3 bg-[#0B1520] px-3.5 py-3 text-white">
-        <div className="flex items-center gap-2.5">
-          <Image
-            src="/icon-192.png"
-            alt=""
-            width={36}
-            height={36}
-            unoptimized
-            className="h-9 w-9 shrink-0 rounded-[9px] bg-white object-contain p-0.5"
-          />
-          <p className="text-[15px] font-semibold leading-tight">
-            Zoikorum AI Concierge
-          </p>
+        <div className="flex items-center gap-2">
+          <span className="flex h-8 w-8 items-center justify-center rounded-full bg-[#10D096] text-[#0B1520]">
+            <span aria-hidden="true" className="zkr-brand-symbol h-4 w-4" />
+          </span>
+          <p className="text-xs font-semibold">Zoikorum AI assistant</p>
         </div>
         <button
           type="button"
           onClick={onClose}
           autoFocus
           aria-label="Close Zoikorum assistant"
-          className="flex h-10 w-10 items-center justify-center rounded-[9px] text-white transition-colors hover:bg-white/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#10D096]"
+          className="flex h-9 w-9 items-center justify-center rounded-full border border-white/10 bg-white/5 text-white/80 transition-colors hover:bg-white/10 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#10D096]"
         >
           <CloseIcon className="h-4 w-4" />
         </button>
