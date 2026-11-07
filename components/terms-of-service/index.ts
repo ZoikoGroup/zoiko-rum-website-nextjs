@@ -1,0 +1,13 @@
+export { default as TermsHero } from "./TermsHero";
+export { default as TermsBody } from "./TermsBody";
+export { default as TermsSection2Operator } from "./TermsSection2Operator";
+export { default as TermsSection3Accounts } from "./TermsSection3Accounts";
+export { default as TermsSection4Marketplace } from "./TermsSection4Marketplace";
+export { default as TermsSection5Fees } from "./TermsSection5Fees";
+export { default as TermsSection6DataPrivacy } from "./TermsSection6DataPrivacy";
+export { default as TermsSection7IPContent } from "./TermsSection7IPContent";
+export { default as TermsSection8Suspension } from "./TermsSection8Suspension";
+export { default as TermsSection9GoverningLaw } from "./TermsSection9GoverningLaw";
+export { default as TermsSection10Versions } from "./TermsSection10Versions";
+export { default as TermsSection11Related } from "./TermsSection11Related";
+export { default as TermsFooterBanner } from "./TermsFooterBanner";
