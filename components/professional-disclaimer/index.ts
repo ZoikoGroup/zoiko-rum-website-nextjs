@@ -1,0 +1,14 @@
+export { default as DisclaimerHero } from "./DisclaimerHero";
+export { default as DisclaimerKeyFacts } from "./DisclaimerKeyFacts";
+export { default as DisclaimerRelationshipModel } from "./DisclaimerRelationshipModel";
+export { default as DisclaimerPlatformRole } from "./DisclaimerPlatformRole";
+export { default as DisclaimerNoAdvice } from "./DisclaimerNoAdvice";
+export { default as DisclaimerVerification } from "./DisclaimerVerification";
+export { default as DisclaimerSuitability } from "./DisclaimerSuitability";
+export { default as DisclaimerNoGuarantee } from "./DisclaimerNoGuarantee";
+export { default as DisclaimerJurisdiction } from "./DisclaimerJurisdiction";
+export { default as DisclaimerSpecialistHandoffs } from "./DisclaimerSpecialistHandoffs";
+export { default as DisclaimerCurrentness } from "./DisclaimerCurrentness";
+export { default as DisclaimerFAQ } from "./DisclaimerFAQ";
+export { default as DisclaimerRelatedLegal } from "./DisclaimerRelatedLegal";
+export { default as DisclaimerCTA } from "./DisclaimerCTA";
