@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import {
   Component,
@@ -23,18 +24,25 @@ function AssistantLoadingPanel({ onClose }: { onClose: () => void }) {
       className="zkr-assistant-enter fixed bottom-6 right-6 z-[80] flex h-[min(720px,calc(100dvh-3rem))] w-[420px] flex-col overflow-hidden rounded-[28px] border border-slate-200 bg-white shadow-[0_28px_80px_rgba(7,19,27,0.35)] max-[599px]:inset-0 max-[599px]:h-[100dvh] max-[599px]:w-full max-[599px]:rounded-none max-[599px]:border-0"
     >
       <header className="flex items-center justify-between gap-3 bg-[#0B1520] px-3.5 py-3 text-white">
-        <div className="flex items-center gap-2">
-          <span className="flex h-8 w-8 items-center justify-center rounded-full bg-[#10D096] text-[#0B1520]">
-            <span aria-hidden="true" className="zkr-brand-symbol h-4 w-4" />
-          </span>
-          <p className="text-xs font-semibold">Zoikorum AI assistant</p>
+        <div className="flex items-center gap-2.5">
+          <Image
+            src="/icon-192.png"
+            alt=""
+            width={36}
+            height={36}
+            unoptimized
+            className="h-9 w-9 shrink-0 rounded-[9px] bg-white object-contain p-0.5"
+          />
+          <p className="text-[15px] font-semibold leading-tight">
+            Zoikorum AI Concierge
+          </p>
         </div>
         <button
           type="button"
           onClick={onClose}
           autoFocus
           aria-label="Close Zoikorum assistant"
-          className="flex h-9 w-9 items-center justify-center rounded-full border border-white/10 bg-white/5 text-white/80 transition-colors hover:bg-white/10 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#10D096]"
+          className="flex h-10 w-10 items-center justify-center rounded-[9px] text-white transition-colors hover:bg-white/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#10D096]"
         >
           <CloseIcon className="h-4 w-4" />
         </button>
@@ -63,18 +71,25 @@ function AssistantLoadErrorPanel({ onClose }: { onClose: () => void }) {
       className="zkr-assistant-enter fixed bottom-6 right-6 z-[80] flex h-[min(720px,calc(100dvh-3rem))] w-[420px] flex-col overflow-hidden rounded-[28px] border border-slate-200 bg-white shadow-[0_28px_80px_rgba(7,19,27,0.35)] max-[599px]:inset-0 max-[599px]:h-[100dvh] max-[599px]:w-full max-[599px]:rounded-none max-[599px]:border-0"
     >
       <header className="flex items-center justify-between gap-3 bg-[#0B1520] px-3.5 py-3 text-white">
-        <div className="flex items-center gap-2">
-          <span className="flex h-8 w-8 items-center justify-center rounded-full bg-[#10D096] text-[#0B1520]">
-            <span aria-hidden="true" className="zkr-brand-symbol h-4 w-4" />
-          </span>
-          <p className="text-xs font-semibold">Zoikorum AI assistant</p>
+        <div className="flex items-center gap-2.5">
+          <Image
+            src="/icon-192.png"
+            alt=""
+            width={36}
+            height={36}
+            unoptimized
+            className="h-9 w-9 shrink-0 rounded-[9px] bg-white object-contain p-0.5"
+          />
+          <p className="text-[15px] font-semibold leading-tight">
+            Zoikorum AI Concierge
+          </p>
         </div>
         <button
           type="button"
           onClick={onClose}
           autoFocus
           aria-label="Close Zoikorum assistant"
-          className="flex h-9 w-9 items-center justify-center rounded-full border border-white/10 bg-white/5 text-white/80 transition-colors hover:bg-white/10 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#10D096]"
+          className="flex h-10 w-10 items-center justify-center rounded-[9px] text-white transition-colors hover:bg-white/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#10D096]"
         >
           <CloseIcon className="h-4 w-4" />
         </button>
@@ -187,14 +202,20 @@ export default function PublicAssistant() {
           onFocus={preloadAssistantPanel}
           aria-label="Open Zoikorum AI assistant"
           aria-haspopup="dialog"
-          title="Ask the Zoikorum AI assistant"
-          className="group fixed bottom-[calc(1rem+env(safe-area-inset-bottom))] right-4 z-[70] flex min-h-12 items-center gap-2 rounded-full border border-[#10D096]/40 bg-[#0B1520] py-2 pl-2 pr-3.5 text-sm font-semibold text-white shadow-[0_12px_40px_rgba(16,208,150,0.25)] transition-colors hover:border-[#10D096] hover:bg-[#0B6E69] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#10D096] focus-visible:ring-offset-2 focus-visible:ring-offset-[#0A1922] sm:bottom-[calc(1.25rem+env(safe-area-inset-bottom))] sm:right-5"
+          title="Chat with the Zoikorum AI assistant"
+          className="group fixed bottom-[calc(1rem+env(safe-area-inset-bottom))] right-4 z-[70] flex min-h-14 items-center gap-2.5 rounded-full bg-[#1e293b] px-3.5 text-sm font-semibold text-white shadow-[0_12px_30px_rgba(16,24,40,0.28)] transition-[background-color,transform] duration-150 hover:-translate-y-px hover:bg-[#0f172a] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#10D096] focus-visible:ring-offset-2 focus-visible:ring-offset-[#0A1922] min-[600px]:bottom-[calc(1.5rem+env(safe-area-inset-bottom))] min-[600px]:right-6 min-[600px]:pl-2.5 min-[600px]:pr-5"
         >
-          <span className="flex h-8 w-8 items-center justify-center rounded-full bg-[#10D096] text-[#0B1520] transition-colors group-hover:bg-white">
-            <span aria-hidden="true" className="zkr-brand-symbol h-4 w-4" />
+          <span className="flex h-[38px] w-[38px] shrink-0 items-center justify-center overflow-hidden rounded-full bg-white">
+            <Image
+              src="/icon-192.png"
+              alt=""
+              width={26}
+              height={26}
+              unoptimized
+              className="block h-[26px] w-[26px] object-contain"
+            />
           </span>
-          <span className="hidden min-[420px]:inline">Ask Zoikorum</span>
-          <span className="min-[420px]:hidden">Ask</span>
+          <span className="hidden min-[600px]:inline">Chat with Zoikorum</span>
         </button>
       )}
 

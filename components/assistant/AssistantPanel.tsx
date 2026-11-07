@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import {
   useCallback,
@@ -9,7 +10,6 @@ import {
   type FormEvent,
   type KeyboardEvent as ReactKeyboardEvent,
 } from "react";
-import { Logo } from "@/components/shared";
 import {
   FALLBACK_BOOTSTRAP,
   MAX_MESSAGE_CHARS,
@@ -692,19 +692,25 @@ export default function AssistantPanel({
       tabIndex={-1}
       className="zkr-assistant-enter fixed bottom-6 right-6 z-[80] flex h-[min(720px,calc(100dvh-3rem))] w-[420px] flex-col overflow-hidden rounded-[28px] border border-slate-200 bg-white shadow-[0_28px_80px_rgba(7,19,27,0.35)] focus-visible:outline-none max-[599px]:inset-0 max-[599px]:h-[100dvh] max-[599px]:w-full max-[599px]:rounded-none max-[599px]:border-0"
     >
-      <header className="flex shrink-0 items-center justify-between gap-3 bg-[#0B1520] px-3.5 py-3 text-white">
-        <div className="min-w-0">
-          <Logo
-            size="sm"
-            withTrademark={false}
-            className="rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#10D096] focus-visible:ring-offset-2 focus-visible:ring-offset-[#0B1520]"
-          />
-          <p className="mt-1 text-[9px] font-semibold uppercase tracking-[0.18em] text-[#10D096]">
-            {bootstrap.assistant.descriptor}
-          </p>
-          <h2 id="assistant-title" className="sr-only">
+      <header className="flex shrink-0 items-center gap-2.5 bg-[#0B1520] px-3.5 py-3 text-white">
+        <Image
+          src="/icon-192.png"
+          alt=""
+          width={36}
+          height={36}
+          unoptimized
+          className="h-9 w-9 shrink-0 rounded-[9px] bg-white object-contain p-0.5"
+        />
+        <div className="min-w-0 flex-1">
+          <strong
+            id="assistant-title"
+            className="block text-[15px] font-semibold leading-tight"
+          >
             {bootstrap.assistant.name}
-          </h2>
+          </strong>
+          <span className="block text-[11.5px] text-white/70">
+            AI assistant · {bootstrap.assistant.descriptor}
+          </span>
         </div>
 
         <div className="flex shrink-0 items-center gap-1">
@@ -715,7 +721,7 @@ export default function AssistantPanel({
             aria-expanded={settingsOpen}
             aria-controls="assistant-settings"
             title="Settings"
-            className="flex h-9 w-9 items-center justify-center rounded-full border border-white/10 bg-white/5 text-white/80 transition-colors hover:bg-white/10 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#10D096]"
+            className="flex h-10 w-10 items-center justify-center rounded-[9px] text-white transition-colors hover:bg-white/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#10D096]"
           >
             <SettingsIcon className="h-4 w-4" />
           </button>
@@ -725,7 +731,7 @@ export default function AssistantPanel({
             disabled={pending || clearing}
             aria-label="Start a new conversation"
             title="New conversation"
-            className="flex h-9 w-9 items-center justify-center rounded-full border border-white/10 bg-white/5 text-white/80 transition-colors hover:bg-white/10 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#10D096] disabled:cursor-not-allowed disabled:opacity-40"
+            className="flex h-10 w-10 items-center justify-center rounded-[9px] text-white transition-colors hover:bg-white/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#10D096] disabled:cursor-not-allowed disabled:opacity-40"
           >
             <PlusIcon className="h-4 w-4" />
           </button>
@@ -735,7 +741,7 @@ export default function AssistantPanel({
             onClick={onClose}
             aria-label="Close Zoikorum assistant"
             title="Close"
-            className="flex h-9 w-9 items-center justify-center rounded-full border border-white/10 bg-white/5 text-white/80 transition-colors hover:bg-white/10 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#10D096]"
+            className="flex h-10 w-10 items-center justify-center rounded-[9px] text-white transition-colors hover:bg-white/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#10D096]"
           >
             <CloseIcon className="h-4 w-4" />
           </button>
