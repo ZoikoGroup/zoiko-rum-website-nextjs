@@ -97,19 +97,6 @@ body {
   animation-delay: 240ms;
 }
 
-.zkr-brand-symbol {
-  display: inline-block;
-  background-color: currentColor;
-  -webkit-mask-image: url("/images/zoikorum-o-symbol.png");
-  mask-image: url("/images/zoikorum-o-symbol.png");
-  -webkit-mask-position: center;
-  mask-position: center;
-  -webkit-mask-repeat: no-repeat;
-  mask-repeat: no-repeat;
-  -webkit-mask-size: contain;
-  mask-size: contain;
-}
-
 @media (prefers-reduced-motion: reduce) {
   .zkr-assistant-enter,
   .zkr-assistant-typing span {
