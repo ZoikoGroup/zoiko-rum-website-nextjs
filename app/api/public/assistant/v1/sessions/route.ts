@@ -15,6 +15,7 @@ import {
   rateLimit,
   readJsonBody,
 } from "@/lib/assistant/server";
+import { ensureAssistantSession, runDbTask } from "@/lib/assistant/db";
 
 export const dynamic = "force-dynamic";
 
@@ -28,11 +29,16 @@ export async function POST(request: Request) {
     const body = await readJsonBody(request);
     const locale = isAssistantLocale(body.locale) ? body.locale : "en-US";
     const region = isRegionCode(body.region) ? body.region : "GLOBAL";
+    const sessionId = createSessionId();
+
+    runDbTask("create_session", () => {
+      ensureAssistantSession({ sessionId, locale, region });
+    });
 
     return jsonResponse(
       {
         requestId,
-        sessionId: createSessionId(),
+        sessionId,
         locale,
         region,
         expiresInSeconds: 1_800,

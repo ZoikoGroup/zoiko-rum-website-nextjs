@@ -2,6 +2,7 @@ import {
   CONTENT_VERSION,
   POLICY_VERSION,
 } from "@/lib/assistant/config";
+import { saveAssistantFeedback, runDbTask } from "@/lib/assistant/db";
 import {
   assertSameOrigin,
   feedbackId,
@@ -25,11 +26,22 @@ export async function POST(request: Request) {
 
     const body = await readJsonBody(request);
     const parsed = parseFeedbackBody(body);
+    const id = feedbackId(parsed);
+
+    runDbTask("save_feedback", () => {
+      saveAssistantFeedback({
+        feedbackId: id,
+        sessionId: parsed.sessionId,
+        answerId: parsed.answerId,
+        vote: parsed.vote,
+        reason: parsed.reason,
+      });
+    });
 
     return jsonResponse(
       {
         requestId,
-        feedbackId: feedbackId(parsed),
+        feedbackId: id,
         status: "accepted",
         policyVersion: POLICY_VERSION,
         contentVersion: CONTENT_VERSION,

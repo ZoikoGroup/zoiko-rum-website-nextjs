@@ -4,6 +4,8 @@ import {
   POLICY_VERSION,
 } from "@/lib/assistant/config";
 import { respondToMessage } from "@/lib/assistant/engine";
+import { answerWithModel } from "@/lib/assistant/model";
+import { runDbTask, saveAssistantMessage } from "@/lib/assistant/db";
 import {
   assertSameOrigin,
   getCachedMessage,
@@ -20,6 +22,7 @@ import {
 import type { MessageResponse } from "@/lib/assistant/types";
 
 export const dynamic = "force-dynamic";
+export const maxDuration = 30;
 
 export async function POST(request: Request) {
   const requestId = getRequestId(request);
@@ -47,11 +50,20 @@ export async function POST(request: Request) {
       return jsonResponse(response, { requestId });
     }
 
-    const turn = respondToMessage({
+    let turn = respondToMessage({
       text: parsed.text,
       topicKey: parsed.topicKey,
       region: parsed.region,
     });
+
+    if (turn.needsModel && parsed.text) {
+      const modelTurn = await answerWithModel({
+        text: parsed.text,
+        region: parsed.region,
+        generalOnly: turn.generalOnly,
+      });
+      if (modelTurn) turn = modelTurn;
+    }
 
     const response: MessageResponse = {
       requestId,
@@ -69,6 +81,15 @@ export async function POST(request: Request) {
       timestamp: new Date().toISOString(),
     };
 
+    runDbTask("save_message", () => {
+      saveAssistantMessage({
+        sessionId: parsed.sessionId,
+        clientMessageId: parsed.clientMessageId,
+        text: parsed.text,
+        topicKey: parsed.topicKey,
+        response,
+      });
+    });
     setCachedMessage(cacheKey, response);
 
     return jsonResponse(response, { requestId });

@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
-import { Schibsted_Grotesk, Instrument_Serif, JetBrains_Mono } from "next/font/google";
 import { Header, Footer } from "@/components/layout";
 import { PublicAssistant } from "@/components/assistant";
 import "./globals.css";
+import { Schibsted_Grotesk, Instrument_Serif, JetBrains_Mono } from "next/font/google";
 
 const schibstedGrotesk = Schibsted_Grotesk({
   subsets: ["latin"],
@@ -39,7 +39,8 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`h-full antialiased scroll-smooth ${schibstedGrotesk.variable} ${instrumentSerif.variable} ${jetbrainsMono.variable}`}
+      data-scroll-behavior="smooth"
+      className="h-full antialiased scroll-smooth"
     >
       <body className="flex min-h-full flex-col bg-[#0A1922] text-white font-['Schibsted_Grotesk']">
         <Header />

@@ -140,6 +140,25 @@ export function detectPrivateRecordRequest(text: string): boolean {
   const privateNoun =
     "(?:account|contract|payment|payout|invoice|refund|dispute|case|verification|profile|ticket|record|order|milestone|balance|statement)";
 
+  // General policy questions such as "Does opening a support case change my
+  // payment status?" ask how a process works; they are not requests to read
+  // or act on a private record.
+  const thirdPartyAuxiliaryStart =
+    /^\s*(?:does|do|will|would|should|is|are|can|could)\s+(?!you\b|i\b|we\b|please\b)/i.test(
+      text,
+    );
+  const asksAboutProcessEffect = new RegExp(
+    `\\b(?:change|affect|impact|pause|hold|freeze|release|unlock|block|reverse|revert|invalidate|delay|trigger|determine|decide)\\b[^.?!]{0,50}\\b(?:my|our)\\s+${privateNoun}\\b`,
+    "i",
+  ).test(text);
+  if (
+    thirdPartyAuxiliaryStart &&
+    asksAboutProcessEffect &&
+    !/\b(?:please|for me)\b/i.test(text)
+  ) {
+    return false;
+  }
+
   const processQuestion =
     /^\s*(?:how|where)\s+(?:do|can|should)\s+i\b/i.test(text) &&
     !/\b(?:please|for me)\b/i.test(text);

@@ -16,6 +16,29 @@ bun dev
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
+## Assistant local database and model
+
+- Initialize the local SQLite database used for assistant sessions, messages, and feedback:
+
+```bash
+npm run db:init
+```
+
+  The database is stored at `data/assistant.sqlite` by default. Override it with
+  `ASSISTANT_DB_PATH` in `.env.local`.
+
+- For general (non-Zoikorum) questions, the assistant uses a local Ollama model
+  when available. Copy `.env.example` to `.env.local` and set:
+
+```bash
+ASSISTANT_OLLAMA_URL=http://localhost:11434
+ASSISTANT_OLLAMA_MODEL=qwen2.5:1.5b
+```
+
+  Start Ollama and make sure the model is pulled (`ollama pull qwen2.5:1.5b`).
+  Without a reachable model, general questions fall back to a safe notice while
+  published Zoikorum answers continue to work.
+
 You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.

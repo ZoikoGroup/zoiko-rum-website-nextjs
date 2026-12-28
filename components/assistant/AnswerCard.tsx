@@ -12,9 +12,11 @@ import {
   CheckIcon,
   ChevronRightIcon,
   FileIcon,
+  SparklesIcon,
   ThumbsDownIcon,
   ThumbsUpIcon,
 } from "./icons";
+import { PlanCards } from "./PlanCards";
 
 type AnswerCardProps = {
   answer: AssistantAnswer;
@@ -36,12 +38,15 @@ const FEEDBACK_REASONS: { value: FeedbackReason; label: string }[] = [
   { value: "other", label: "Other" },
 ];
 
-const STATE_LABELS: Partial<Record<AssistantAnswer["state"], string>> = {
-  limited: "Limited public information",
-  clarify: "Clarification needed",
-  refused: "Not available here",
-  unknown: "Not matched",
-};
+const PRIMARY_ACTION_CLASS =
+  "inline-flex min-h-10 items-center justify-center gap-1.5 rounded-xl border border-transparent bg-[linear-gradient(135deg,#075B59,#008F91)] px-3.5 py-2 text-xs font-semibold text-white shadow-[0_8px_20px_rgba(7,91,89,0.18)] transition-all hover:brightness-110 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#008F91] focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50";
+
+const SECONDARY_ACTION_CLASS =
+  "inline-flex min-h-10 items-center justify-center gap-1.5 rounded-xl border border-[#D5E4EA] bg-white px-3.5 py-2 text-xs font-semibold text-[#102B50] transition-colors hover:border-[#008F91]/45 hover:bg-[#EAF6FA] hover:text-[#075B59] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#008F91] focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50";
+
+function isExternalHref(href: string): boolean {
+  return /^https?:\/\//i.test(href);
+}
 
 export default function AnswerCard({
   answer,
@@ -87,29 +92,34 @@ export default function AnswerCard({
   }
 
   return (
-    <article className="rounded-2xl border border-slate-200 bg-white p-4 shadow-[0_8px_24px_rgba(10,25,34,0.05)]">
+    <article className="rounded-2xl border border-[#DCE9EE] bg-white p-4 shadow-[0_10px_28px_rgba(7,43,80,0.06)]">
       <div className="flex flex-wrap items-center gap-2">
-        <p className="text-[10px] font-semibold uppercase tracking-[0.16em] text-[#0B6E69]">
-          Zoikorum AI assistant
+        <span className="flex h-6 w-6 items-center justify-center rounded-lg bg-[#EAF6FA] text-[#008F91]">
+          <SparklesIcon className="h-3.5 w-3.5" />
+        </span>
+        <p className="text-[10px] font-semibold uppercase tracking-[0.16em] text-[#008F91]">
+          Zoikorum AI Concierge
         </p>
-        {STATE_LABELS[answer.state] && (
-          <span className="rounded-full border border-amber-200 bg-amber-50 px-2 py-0.5 text-[10px] font-medium text-amber-800">
-            {STATE_LABELS[answer.state]}
-          </span>
-        )}
       </div>
 
-      <h3 className="mt-1.5 text-[15px] font-semibold leading-6 text-[#0B1520]">
+      <h3 className="mt-2 text-[15px] font-semibold leading-6 break-words text-[#102B50]">
         {answer.title}
       </h3>
-      <p className="mt-1.5 text-sm leading-6 text-slate-700">
+      <p className="mt-1.5 text-sm leading-6 break-words text-slate-700">
         {answer.summary}
       </p>
 
+      {answer.intentKey === "pricing_plans" && (
+        <PlanCards answer={answer} />
+      )}
+
       {answer.paragraphs.length > 0 && (
         <div className="mt-2 space-y-2">
-          {answer.paragraphs.map((paragraph) => (
-            <p key={paragraph} className="text-sm leading-6 text-slate-600">
+          {answer.paragraphs.map((paragraph, index) => (
+            <p
+              key={`${index}-${paragraph}`}
+              className="text-sm leading-6 break-words text-slate-600"
+            >
               {paragraph}
             </p>
           ))}
@@ -118,10 +128,13 @@ export default function AnswerCard({
 
       {answer.bullets && answer.bullets.length > 0 && (
         <ul className="mt-3 space-y-1.5">
-          {answer.bullets.map((bullet) => (
-            <li key={bullet} className="flex gap-2 text-sm leading-5 text-slate-600">
-              <CheckIcon className="mt-0.5 h-4 w-4 shrink-0 text-[#0B6E69]" />
-              <span>{bullet}</span>
+          {answer.bullets.map((bullet, index) => (
+            <li
+              key={`${index}-${bullet}`}
+              className="flex gap-2 text-sm leading-5 text-slate-600"
+            >
+              <CheckIcon className="mt-0.5 h-4 w-4 shrink-0 text-[#008F91]" />
+              <span className="min-w-0 break-words">{bullet}</span>
             </li>
           ))}
         </ul>
@@ -130,7 +143,9 @@ export default function AnswerCard({
       {answer.caveat && (
         <div className="mt-3 flex gap-2 rounded-xl border border-amber-200 bg-amber-50 px-3 py-2.5">
           <AlertIcon className="mt-0.5 h-4 w-4 shrink-0 text-amber-700" />
-          <p className="text-xs leading-5 text-amber-900">{answer.caveat}</p>
+          <p className="text-xs leading-5 break-words text-amber-900">
+            {answer.caveat}
+          </p>
         </div>
       )}
 
@@ -138,19 +153,37 @@ export default function AnswerCard({
         <div className="mt-4 flex flex-wrap gap-2">
           {answer.actions.map((action) =>
             action.kind === "link" ? (
-              <Link
-                key={`${action.kind}-${action.label}-${action.href}`}
-                href={action.href}
-                onClick={onNavigate}
-                className={
-                  action.emphasis === "primary"
-                    ? "inline-flex min-h-10 items-center justify-center gap-1.5 rounded-full border border-[#10D096] bg-[#10D096] px-3.5 py-2 text-xs font-semibold text-[#0B1520] transition-colors hover:border-[#0B6E69] hover:bg-[#0B6E69] hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0B6E69] focus-visible:ring-offset-2"
-                    : "inline-flex min-h-10 items-center justify-center gap-1.5 rounded-full border border-slate-300 bg-white px-3.5 py-2 text-xs font-semibold text-slate-700 transition-colors hover:border-[#0B6E69] hover:text-[#0B6E69] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0B6E69] focus-visible:ring-offset-2"
-                }
-              >
-                {action.label}
-                <ChevronRightIcon className="h-3.5 w-3.5" />
-              </Link>
+              isExternalHref(action.href) ? (
+                <a
+                  key={`${action.kind}-${action.label}-${action.href}`}
+                  href={action.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onClick={onNavigate}
+                  className={
+                    action.emphasis === "primary"
+                      ? PRIMARY_ACTION_CLASS
+                      : SECONDARY_ACTION_CLASS
+                  }
+                >
+                  {action.label}
+                  <ChevronRightIcon className="h-3.5 w-3.5" />
+                </a>
+              ) : (
+                <Link
+                  key={`${action.kind}-${action.label}-${action.href}`}
+                  href={action.href}
+                  onClick={onNavigate}
+                  className={
+                    action.emphasis === "primary"
+                      ? PRIMARY_ACTION_CLASS
+                      : SECONDARY_ACTION_CLASS
+                  }
+                >
+                  {action.label}
+                  <ChevronRightIcon className="h-3.5 w-3.5" />
+                </Link>
+              )
             ) : (
               <button
                 key={`${action.kind}-${action.label}`}
@@ -159,8 +192,8 @@ export default function AnswerCard({
                 onClick={() => onPrompt(action.prompt)}
                 className={
                   action.emphasis === "primary"
-                    ? "inline-flex min-h-10 items-center justify-center gap-1.5 rounded-full border border-[#10D096] bg-[#10D096] px-3.5 py-2 text-xs font-semibold text-[#0B1520] transition-colors hover:border-[#0B6E69] hover:bg-[#0B6E69] hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0B6E69] focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50"
-                    : "inline-flex min-h-10 items-center justify-center gap-1.5 rounded-full border border-slate-300 bg-white px-3.5 py-2 text-xs font-semibold text-slate-700 transition-colors hover:border-[#0B6E69] hover:text-[#0B6E69] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0B6E69] focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50"
+                    ? PRIMARY_ACTION_CLASS
+                    : SECONDARY_ACTION_CLASS
                 }
               >
                 {action.label}
@@ -172,32 +205,56 @@ export default function AnswerCard({
       )}
 
       {answer.sources.length > 0 && (
-        <div className="mt-4 rounded-xl border border-slate-200 bg-slate-50/80 p-3">
+        <div className="mt-4 rounded-xl border border-[#DCE9EE] bg-[#F5F8FA] p-3">
           <p className="text-[10px] font-semibold uppercase tracking-[0.16em] text-slate-500">
             Published sources
           </p>
           <ul className="mt-2 space-y-1">
             {answer.sources.map((source) => (
               <li key={source.id}>
-                <Link
-                  href={source.route}
-                  title={source.scope}
-                  onClick={onNavigate}
-                  className="group flex items-center gap-2 rounded-lg px-1.5 py-1.5 text-left transition-colors hover:bg-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0B6E69]"
-                >
-                  <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg border border-slate-200 bg-white text-[#0B6E69]">
-                    <FileIcon className="h-3.5 w-3.5" />
-                  </span>
-                  <span className="min-w-0 flex-1">
-                    <span className="block truncate text-xs font-medium text-slate-700">
-                      {source.title}
+                {isExternalHref(source.route) ? (
+                  <a
+                    href={source.route}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    title={source.scope}
+                    onClick={onNavigate}
+                    className="group flex items-center gap-2 rounded-lg px-1.5 py-1.5 text-left transition-colors hover:bg-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#008F91]"
+                  >
+                    <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg border border-[#DCE9EE] bg-white text-[#008F91]">
+                      <FileIcon className="h-3.5 w-3.5" />
                     </span>
-                    <span className="block truncate text-[10px] text-slate-500">
-                      {source.type} · {source.route}
+                    <span className="min-w-0 flex-1">
+                      <span className="block truncate text-xs font-medium text-[#102B50]">
+                        {source.title}
+                      </span>
+                      <span className="block truncate text-[10px] text-slate-500">
+                        {source.type} · {source.route}
+                      </span>
                     </span>
-                  </span>
-                  <ChevronRightIcon className="h-3.5 w-3.5 shrink-0 text-slate-400 transition-transform group-hover:translate-x-0.5" />
-                </Link>
+                    <ChevronRightIcon className="h-3.5 w-3.5 shrink-0 text-slate-400 transition-transform group-hover:translate-x-0.5" />
+                  </a>
+                ) : (
+                  <Link
+                    href={source.route}
+                    title={source.scope}
+                    onClick={onNavigate}
+                    className="group flex items-center gap-2 rounded-lg px-1.5 py-1.5 text-left transition-colors hover:bg-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#008F91]"
+                  >
+                    <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg border border-[#DCE9EE] bg-white text-[#008F91]">
+                      <FileIcon className="h-3.5 w-3.5" />
+                    </span>
+                    <span className="min-w-0 flex-1">
+                      <span className="block truncate text-xs font-medium text-[#102B50]">
+                        {source.title}
+                      </span>
+                      <span className="block truncate text-[10px] text-slate-500">
+                        {source.type} · {source.route}
+                      </span>
+                    </span>
+                    <ChevronRightIcon className="h-3.5 w-3.5 shrink-0 text-slate-400 transition-transform group-hover:translate-x-0.5" />
+                  </Link>
+                )}
               </li>
             ))}
           </ul>
@@ -210,13 +267,13 @@ export default function AnswerCard({
             Related questions
           </p>
           <div className="mt-2 flex flex-wrap gap-1.5">
-            {answer.followUps.map((question) => (
+            {answer.followUps.map((question, index) => (
               <button
-                key={question}
+                key={`${index}-${question}`}
                 type="button"
                 disabled={disabled}
                 onClick={() => onPrompt(question)}
-                className="inline-flex min-h-9 items-center gap-1 rounded-full border border-slate-200 bg-white px-2.5 py-1.5 text-[11px] font-medium text-slate-600 transition-colors hover:border-[#0B6E69]/40 hover:bg-[#10D096]/5 hover:text-[#0B6E69] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0B6E69] focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50"
+                className="inline-flex min-h-9 items-center gap-1 rounded-full border border-[#DCE9EE] bg-white px-2.5 py-1.5 text-[11px] font-medium text-[#102B50] transition-colors hover:border-[#008F91]/45 hover:bg-[#EAF6FA] hover:text-[#075B59] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#008F91] focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50"
               >
                 {question}
                 <ChevronRightIcon className="h-3 w-3" />
@@ -227,9 +284,9 @@ export default function AnswerCard({
       )}
 
       {showFeedback && (
-        <div className="mt-4 border-t border-slate-100 pt-3">
+        <div className="mt-4 border-t border-[#E6F0F3] pt-3">
           {feedbackStatus === "saved" ? (
-            <p className="flex items-center gap-1.5 text-[11px] font-medium text-[#0B6E69]">
+            <p className="flex items-center gap-1.5 text-[11px] font-medium text-[#075B59]">
               <CheckIcon className="h-3.5 w-3.5" />
               Thanks for the feedback.
             </p>
@@ -242,10 +299,10 @@ export default function AnswerCard({
                   disabled={disabled || feedbackStatus === "saving"}
                   aria-pressed={selectedVote === "helpful"}
                   onClick={() => void sendFeedback("helpful")}
-                  className={`inline-flex min-h-9 items-center gap-1.5 rounded-full border px-2.5 py-1.5 text-[11px] font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0B6E69] focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50 ${
+                  className={`inline-flex min-h-9 items-center gap-1.5 rounded-full border px-2.5 py-1.5 text-[11px] font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#008F91] focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50 ${
                     selectedVote === "helpful"
-                      ? "border-[#0B6E69] bg-[#0B6E69] text-white"
-                      : "border-slate-200 bg-white text-slate-600 hover:border-[#0B6E69]/40 hover:text-[#0B6E69]"
+                      ? "border-[#075B59] bg-[#075B59] text-white"
+                      : "border-[#DCE9EE] bg-white text-slate-600 hover:border-[#008F91]/45 hover:text-[#075B59]"
                   }`}
                 >
                   <ThumbsUpIcon className="h-3.5 w-3.5" />
@@ -257,10 +314,10 @@ export default function AnswerCard({
                   aria-pressed={selectedVote === "not_helpful"}
                   aria-expanded={reasonOpen}
                   onClick={handleNotHelpful}
-                  className={`inline-flex min-h-9 items-center gap-1.5 rounded-full border px-2.5 py-1.5 text-[11px] font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0B6E69] focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50 ${
+                  className={`inline-flex min-h-9 items-center gap-1.5 rounded-full border px-2.5 py-1.5 text-[11px] font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#008F91] focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50 ${
                     selectedVote === "not_helpful"
-                      ? "border-[#0B6E69] bg-[#0B6E69] text-white"
-                      : "border-slate-200 bg-white text-slate-600 hover:border-[#0B6E69]/40 hover:text-[#0B6E69]"
+                      ? "border-[#075B59] bg-[#075B59] text-white"
+                      : "border-[#DCE9EE] bg-white text-slate-600 hover:border-[#008F91]/45 hover:text-[#075B59]"
                   }`}
                 >
                   <ThumbsDownIcon className="h-3.5 w-3.5" />
@@ -279,10 +336,10 @@ export default function AnswerCard({
                       type="button"
                       disabled={disabled || feedbackStatus === "saving"}
                       onClick={() => void sendFeedback("not_helpful", reason.value)}
-                      className={`min-h-8 rounded-full border px-2.5 py-1 text-[10px] font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0B6E69] focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50 ${
+                      className={`min-h-8 rounded-full border px-2.5 py-1 text-[10px] font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#008F91] focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50 ${
                         selectedReason === reason.value
-                          ? "border-[#0B6E69] bg-[#0B6E69]/10 text-[#0B6E69]"
-                          : "border-slate-200 bg-white text-slate-500 hover:border-[#0B6E69]/40 hover:text-[#0B6E69]"
+                          ? "border-[#075B59] bg-[#075B59]/10 text-[#075B59]"
+                          : "border-[#DCE9EE] bg-white text-slate-500 hover:border-[#008F91]/45 hover:text-[#075B59]"
                       }`}
                     >
                       {reason.label}

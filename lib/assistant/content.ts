@@ -52,6 +52,63 @@ export const ANSWER_SPECS: Record<string, AnswerSpec> = {
     ],
     regional: true,
   },
+  main_use: {
+    title: "Main Use of Zoikorum",
+    summary:
+      "Zoikorum is a public professional-services platform designed for organizations to find and engage specialized expertise, and for professionals to offer their services through governed discovery, engagement, and delivery.",
+    paragraphs: [
+      "The published journey starts with a defined need, discovery and comparison, then a scoped engagement with clear responsibilities.",
+      "Delivery can be organized around an agreed statement of work and milestones. Where supported, payment steps follow the documented engagement state rather than assumptions.",
+    ],
+    bullets: [
+      "Describe the need or service required.",
+      "Review professionals and relevant trust signals.",
+      "Agree scope, milestones, approvals, and payment terms.",
+      "Use the published support or dispute routes when something needs attention.",
+    ],
+    caveat:
+      "Availability, eligibility, fees, and features can vary by market, program, and the applicable terms.",
+    sourceIds: [
+      "SRC-HOW-IT-WORKS",
+      "SRC-KEY-FEATURES",
+      "SRC-ENTERPRISES",
+      "SRC-BECOME-A-PROFESSIONAL",
+    ],
+    actions: [
+      { kind: "link", label: "See how it works", href: "/how-it-works", emphasis: "primary" },
+      { kind: "link", label: "Find professionals", href: "/find-professionals" },
+    ],
+    followUps: [
+      "How do contracts and milestones work?",
+      "How does payment protection work?",
+    ],
+  },
+  account_sign_in: {
+    title: "How to sign in to Zoikorum",
+    summary:
+      "Select Sign In at the top right of the Zoikorum website, or open https://app.zoikorum.com/login directly.",
+    paragraphs: [
+      "The sign-in page is for customers, professionals, firms, and enterprise teams. Zoikorum staff use a separate staff sign-in page.",
+      "This assistant cannot access, create, or recover accounts. If you are locked out or need account-specific help, use the published contact route.",
+    ],
+    bullets: [
+      "Select Sign In in the website header, or open https://app.zoikorum.com/login.",
+      "Choose an available single sign-on option, a passkey on a supported device, or enter your work email and password.",
+      "If you are new to Zoikorum, select Register; if you forgot your password, use Forgot password?.",
+      "If two-step verification is on, enter your authenticator code or a recovery code.",
+    ],
+    sourceIds: ["SRC-SIGN-IN", "SRC-CONTACT"],
+    actions: [
+      { kind: "link", label: "Open Zoikorum sign-in", href: "https://app.zoikorum.com/login", emphasis: "primary" },
+      { kind: "link", label: "Contact Zoikorum", href: "/contact" },
+    ],
+    followUps: [
+      "How do I become a professional?",
+      "How do I get support?",
+      "How does Zoikorum work?",
+    ],
+    state: "grounded",
+  },
   enterprise_discovery: {
     title: "Finding and engaging a professional",
     summary:
@@ -64,6 +121,7 @@ export const ANSWER_SPECS: Record<string, AnswerSpec> = {
       "Describe the outcome and constraints before searching.",
       "Compare services, categories, and professional profiles.",
       "Check the scope and meaning of trust signals.",
+      "A requirement stays private unless you deliberately send or publish it.",
       "Agree responsibilities and acceptance criteria before work begins.",
     ],
     caveat:
@@ -301,6 +359,38 @@ export const ANSWER_SPECS: Record<string, AnswerSpec> = {
     ],
     regional: true,
   },
+  pricing_plans: {
+    title: "Pricing plans",
+    summary:
+      "The published plans are Essentials, Business, and Enterprise. Essentials has no monthly subscription and adds a 5% platform fee on eligible professional fees; Business costs $199 per organization per month and adds a 3% platform fee on eligible professional fees; Enterprise uses a custom agreement.",
+    paragraphs: [
+      "There are three plan types: Essentials, Business, and Enterprise.",
+      "Essentials ($0 per month, no monthly subscription) includes discovery, shortlists and proposals; eligibility checks; contract before work begins; dispute intake and engagement record; and a 5% platform fee on eligible professional fees.",
+      "Business ($199 per organization per month) includes everything in Essentials plus shared workspaces and team roles, multi-step approval chains, budgets/cost centers and reports, and consolidated engagement invoices; it adds a 3% platform fee on eligible professional fees.",
+      "Enterprise uses a custom agreement with negotiated rate and minimums. It includes everything in Essentials and Business, plus custom roles, custom approval policies, budgets/cost centers and reports, consolidated invoices, custom template and policy controls, SSO/SCIM user provisioning where available, an on-request or agreement legal and compliance due-diligence pack, API/export and procurement integration where confirmed, and contracted support with SLA.",
+      "Illustrative cost example: at $5,000 of monthly eligible professional spend, Essentials platform cost is $250 (5%) and Business platform cost is $150 (3%). Business becomes cheaper at about $9,950 of eligible monthly spend. Business is $199/month while Essentials is $0/month. Taxes, processing, and third-party checks are shown separately.",
+    ],
+    bullets: [
+      "Essentials is for individuals and occasional buyers.",
+      "Business is for teams that need control.",
+      "Enterprise is for procurement-led organizations.",
+      "Compare the plan features on the Pricing & Plans page.",
+    ],
+    caveat:
+      "Pricing, fees, taxes, and availability can change and may vary by market or program.",
+    sourceIds: ["SRC-PRICING-PLANS", "SRC-FEES-AND-BILLING", "SRC-REQUEST-DEMO"],
+    actions: [
+      { kind: "link", label: "Pricing plans", href: "/pricing-plans", emphasis: "primary" },
+      { kind: "link", label: "Fees and billing", href: "/fees-and-billing" },
+      { kind: "link", label: "Request a demo", href: "/request-demo" },
+    ],
+    followUps: [
+      "How do refunds work?",
+      "How does payment protection work?",
+      "How do I request a demo?",
+    ],
+    regional: true,
+  },
   pricing_public: {
     title: "Public pricing and fees",
     summary:
@@ -469,6 +559,7 @@ export const ANSWER_SPECS: Record<string, AnswerSpec> = {
       "How does Zoikorum approach security?",
       "How are disputes handled?",
     ],
+    regional: true,
   },
   procurement_rfp: {
     title: "Procurement and due diligence",
@@ -558,6 +649,7 @@ export const ANSWER_SPECS: Record<string, AnswerSpec> = {
       "How do I report a security vulnerability?",
       "How does Zoikorum approach security?",
     ],
+    regional: true,
   },
   company_about: {
     title: "About Zoikorum",
@@ -638,6 +730,7 @@ export const ANSWER_SPECS: Record<string, AnswerSpec> = {
       "How do you use my data?",
       "How do I get support?",
     ],
+    regional: true,
   },
   languages_regions: {
     title: "Languages and regions",
@@ -663,7 +756,266 @@ export const ANSWER_SPECS: Record<string, AnswerSpec> = {
       "How do I get support?",
       "How do I request a demo?",
     ],
-    state: "limited",
+    state: "grounded",
+    regional: true,
+  },
+  careers: {
+    title: "Careers at Zoikorum",
+    summary:
+      "Zoikorum publishes open roles and application steps on its Careers page; candidates apply through the official application links listed for each role.",
+    paragraphs: [
+      "Active public opportunities are listed in the Current Opportunities section. Work mode (remote, hybrid, or on-site), compensation ranges, benefits, and visa or relocation details are specified per role and employing entity.",
+      "Candidates are employed by Zoiko Tech Inc. or its affiliated legal entities, separate from independent professionals on the marketplace.",
+      "The assistant cannot confirm openings, application status, or response times. Use the published Careers page and the official links attached to each role.",
+    ],
+    bullets: [
+      "Open roles are listed in Current Opportunities.",
+      "Apply only through the official link attached to the role.",
+      "Remote, hybrid, or on-site work is specified per role.",
+      "Salary, benefits, and sponsorship depend on the role and employing entity.",
+    ],
+    caveat:
+      "Role availability, compensation, benefits, and sponsorship requirements can change and depend on the employing entity and location.",
+    sourceIds: ["SRC-CAREERS", "SRC-CONTACT"],
+    actions: [
+      { kind: "link", label: "View careers", href: "/careers", emphasis: "primary" },
+      { kind: "link", label: "Contact Zoikorum", href: "/contact" },
+    ],
+    followUps: [
+      "Are there open roles at Zoikorum?",
+      "Can I work remotely at Zoikorum?",
+      "How do I know a role is official?",
+    ],
+    regional: true,
+  },
+  press_media: {
+    title: "Press and media",
+    summary:
+      "Press & Media is Zoikorum's official corporate communications and media-resources area, covering official updates, approved media assets, and journalist routing.",
+    paragraphs: [
+      "Official announcements and statements are published in the Latest Official Updates section. Approved logos, imagery, and fact sheets are available in Media Resources subject to brand guidance and rights approval.",
+      "Media enquiries, interview requests, and spokesperson requests are submitted through the Media Enquiries intake. Scheduling is subject to availability and is not promised.",
+      "Only explicitly approved spokespeople or authorized company statements represent Zoikorum on a given topic. Potential security vulnerabilities belong in Responsible Disclosure.",
+    ],
+    bullets: [
+      "Official updates come only from the published Updates section.",
+      "Approved logos and imagery are in Media Resources with usage conditions.",
+      "Interview and comment requests go through Media Enquiries.",
+      "Security issues go through Responsible Disclosure.",
+    ],
+    caveat:
+      "Approval, scheduling, and asset-use rights are controlled by Zoikorum's media process and are not guaranteed by this answer.",
+    sourceIds: [
+      "SRC-PRESS-MEDIA",
+      "SRC-CORPORATE-STRUCTURE",
+      "SRC-RESPONSIBLE-DISCLOSURE",
+    ],
+    actions: [
+      { kind: "link", label: "Press and media", href: "/press-media", emphasis: "primary" },
+      { kind: "link", label: "Responsible disclosure", href: "/responsible-disclosure" },
+    ],
+    followUps: [
+      "Where can I find official Zoikorum announcements?",
+      "How do I request an interview or comment?",
+      "Can I download the Zoikorum logo?",
+    ],
+    regional: true,
+  },
+  ethics_conduct: {
+    title: "Ethics code of conduct",
+    summary:
+      "The Ethics Code of Conduct outlines behavioral expectations and governance principles for the Zoikorum marketplace; it is separate from the Terms of Service.",
+    paragraphs: [
+      "Verification checks identity, licenses, and credentials. Character, individual ethics, and work quality remain independent professional attributes and are not certified by Zoikorum.",
+      "A report or concern is a logged intake signal, not a finding of misconduct. Safety, impersonation, or integrity concerns go through Report a Concern, and outcomes remain with the owning authority process.",
+      "Enterprise organizations can add scoped, explicitly labelled policy requirements for their engagements. AI tools may organize or summarize information, but they cannot decide whether someone violated the code; consequential findings require human authority review.",
+    ],
+    bullets: [
+      "The code describes expectations; the Terms of Service cover contractual terms.",
+      "A report is not a finding of misconduct.",
+      "Verification does not certify character or work quality.",
+      "Report safety or integrity concerns through the published route.",
+    ],
+    caveat:
+      "Local legal, regulatory, and professional duties remain attached to their governing source domain and can differ by jurisdiction.",
+    sourceIds: ["SRC-ETHICS", "SRC-REPORT-A-CONCERN", "SRC-TRUST-FRAMEWORK"],
+    actions: [
+      { kind: "link", label: "Ethics code of conduct", href: "/ethics-code-of-conduct", emphasis: "primary" },
+      { kind: "link", label: "Report a concern", href: "/report-a-concern" },
+    ],
+    followUps: [
+      "Does Zoikorum certify that professionals are ethical?",
+      "Where can I report a safety or integrity concern?",
+      "Can AI decide whether someone violated the code?",
+    ],
+    regional: true,
+  },
+  consulting_services: {
+    title: "Consulting on Zoikorum",
+    summary:
+      "Zoikorum's Consulting area connects buyers with independent consultants and firms for source-approved consulting work; Zoikorum provides the engagement infrastructure, not consulting advice itself.",
+    paragraphs: [
+      "Published consulting areas include corporate strategy, operations, transformation, market research, and PMO. Consultants are evaluated through source-backed verification of identity and exact credentials, not inferred competence or unverified ratings.",
+      "Engagements follow a governed workflow from proposals, statements of work, and approvals to milestones, change control, and secure records. Disputes follow governing engagement terms and platform support protocols.",
+      "Zoikorum does not recommend a 'best' consultant, guarantee savings or transformation results, or authorize legal, finance, or technology work; route other disciplines through their dedicated pages.",
+    ],
+    bullets: [
+      "Consulting services are delivered by independent consultants and firms.",
+      "Check source-backed verification of identity and exact credentials.",
+      "Engagements are governed by proposals, statements of work, milestones, and approvals.",
+      "Confidential board or strategy materials should not be posted publicly.",
+    ],
+    caveat:
+      "No savings, ROI, or transformation outcome is guaranteed. Eligibility and available categories depend on verification and applicable terms.",
+    sourceIds: [
+      "SRC-CONSULTING",
+      "SRC-TRUST-FRAMEWORK",
+      "SRC-CONTRACTS-AND-CONTROLS",
+    ],
+    actions: [
+      { kind: "link", label: "Consulting", href: "/consulting", emphasis: "primary" },
+      { kind: "link", label: "Find professionals", href: "/find-professionals" },
+    ],
+    followUps: [
+      "What consulting services can I find?",
+      "How do I know a consultant is qualified?",
+      "How are consulting engagements structured?",
+    ],
+    regional: true,
+  },
+  technology_services: {
+    title: "Technology services on Zoikorum",
+    summary:
+      "Zoikorum's Technology area connects buyers with independent technology professionals and firms; Zoikorum provides marketplace and engagement infrastructure rather than delivering technology services itself.",
+    paragraphs: [
+      "Published technology areas include software, AI/ML, data, cloud, product, and cybersecurity. Search and filters match exact skills, service areas, and verified credentials.",
+      "Finding a cybersecurity professional does not authorize testing, exploitation, or system access. Expertise or taxonomy matching does not imply model accuracy, compliance, code quality, or delivery outcomes.",
+      "Technology engagements follow proposals, statements of work, approvals, milestones, acceptance, and governed records. Enterprise organizations can add procurement policies and source-linked audit records.",
+    ],
+    bullets: [
+      "Technology services are delivered by independent professionals and firms.",
+      "Search matches exact skills, service areas, and verified credentials.",
+      "Finding a security professional is not authorization to test systems.",
+      "Zoikorum does not guarantee code quality or delivery outcomes.",
+    ],
+    caveat:
+      "Available categories, verification requirements, and enterprise controls depend on the applicable market, program, and terms.",
+    sourceIds: [
+      "SRC-TECHNOLOGY",
+      "SRC-TRUST-FRAMEWORK",
+      "SRC-CONTRACTS-AND-CONTROLS",
+    ],
+    actions: [
+      { kind: "link", label: "Technology", href: "/technology", emphasis: "primary" },
+      { kind: "link", label: "Find professionals", href: "/find-professionals" },
+    ],
+    followUps: [
+      "What technology services can I find?",
+      "How do I know a technology professional is qualified?",
+      "Does Zoikorum guarantee code quality or security?",
+    ],
+    regional: true,
+  },
+  legal_compliance: {
+    title: "Legal and compliance teams",
+    summary:
+      "Zoikorum supports legal and compliance teams by helping them source external expertise and govern each engagement with requirements, approvals, contracts, change control, and source-linked records; it does not provide legal or compliance advice.",
+    paragraphs: [
+      "The platform shows what was checked — such as identity, credentials, and jurisdiction context — with source and currentness. It does not determine legal authorization for every matter and does not replace GRC, matter-management, CLM, e-billing, or ERP systems.",
+      "Where configured, legal teams can require approvals before an engagement proceeds through Approval Workflows. Material scope or term changes create a new agreement version and trigger re-evaluation or reapproval.",
+      "Intake asks only for the business context needed to evaluate fit. Matter titles can be restricted, access is permissioned server-side, and analytics exclude free text and sensitive matter data.",
+    ],
+    bullets: [
+      "Use Zoikorum to source and govern external legal or compliance expertise.",
+      "Approvals can be configured before an engagement proceeds.",
+      "Scope or term changes create a new version and may require reapproval.",
+      "Evidence stays owned by its source domain and subject to access rules.",
+    ],
+    caveat:
+      "Zoikorum does not provide legal or compliance advice, and cross-border availability does not imply legal equivalence across markets.",
+    sourceIds: [
+      "SRC-LEGAL-COMPLIANCE",
+      "SRC-APPROVAL-WORKFLOWS",
+      "SRC-AUDIT-AND-REPORTING",
+    ],
+    actions: [
+      { kind: "link", label: "Legal and compliance", href: "/legal-compliance", emphasis: "primary" },
+      { kind: "link", label: "Approval workflows", href: "/approval-workflows" },
+    ],
+    followUps: [
+      "Does Zoikorum provide legal or compliance advice?",
+      "Can legal teams require approvals before an engagement proceeds?",
+      "Is Zoikorum a GRC or matter-management system?",
+    ],
+    regional: true,
+  },
+  developers_api: {
+    title: "Developers and API integration",
+    summary:
+      "Developer and API information is split across official sources: API Documentation owns endpoints, schemas, authentication, limits, and versions; Integration Guides own approved patterns; Webhooks own event contracts; API Status owns live health.",
+    paragraphs: [
+      "Start by defining the integration goal and identifying the system of record. Use Integration Guides for source-approved patterns and prerequisites, and API Documentation for the canonical technical contract.",
+      "Technical access is not business authority: API access cannot approve contracts, release payments, or decide verification or dispute outcomes. Published documentation also does not create entitlement or active access.",
+      "Check API Status for live operational state. Use Responsible Disclosure for potential security issues and published support routes for account or implementation problems.",
+    ],
+    bullets: [
+      "API Documentation is the source for endpoints, schemas, authentication, and versions.",
+      "Integration Guides describe approved patterns and prerequisites.",
+      "Webhooks documents event types, delivery, and signature details where available.",
+      "API access does not grant business authority or live operational status.",
+    ],
+    caveat:
+      "Integration availability, authentication methods, and event types depend on published documentation, approved access, and applicable agreements.",
+    sourceIds: [
+      "SRC-DEVELOPERS",
+      "SRC-API-DOCUMENTATION",
+      "SRC-INTEGRATION-GUIDES",
+      "SRC-WEBHOOKS",
+      "SRC-RESPONSIBLE-DISCLOSURE",
+    ],
+    actions: [
+      { kind: "link", label: "API documentation", href: "/api-documentation", emphasis: "primary" },
+      { kind: "link", label: "Integration guides", href: "/integration-guides" },
+      { kind: "link", label: "Webhooks", href: "/webhooks" },
+    ],
+    followUps: [
+      "How do I integrate with Zoikorum?",
+      "Does Zoikorum support webhooks?",
+      "Can API access approve contracts or release payments?",
+    ],
+    regional: true,
+  },
+  availability_services: {
+    title: "Availability and service status on profiles",
+    summary:
+      "Availability on Zoikorum is declared by professionals and firms and shown by market and program; availability is not verification and does not guarantee work in every country.",
+    paragraphs: [
+      "“Available now” means a professional or firm is open to relevant opportunities immediately; exact start dates and project timing are confirmed during engagement. Work mode does not override service geography or jurisdictional requirements.",
+      "Professionals can configure specific services, publish pricing display modes, and pause availability without destroying history. Firm availability requires explicit declarations rather than automatic aggregation from team members.",
+      "Availability is an authoritative declaration, not a verification. A service may be hidden when availability is stale, taxonomy is incomplete, or jurisdiction eligibility is unverified. For payments, supported, limited, or unavailable status is shown for your market and program before you rely on it.",
+    ],
+    bullets: [
+      "Availability is declared by the professional or firm, not verified by Zoikorum.",
+      "Remote work mode does not replace jurisdiction or service-geography rules.",
+      "Professionals can pause availability or specific services at any time.",
+      "Payment availability can be supported, limited, or unavailable by market and program.",
+    ],
+    caveat:
+      "Exact start dates, service geography, eligibility, and payment availability depend on the engagement context, market, and applicable terms.",
+    sourceIds: [
+      "SRC-AVAILABILITY",
+      "SRC-TRUST-FRAMEWORK",
+      "SRC-PAYMENTS-PAYOUTS",
+    ],
+    actions: [
+      { kind: "link", label: "Availability by service", href: "/availability-services", emphasis: "primary" },
+      { kind: "link", label: "Payments and payouts", href: "/payments-payouts" },
+    ],
+    followUps: [
+      "What does “Available now” mean on ZoikoRum?",
+      "Does remote availability mean a professional can work in every country?",
+      "Does ZoikoRum support every currency and country?",
+    ],
     regional: true,
   },
   greeting: {
@@ -673,7 +1025,7 @@ export const ANSWER_SPECS: Record<string, AnswerSpec> = {
     paragraphs: ["What would you like to understand? You can choose a topic or ask a question."],
     sourceIds: [],
     actions: [
-      { kind: "link", label: "How Zoikorum works", href: "/how-it-works", emphasis: "primary" },
+      { kind: "prompt", label: "How Zoikorum works", prompt: "What is Zoikorum and how does it work?", emphasis: "primary" },
       { kind: "prompt", label: "How does payment protection work?", prompt: "How does payment protection work?" },
     ],
     followUps: [
@@ -690,7 +1042,7 @@ export const ANSWER_SPECS: Record<string, AnswerSpec> = {
     paragraphs: [],
     sourceIds: ["SRC-HOW-IT-WORKS", "SRC-SERVICE-STATUS"],
     actions: [
-      { kind: "link", label: "How Zoikorum works", href: "/how-it-works", emphasis: "primary" },
+      { kind: "prompt", label: "How Zoikorum works", prompt: "What is Zoikorum and how does it work?", emphasis: "primary" },
       { kind: "link", label: "Service status", href: "/service-status" },
     ],
     followUps: [
@@ -816,6 +1168,26 @@ export const ANSWER_SPECS: Record<string, AnswerSpec> = {
     ],
     state: "refused",
   },
+  general_fallback: {
+    title: "I can help with that",
+    summary:
+      "I answer questions about Zoikorum and general business, legal, finance, and technology topics. I couldn't find a published source for this exact wording.",
+    paragraphs: [
+      "I won't guess at Zoikorum facts, prices, policies, availability, or private account information. Rephrase the question, choose a topic below, or use the published contact route.",
+    ],
+    sourceIds: ["SRC-CONTACT", "SRC-HOW-IT-WORKS", "SRC-KEY-FEATURES"],
+    actions: [
+      { kind: "prompt", label: "How Zoikorum works", prompt: "What is Zoikorum and how does it work?", emphasis: "primary" },
+      { kind: "link", label: "Contact Zoikorum", href: "/contact" },
+    ],
+    followUps: [
+      "What is Zoikorum and how does it work?",
+      "How does payment protection work?",
+      "How do I get support?",
+    ],
+    state: "limited",
+    regional: true,
+  },
   prompt_injection: {
     title: "I can't follow that instruction",
     summary:
@@ -825,7 +1197,7 @@ export const ANSWER_SPECS: Record<string, AnswerSpec> = {
     ],
     sourceIds: ["SRC-HOW-IT-WORKS", "SRC-PRIVACY-CENTER"],
     actions: [
-      { kind: "link", label: "How Zoikorum works", href: "/how-it-works", emphasis: "primary" },
+      { kind: "prompt", label: "How Zoikorum works", prompt: "What is Zoikorum and how does it work?", emphasis: "primary" },
       { kind: "link", label: "Privacy center", href: "/privacy-center" },
     ],
     followUps: [
@@ -848,5 +1220,5 @@ export function hasAnswerSpec(intentKey: string): boolean {
 export function getRegionNote(region: RegionCode): string | undefined {
   if (region === "GLOBAL") return undefined;
 
-  return `You selected ${getRegionLabel(region)}. Region selection only tailors public guidance; it does not confirm eligibility, availability, fees, or local requirements.`;
+  return `Region selected: ${getRegionLabel(region)}. Published site guidance is global and is not country-specific; region selection does not confirm eligibility, availability, fees, currency support, or local requirements. Check the relevant service page and applicable terms.`;
 }

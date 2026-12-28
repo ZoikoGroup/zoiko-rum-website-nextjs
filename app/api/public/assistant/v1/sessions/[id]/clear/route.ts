@@ -8,6 +8,7 @@ import {
   jsonResponse,
   rateLimit,
 } from "@/lib/assistant/server";
+import { clearAssistantSession, runDbTask } from "@/lib/assistant/db";
 
 type RouteContext = {
   params: Promise<{ id: string }>;
@@ -37,6 +38,9 @@ export async function POST(request: Request, context: RouteContext) {
     }
 
     clearSessionMessages(id);
+    runDbTask("clear_session", () => {
+      clearAssistantSession(id);
+    });
 
     return jsonResponse(
       {

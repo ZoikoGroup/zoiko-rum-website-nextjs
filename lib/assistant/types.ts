@@ -50,7 +50,8 @@ export type TopicIcon =
   | "globe"
   | "help"
   | "lock"
-  | "refresh";
+  | "refresh"
+  | "calendar";
 
 export type Topic = {
   key: string;
