@@ -4,7 +4,8 @@ import { useState } from "react";
 import Link from "next/link";
 import { AnimatePresence, motion } from "framer-motion";
 import { SweepLink } from "@/components/shared";
-import { primaryNav } from "@/lib/navigation";
+import { primaryNav, topNav } from "@/lib/navigation";
+import { Icon } from "./menus/icons";
 
 type MobileMenuProps = {
   open: boolean;
@@ -29,10 +30,15 @@ export default function MobileMenu({ open, onClose }: MobileMenuProps) {
               {primaryNav.map((group) => {
                 const isExpanded = expanded === group.label;
                 return (
-                  <div key={group.label} className="border-b border-white/10 last:border-none">
+                  <div
+                    key={group.label}
+                    className="border-b border-white/10 last:border-none"
+                  >
                     <button
                       type="button"
-                      onClick={() => setExpanded(isExpanded ? null : group.label)}
+                      onClick={() =>
+                        setExpanded(isExpanded ? null : group.label)
+                      }
                       aria-expanded={isExpanded}
                       className="flex min-h-[48px] w-full items-center justify-between py-3 text-left text-base font-semibold text-gray-200 transition-colors hover:text-white"
                     >
@@ -63,22 +69,26 @@ export default function MobileMenu({ open, onClose }: MobileMenuProps) {
                           className="overflow-hidden"
                         >
                           <div className="flex flex-col gap-1 pb-3 pl-3 border-l-2 border-emerald-400/30 ml-1">
-                            {group.links.map((link) => (
-                              <Link
-                                key={link.href}
-                                href={link.href}
-                                onClick={onClose}
-                                className="group flex flex-col py-2 px-2 text-sm text-gray-300 transition-colors hover:text-emerald-400 active:bg-white/5 rounded-lg"
-                              >
-                                <span className="font-medium text-gray-100 group-hover:text-emerald-400">
-                                  {link.label}
-                                </span>
-                                {link.description && (
-                                  <span className="text-xs text-gray-400 line-clamp-1 mt-0.5">
-                                    {link.description}
-                                  </span>
-                                )}
-                              </Link>
+                            {group.columns.map((column) => (
+                              <div key={column.title}>
+                                <p className="px-2 pb-1 pt-3 text-xs font-bold text-emerald-400">
+                                  {column.title}
+                                </p>
+                                {column.items.map((item) => (
+                                  <Link
+                                    key={item.label}
+                                    href={item.href}
+                                    onClick={onClose}
+                                    className="flex items-center gap-2.5 rounded-lg px-2 py-2.5 text-sm text-gray-100 active:bg-white/5"
+                                  >
+                                    <Icon
+                                      name={item.icon}
+                                      className="h-4 w-4 text-emerald-400"
+                                    />
+                                    {item.label}
+                                  </Link>
+                                ))}
+                              </div>
                             ))}
                           </div>
                         </motion.div>
@@ -108,7 +118,10 @@ export default function MobileMenu({ open, onClose }: MobileMenuProps) {
                   hoverTextClassName="group-hover/sweep:text-[#0B1520]"
                 >
                   <span>Enterprise Access</span>
-                  <span aria-hidden className="transition-transform duration-300 group-hover/sweep:translate-x-1">
+                  <span
+                    aria-hidden
+                    className="transition-transform duration-300 group-hover/sweep:translate-x-1"
+                  >
                     →
                   </span>
                 </SweepLink>

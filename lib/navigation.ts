@@ -1,282 +1,246 @@
-export type NavLink = {
-  label: string;
-  href: string;
-  description?: string;
-};
-
+export type NavItem = { label: string; icon: string; href: string };
+export type NavColumn = { title: string; icon: string; items: NavItem[] };
 export type NavGroup = {
   label: string;
   href: string;
-  links: NavLink[];
+  columns: NavColumn[];
+  promo: {
+    title: string;
+    primary: [string, string];
+    secondary: [string, string];
+  };
 };
+
+const col = (
+  title: string,
+  icon: string,
+  rows: [string, string, string][],
+): NavColumn => ({
+  title,
+  icon,
+  items: rows.map(([label, icon, href]) => ({ label, icon, href })),
+});
 
 export const primaryNav: NavGroup[] = [
   {
     label: "Platform",
     href: "/how-it-works",
-    links: [
-      { label: "Overview", href: "/how-it-works", description: "Complete platform ecosystem for governed professional engagements." },
-      { label: "Marketplace", href: "/find-professionals", description: "Search, filter and find verified global professionals." },
-      { label: "Verification & Trust", href: "/verification", description: "Multi-jurisdiction vetting, credentials and compliance." },
-      { label: "How It Works", href: "/how-it-works", description: "Step-by-step engagement workflow from post to release." },
-      { label: "Key Features", href: "/key-features", description: "Discovery, vetting, scope, payments and governance in one place." },
-      { label: "Pricing Plans", href: "/pricing-plans", description: "Buyer, professional and enterprise commercial model." },
-      { label: "Success Stories", href: "/success-stories", description: "How teams run governed engagements on Zoikorum." },
+    columns: [
+      col("Explore the Platform", "compass", [
+        ["Platform Overview", "grid", "/how-it-works"],
+        ["How Zoikorum Works", "flow", "/how-it-works"],
+        ["Professional Marketplace", "store", "/find-professionals"],
+        ["Engagement Lifecycle", "refresh", "/engagement-lifecycle"],
+        ["Enterprise Workspace", "building", "/enterprises"],
+      ]),
+      col("Key Capabilities", "layers", [
+        ["Professional Verification", "badge", "/verification"],
+        ["Smart Discovery & Matching", "search", "/key-features"],
+        ["Proposals & Quotations", "file", "/request-proposals"],
+        ["Project & Milestone Management", "flag", "/milestones"],
+        ["Messaging & Collaboration", "chat", "/messaging"],
+        ["Records & Audit Exports", "download", "/records-and-exports"],
+      ]),
+      col("Enterprise Governance", "bank", [
+        ["Policy Profiles", "sliders", "/policy-engine"],
+        ["Role-Based Access & Permissions", "key", "/access-permissions"],
+        ["Cross-Border Eligibility", "globe", "/cross-border"],
+        ["Compliance & Reporting", "chart", "/security-compliance"],
+        ["API & Integrations", "code", "/api-documentation"],
+      ]),
     ],
+    promo: {
+      title: "One connected engagement platform.",
+      primary: ["Explore the Platform", "/how-it-works"],
+      secondary: ["See How It Works", "/how-it-works"],
+    },
   },
   {
     label: "Contracts & Controls",
     href: "/contracts-and-controls",
-    links: [
-      { label: "Smart Contracts", href: "/contracts-and-controls", description: "Enforceable cross-border digital contracts." },
-      { label: "Statements of Work", href: "/statements-of-work", description: "Defined scope, deliverables and timelines." },
-      { label: "Milestones & Approvals", href: "/milestones", description: "Structured check-ins and sign-offs." },
-      { label: "Engagement Controls", href: "/engagement-controls", description: "Governance policies, audit trails and records." },
-      { label: "Records & Exports", href: "/records-and-exports", description: "Connected records and permissioned, scoped exports." },
+    columns: [
+      col("Contract Management", "file", [
+        ["Contract Overview", "fileSearch", "/contracts-and-controls"],
+        ["Agreement Templates", "template", "/agreement-templates"],
+        ["Statements of Work", "clipboard", "/statements-of-work"],
+        ["Digital Signatures", "pen", "/digital-signatures"],
+        ["Amendments & Change Orders", "edit", "/change-orders"],
+      ]),
+      col("Engagement Controls", "sliders", [
+        ["Milestones & Deliverables", "flag", "/milestones"],
+        ["Acceptance Criteria", "checks", "/acceptance-criteria"],
+        ["Approval Workflows", "flow", "/approvals"],
+        ["Authority & Delegation", "userCheck", "/authority-delegation"],
+        ["Contract Version History", "history", "/version-history"],
+      ]),
+      col("Governance & Records", "folderLock", [
+        ["Enterprise Policy Controls", "building", "/policy-engine"],
+        ["Compliance Documentation", "fileCheck", "/security-compliance"],
+        ["Engagement Dossiers", "folder", "/engagement-dossiers"],
+        ["Audit Logs & Exports", "download", "/records-and-exports"],
+        ["Contract FAQs", "help", "/resources/faqs"],
+      ]),
     ],
+    promo: {
+      title: "Scope, approval and contractual evidence.",
+      primary: ["Explore Contracts & Controls", "/contracts-and-controls"],
+      secondary: ["View Governance Model", "/engagement-controls"],
+    },
   },
   {
     label: "Payment Protection",
     href: "/escrow-protection",
-    links: [
-      { label: "Protection Framework", href: "/escrow-protection", description: "Escrow-grade security for clients and talent." },
-      { label: "Milestone Funding", href: "/milestones", description: "Funds locked and verified before work starts." },
-      { label: "Releases & Refunds", href: "/payments-payouts", description: "Transparent release conditions and fair dispute support." },
-      { label: "Fees & Billing", href: "/fees-and-billing", description: "Predictable, clear fee tiers with zero surprises." },
+    columns: [
+      col("Payment Lifecycle", "wallet", [
+        ["Payment Protection Overview", "shield", "/escrow-protection"],
+        ["How Funding Works", "cash", "/how-payment-protection-works"],
+        ["Milestone Funding", "flag", "/milestone-funding"],
+        ["Release Conditions", "checks", "/releases"],
+        ["Payment Status & Tracking", "activity", "/payment-status"],
+      ]),
+      col("Safeguards & Resolution", "shield", [
+        ["Payment Holds", "pause", "/payment-holds"],
+        ["Refunds & Cancellations", "undo", "/refunds"],
+        ["Dispute Resolution", "scale", "/dispute-resolution"],
+        ["Evidence & Reconciliation", "fileCheck", "/reconciliation"],
+        ["Jurisdictional Availability", "globe", "/availability"],
+      ]),
+      col("Financial Information", "dollar", [
+        ["Fees & Billing", "card", "/fees-and-billing"],
+        ["Invoices & Receipts", "receipt", "/invoices"],
+        ["Payout Information", "coins", "/payments-payouts"],
+        ["Supported Currencies & Methods", "coins", "/currencies"],
+        ["Payment Support", "headset", "/payment-support"],
+      ]),
     ],
+    promo: {
+      title: "Supported funding, release and resolution workflows.",
+      primary: [
+        "Understand Payment Protection",
+        "/how-payment-protection-works",
+      ],
+      secondary: ["Explore Fees & Billing", "/fees-and-billing"],
+    },
   },
   {
     label: "Solutions",
     href: "/enterprises",
-    links: [
-      { label: "Legal", href: "/legal-compliance", description: "Jurisdiction-specific legal counsel and advisory." },
-      { label: "Finance & Accounting", href: "/finance-accounting", description: "Auditing, tax planning and CFO services." },
-      { label: "Technology & Software", href: "/technology", description: "Engineering, architecture and cloud solutions." },
-      { label: "Consulting & Strategy", href: "/consulting", description: "Executive guidance and corporate development." },
-      { label: "Startups & Growth", href: "/startups", description: "Governed engagements for fast-moving companies." },
+    columns: [
+      col("By Customer", "users", [
+        ["Enterprise Organizations", "building", "/enterprises"],
+        ["Small & Midsize Businesses", "store", "/small-business"],
+        ["Startups & Growth Companies", "rocket", "/startups"],
+        ["Professional Services Firms", "briefcase", "/browse-firms"],
+        [
+          "Procurement & Compliance Teams",
+          "clipboardCheck",
+          "/procurement-teams",
+        ],
+      ]),
+      col("By Service", "layers", [
+        ["Strategy & Consulting", "target", "/consulting"],
+        ["Technology & AI", "chip", "/technology"],
+        ["Finance & Accounting", "calculator", "/finance-accounting"],
+        ["Legal & Compliance", "scale", "/legal-compliance"],
+        ["Marketing & Growth", "megaphone", "/solutions/marketing"],
+        ["Design & Creative", "palette", "/solutions/design"],
+        ["People & HR", "users", "/solutions/people-hr"],
+        ["Engineering & Architecture", "ruler", "/solutions/engineering"],
+      ]),
+      col("By Use Case", "flow", [
+        ["Find Verified Expertise", "search", "/find-professionals"],
+        [
+          "Manage Professional Engagements",
+          "briefcase",
+          "/engagement-controls",
+        ],
+        ["Cross-Border Services", "globe", "/cross-border"],
+        ["Contract & Policy Governance", "file", "/contracts-and-controls"],
+        ["Milestone-Based Projects", "flag", "/milestones"],
+        [
+          "Procurement & Audit Readiness",
+          "clipboardCheck",
+          "/procurement-teams",
+        ],
+      ]),
     ],
+    promo: {
+      title: "Routes by buyer, service, and use case.",
+      primary: ["Explore All Solutions", "/enterprises"],
+      secondary: ["Request Enterprise Demo", "/request-demo"],
+    },
   },
   {
     label: "Professionals",
     href: "/become-a-professional",
-    links: [
-      { label: "Become a Professional", href: "/become-a-professional", description: "Apply to join the elite verified talent network." },
-      { label: "Professional Membership", href: "/professional-membership", description: "Tiers, benefits and global marketplace access." },
-      { label: "Verification Process", href: "/verification", description: "Identity, credential and reputation vetting." },
-      { label: "Trust Profile", href: "/trust-profile", description: "Showcase credentials and client ratings." },
-      { label: "Professional Tiers", href: "/professional-tiers", description: "Verification and trust tiers explained." },
+    columns: [
+      col("Find Expertise", "users", [
+        ["Browse Professionals", "userSearch", "/find-professionals"],
+        ["Browse Professional Firms", "building", "/browse-firms"],
+        ["Browse Services", "grid", "/browse-services"],
+        ["Search by Specialty", "search", "/find-professionals"],
+        ["Compare Professionals", "columns", "/compare-professionals"],
+        ["Post a Requirement", "edit", "/post-a-requirement"],
+      ]),
+      col("For Professionals", "briefcase", [
+        ["Join as a Professional", "userPlus", "/become-a-professional"],
+        ["Create Your Profile", "idCard", "/trust-profile"],
+        ["Professional Verification", "badge", "/professional-verification"],
+        ["Membership & Plans", "card", "/professional-membership"],
+        ["Publish Your Services", "megaphone", "/availability-services"],
+        ["Manage Availability", "calendar", "/availability-services"],
+      ]),
+      col("Build Your Business", "trend", [
+        ["Proposals & Quotations", "file", "/request-proposals"],
+        ["Contracts & Milestones", "flag", "/contracts-and-controls"],
+        ["Professional Earnings & Payouts", "coins", "/payments-payouts"],
+        ["Reviews & Reputation", "star", "/reviews-reputation"],
+        ["Professional Help Center", "lifebuoy", "/resources/help"],
+      ]),
     ],
+    promo: {
+      title: "Find expertise or join the marketplace.",
+      primary: ["Browse Verified Professionals", "/find-professionals"],
+      secondary: ["Join as a Professional", "/become-a-professional"],
+    },
   },
 ];
 
-export const socialLinks = [
-  { label: "LinkedIn", href: "https://linkedin.com", icon: "linkedin" },
-  { label: "X", href: "https://x.com", icon: "x" },
-  { label: "YouTube", href: "https://youtube.com", icon: "youtube" },
-  { label: "Instagram", href: "https://instagram.com", icon: "instagram" },
-] as const;
-
-export const footerCtas = [
-  { label: "Find Professionals", href: "/find-professionals", primary: true },
-  { label: "Join as a Professional", href: "/become-a-professional", primary: false },
-  { label: "Enterprise Access", href: "/enterprises", primary: false },
-] as const;
-
-export const footerRow1Columns = [
+export const topNav = [
   {
-    title: "Marketplace",
+    label: "For Enterprises",
     links: [
-      { label: "Browse Professionals", href: "/find-professionals" },
-      { label: "Browse Firms", href: "/browse-firms" },
-      { label: "Browse Services", href: "/browse-services" },
-      { label: "Post a Requirement", href: "/post-a-requirement" },
-      { label: "Saved Searches", href: "/saved-searches" },
+      ["Enterprise Overview", "/enterprises"],
+      ["Request Demo", "/request-demo"],
     ],
   },
   {
-    title: "Solutions",
+    label: "Pricing & Fees",
     links: [
-      { label: "Legal", href: "/legal-compliance" },
-      { label: "Finance & Accounting", href: "/finance-accounting" },
-      { label: "Technology", href: "/technology" },
-      { label: "Consulting", href: "/consulting" },
-      { label: "Marketing & Creative", href: "/solutions/marketing" },
-      { label: "Other Professional Services", href: "/solutions/other" },
+      ["Pricing Plans", "/pricing-plans"],
+      ["Fees & Billing", "/fees-and-billing"],
     ],
   },
   {
-    title: "Contracts & Controls",
+    label: "Resources",
     links: [
-      { label: "Contracts", href: "/contracts-and-controls" },
-      { label: "Statements of Work", href: "/statements-of-work" },
-      { label: "Milestones", href: "/milestones" },
-      { label: "Approvals", href: "/approvals" },
-      { label: "Engagement Controls", href: "/engagement-controls" },
-      { label: "Records & Exports", href: "/records-and-exports" },
+      ["Guides", "/resources/guides"],
+      ["Documentation", "/resources/docs"],
+      ["FAQs", "/resources/faqs"],
     ],
   },
   {
-    title: "For Buyers",
+    label: "Trust & Security",
     links: [
-      { label: "Find Expertise", href: "/find-professionals" },
-      { label: "Compare Professionals", href: "/compare-professionals" },
-      { label: "Request Proposals", href: "/request-proposals" },
-      { label: "Payment Protection", href: "/how-payment-protection-works" },
-      { label: "Buyer Guides", href: "/resources/guides" },
+      ["Trust Framework", "/trust-framework"],
+      ["Security Overview", "/security-overview"],
     ],
   },
   {
-    title: "Professionals",
+    label: "Support",
     links: [
-      { label: "Become a Professional", href: "/become-a-professional" },
-      { label: "Professional Membership", href: "/professional-membership" },
-      { label: "Verification", href: "/verification" },
-      { label: "Trust Profile", href: "/trust-profile" },
-      { label: "Availability & Services", href: "/availability-services" },
+      ["Help Center", "/resources/help"],
+      ["Contact", "/contact"],
     ],
   },
-  {
-    title: "Enterprise",
-    links: [
-      { label: "Enterprise Procurement", href: "/procurement-teams" },
-      { label: "Policy Controls", href: "/policy-engine" },
-      { label: "Approvals & Authority", href: "/approvals" },
-      { label: "SSO & Integrations", href: "/sso-integrations" },
-      { label: "Reporting & Exports", href: "/records-and-exports" },
-      { label: "Request Demo", href: "/request-demo" },
-    ],
-  },
-  {
-    title: "Payment Protection",
-    links: [
-      { label: "How Payment Protection Works", href: "/how-payment-protection-works" },
-      { label: "Milestone Funding", href: "/milestone-funding" },
-      { label: "Releases", href: "/releases" },
-      { label: "Refunds", href: "/refunds" },
-      { label: "Fees & Billing", href: "/fees-and-billing" },
-      { label: "Payment Support", href: "/payment-support" },
-    ],
-  },
-] as const;
-
-export const footerRow2Columns = [
-  {
-    title: "Security & Privacy",
-    links: [
-      { label: "Security Overview", href: "/security-overview" },
-      { label: "Data Protection", href: "/data-protection" },
-      { label: "Privacy Center", href: "/privacy-center" },
-      { label: "Responsible Disclosure", href: "/responsible-disclosure" },
-      { label: "Service Status", href: "/service-status" },
-    ],
-  },
-  {
-    title: "Developers",
-    links: [
-      { label: "API Documentation", href: "/api-documentation" },
-      { label: "Webhooks", href: "/webhooks" },
-      { label: "Integrations", href: "/integration-guides" },
-      { label: "Developer Status", href: "/developers" },
-      { label: "Changelog", href: "/developers/changelog" },
-    ],
-  },
-  {
-    title: "Resources",
-    links: [
-      { label: "Help Center", href: "/resources/help" },
-      { label: "Documentation", href: "/resources/docs" },
-      { label: "Guides", href: "/resources/guides" },
-      { label: "Policy & Template Library", href: "/policy-engine" },
-      { label: "FAQs", href: "/resources/faqs" },
-      { label: "Marketplace Insights", href: "/resources/insights" },
-    ],
-  },
-  {
-    title: "Company",
-    links: [
-      { label: "About ZoikoRum", href: "/about-us" },
-      { label: "Leadership", href: "/leadership" },
-      { label: "Careers", href: "/careers" },
-      { label: "Press & Media", href: "/press-media" },
-      { label: "Contact", href: "/contact" },
-    ],
-  },
-  {
-    title: "Support",
-    links: [
-      { label: "Help Center", href: "/resources/help" },
-      { label: "Payment Support", href: "/payment-support" },
-      { label: "System Status", href: "/service-status" },
-      { label: "Report an Issue", href: "/report-a-concern" },
-      { label: "Contact Sales", href: "/contact-sales" },
-    ],
-  },
-  {
-    title: "Trust & Safety",
-    links: [
-      { label: "Trust Framework", href: "/trust-framework" },
-      { label: "Professional Verification", href: "/professional-verification" },
-      { label: "Reviews & Reputation", href: "/reviews-reputation" },
-      { label: "Dispute Resolution", href: "/disputes" },
-      { label: "Report a Concern", href: "/report-a-concern" },
-    ],
-  },
-  {
-    title: "Legal",
-    links: [
-      { label: "Terms", href: "/terms" },
-      { label: "Privacy Notice", href: "/privacy" },
-      { label: "Legal", href: "/legal-notices" },
-      { label: "Cookie Notice", href: "/cookies" },
-      { label: "Dispute Terms", href: "/dispute-resolution" },
-      { label: "Accessibility", href: "/accessibility" },
-    ],
-  },
-] as const;
-
-export const headquarters = [
-  {
-    label: "U.S. Headquarters",
-    lines: [
-      "1401 21st Street, Suite R",
-      "Sacramento, CA 95811",
-      "United States",
-    ],
-    mapHref:
-      "https://maps.google.com/?q=1401+21st+Street+Suite+R+Sacramento+CA+95811",
-    image: "/images/footer/1.png",
-  },
-  {
-    label: "European Headquarters",
-    lines: [
-      "167–169 Great Portland Street, 5th Floor",
-      "London W1W 5PF",
-      "United Kingdom",
-    ],
-    mapHref:
-      "https://maps.google.com/?q=167+Great+Portland+Street+London+W1W+5PF",
-    image: "/images/footer/2.png",
-  },
-  {
-    label: "India Office",
-    lines: [
-      "No. 17, 2nd Floor, 7th Main Road",
-      "Hoysala Nagar, Indiranagar",
-      "Bengaluru, Karnataka 560038",
-      "India",
-    ],
-    mapHref:
-      "https://maps.google.com/?q=Indiranagar+Bengaluru+Karnataka+560038",
-    image: "/images/footer/3.png",
-  },
-] as const;
-
-export const bottomLegalLinks = [
-  { label: "Terms of Service", href: "/terms" },
-  { label: "Privacy Policy", href: "/privacy" },
-  { label: "Cookie Policy", href: "/cookies" },
-  { label: "Accessibility", href: "/accessibility" },
-  { label: "Legal & Regulatory Notices", href: "/legal-notices" },
-  { label: "Dispute Resolution", href: "/dispute-resolution" },
-  { label: "Security", href: "/security-compliance" },
-] as const;
+];
