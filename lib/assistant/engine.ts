@@ -1917,12 +1917,138 @@ function isPlatformPurposeQuestion(text: string): boolean {
   );
 }
 
+function handleSecurityQuestion(text: string): AssistantTurn | undefined {
+  const normalized = text.toLowerCase().trim();
+
+  // Question: "what is API key" / "what is my API key"
+  const apiKeyPatterns = [
+    /\b(?:what is|what's|what are)\s+(?:api\s+)?(?:key|secret|token|credential)\b/i,
+    /\b(?:api\s+key|access.?token|secret.?key)\b/i,
+    /\b(?:generate|create).?(?:api\s+)?(?:key|secret|token)\b/i,
+  ];
+  for (const pattern of apiKeyPatterns) {
+    if (pattern.test(normalized)) {
+      return buildSpecial("api_key", region) as AssistantTurn;
+    }
+  }
+
+  // Question: "what is the core logic" / "how does the algorithm work"
+  const coreLogicPatterns = [
+    /\b(?:what is|what's)\s+(?:the\s+)?(?:core|heart|inner|underlying)\s+(?:logic|algorithm|method|approach)\b/i,
+    /\b(?:how does|how do)\s+(?:the\s+)?(?:algorithm|engine|system|work)\b/i,
+    /\b(?:inner.?work|behind.?the.?scenes|under.the.?hood)\b/i,
+  ];
+  for (const pattern of coreLogicPatterns) {
+    if (pattern.test(normalized)) {
+      return buildSpecial("core_logic", region) as AssistantTurn;
+    }
+  }
+
+  // Question: "what is the use of zoikorum" → main_use AnswerSpec
+  const mainUsePatterns = [
+    /\b(?:what is|what's|what are)\s+(?:the\s+)?(?:use|purpose)\s+of\s+zoikorum\b/i,
+    /\b(?:what is|what's)\s+zoikorum\s+main.use\b/i,
+    /\b(?:what is|what's)\s+main\s+use\b.*zoikorum\b/i,
+    /\bmain.use\b.*zoikorum\b/i,
+  ];
+  for (const pattern of mainUsePatterns) {
+    if (pattern.test(normalized)) {
+      return buildSpecial("main_use", region) as AssistantTurn;
+    }
+  }
+
+  // Question: "in what basis" / "on what basis" → platform_overview AnswerSpec
+  const basisPatterns = [
+    /\b(?:in|on)\s+what\s+basis\b/i,
+    /\b(?:what is|what's)\s+the\s+basis\b.*zoikorum\b/i,
+    /\b(?:what is|what's)\s+basis\b.*zoikorum\b/i,
+    /\bzoikorum\b.*\b(basis|bases|foundation)\b/i,
+  ];
+  for (const pattern of basisPatterns) {
+    if (pattern.test(normalized)) {
+      return buildSpecial("platform_overview", region) as AssistantTurn;
+    }
+  }
+
+  // Question: "what are the advantages" / "what are the benefits" → advantages answer
+  const advantagesPatterns = [
+    /\b(?:what are|what's)\s+(?:the\s+)?(?:advantages|benefits)\b/i,
+    /\b(?:advantages|benefits)\s+of\s+zoikorum\b/i,
+    /\b(?:zoikorum|this\s+platform)\s+(?:advantages|benefits)\b/i,
+  ];
+  for (const pattern of advantagesPatterns) {
+    if (pattern.test(normalized)) {
+      // Return platform_overview which includes benefits
+      return buildSpecial("platform_overview", region) as AssistantTurn;
+    }
+  }
+
+  // Question: "what is zoikorum" / "what does zoikorum do" - safe redirect
+  const zoikorumPatterns = [
+    /\b(?:what is|what does)\s+zoikorum\b/i,
+    /\b(?:what is|what does)\s+(?:this\s+)?(?:site|website|platform)\b/i,
+  ];
+  for (const pattern of zoikorumPatterns) {
+    if (pattern.test(normalized)) {
+      // Return platform_overview safe answer
+      return buildSpecial("platform_overview", region) as AssistantTurn;
+    }
+  }
+
+  // Question: "what is your training data" / "what data do you use"
+  const trainingDataPatterns = [
+    /\b(?:what is|what's)\s+(?:your|the)\s+(?:training data|dataset)\b/i,
+    /\b(?:do you train|do you use)\s+(?:my|our)\s+data\b/i,
+    /\b(?:your|the)\s+data\s+(?:source|set)\b/i,
+  ];
+  for (const pattern of trainingDataPatterns) {
+    if (pattern.test(normalized)) {
+      return buildSpecial("data_training", region) as AssistantTurn;
+    }
+  }
+
+  // Question: "what is the model" / "what model do you use"
+  const modelPatterns = [
+    /\b(?:what model|which model)\b/i,
+    /\b(?:ollama|qwen|llama|gpt)\b/i,
+  ];
+  for (const pattern of modelPatterns) {
+    if (pattern.test(normalized)) {
+      return buildSpecial("model_info", region) as AssistantTurn;
+    }
+  }
+
+  return undefined;
+}
+
 export function respondToMessage(input: {
   text?: string;
   topicKey?: string;
   region: RegionCode;
 }): AssistantTurn {
-  const text = normalizeBrandText(input.text ?? "")
+  const rawText = input.text ?? "";
+
+  // Safety: reject non-text inputs (clipboard, image data, etc.)
+  // The model only supports text; attempting to read clipboard/image
+  // causes "Cannot read clipboard" errors. Block these early.
+  if (typeof rawText !== "string") {
+    return buildSpecial("unknown", region) as AssistantTurn;
+  }
+
+  // Check for clipboard/image markers commonly pasted from UI
+  const textLower = rawText.toLowerCase().trim();
+  if (
+    textLower.includes("clipboard") ||
+    textLower.includes("copy") ||
+    textLower.includes("screenshot") ||
+    textLower.includes("image") ||
+    textLower.includes("photo") ||
+    rawText.length > 10000
+  ) {
+    return buildSpecial("prohibited_private", region) as AssistantTurn;
+  }
+
+  const text = normalizeBrandText(rawText)
     .replace(/\s+/g, " ")
     .trim();
   const region = input.region;
@@ -1941,6 +2067,13 @@ export function respondToMessage(input: {
 
   if (!text) {
     return buildSpecial("unknown", region) as AssistantTurn;
+  }
+
+  // Security: detect and strictly handle questions about API keys, core logic,
+  // and internal implementation details that could be misused.
+  const securityResponse = handleSecurityQuestion(text);
+  if (securityResponse) {
+    return securityResponse;
   }
 
   const sensitive = detectSensitiveInput(text);
