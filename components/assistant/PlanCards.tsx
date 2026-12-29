@@ -114,64 +114,6 @@ export function PlanCards({ answer }: { answer: AssistantAnswer }) {
         ))}
       </div>
 
-      <div className="comparison-section mt-6 p-4 rounded-2xl border border-[#DCE9EE] bg-[#F5F8FA]">
-        <h4 className="text-[12px] font-semibold uppercase tracking-[0.1em] text-[#075B59] mb-3">
-          Plan Comparison
-        </h4>
-        <div className="overflow-x-auto">
-          <table className="w-full text-sm text-slate-600">
-            <thead>
-              <tr className="border-b border-[#EAF6FA] bg-[#F5F8FA]">
-                <th className="py-2 text-left font-medium text-[10px] uppercase tracking-[0.1em] text-[#075B59]">
-                  Feature
-                </th>
-                <th className="py-2 text-left font-medium text-[10px] uppercase tracking-[0.1em] text-[#075B59]">
-                  Essentials
-                </th>
-                <th className="py-2 text-left font-medium text-[10px] uppercase tracking-[0.1em] text-[#075B59]">
-                  Business
-                </th>
-                <th className="py-2 text-left font-medium text-[10px] uppercase tracking-[0.1em] text-[#075B59]">
-                  Enterprise
-                </th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr className="border-b border-[#EAF6FA] hover:bg-[#F5F8FA]">
-                <td className="py-2 font-medium text-[10px] text-[#102B50]">Pricing</td>
-                <td className="py-2">$0 / month</td>
-                <td className="py-2">$199 / month</td>
-                <td className="py-2">Custom agreement</td>
-              </tr>
-              <tr className="border-b border-[#EAF6FA] hover:bg-[#F5F8FA]">
-                <td className="py-2 font-medium text-[10px] text-[#102B50]">Users</td>
-                <td className="py-2">1 user</td>
-                <td className="py-2">Unlimited</td>
-                <td className="py-2">Custom</td>
-              </tr>
-              <tr className="border-b border-[#EAF6FA] hover:bg-[#F5F8FA]">
-                <td className="py-2 font-medium text-[10px] text-[#102B50]">Platform Fee</td>
-                <td className="py-2">5% on eligible fees</td>
-                <td className="py-2">3% on eligible fees</td>
-                <td className="py-2">Negotiated</td>
-              </tr>
-              <tr className="border-b border-[#EAF6FA] hover:bg-[#F5F8FA]">
-                <td className="py-2 font-medium text-[10px] text-[#102B50]">Key Features</td>
-                <td className="py-2">Discovery, proposals, contracts, 5% fee</td>
-                <td className="py-2">Shared workspaces, approval chains, reports, 3% fee</td>
-                <td className="py-2">Custom roles, SSO, API, dedicated SLA support</td>
-              </tr>
-              <tr className="border-b border-[#EAF6FA] hover:bg-[#F5F8FA]">
-                <td className="py-2 font-medium text-[10px] text-[#102B50]">Suitable For</td>
-                <td className="py-2">Individuals & occasional buyers</td>
-                <td className="py-2">Teams needing control</td>
-                <td className="py-2">Procurement-led organizations</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-      </div>
-
       <div className="action-buttons mt-6 space-y-2">
         {answer.actions && answer.actions.length > 0 && (
           <div className="flex flex-col sm:flex-row gap-2">
