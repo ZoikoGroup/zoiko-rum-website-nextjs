@@ -34,6 +34,7 @@ pipeline {
               docker run -d --name ${APP} --restart unless-stopped \
                 --network web \
                 --env-file /srv/env/${APP}.env \
+                -v ${APP}-data:/data \
                 ${APP}:latest
               docker image prune -f
             "
