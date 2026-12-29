@@ -51,8 +51,8 @@ const rows: readonly (readonly Column[])[] = [
         ["Browse Firms", "/browse-firms"],
         ["Browse Services", "/browse-services"],
         ["Post a Requirement", "/post-a-requirement"],
-        ["Saved Searches"],
-        ["Platform Overview", "/how-it-works"],
+        ["Saved Searches","/saved-searches"],
+        ["Platform Overview", "/platform-overview"],
       ],
     },
     {
