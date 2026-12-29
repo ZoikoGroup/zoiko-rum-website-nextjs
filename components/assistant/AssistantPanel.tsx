@@ -1188,7 +1188,7 @@ export default function AssistantPanel({
     ? "max-lg:inset-x-0 max-lg:bottom-0 max-lg:top-auto max-lg:h-auto max-lg:w-screen max-lg:max-w-[100vw] max-lg:rounded-b-none max-lg:rounded-t-[24px] lg:bottom-6 lg:right-6 lg:h-auto lg:w-[460px] lg:rounded-[24px]"
     : maximized
       ? "inset-0 h-[100dvh] w-screen max-w-[100vw] rounded-none lg:inset-3 lg:h-auto lg:w-auto lg:max-w-none lg:rounded-[24px]"
-      : "inset-0 h-[100dvh] w-screen max-w-[100vw] rounded-none lg:inset-auto lg:bottom-6 lg:right-6 lg:h-[min(780px,calc(100dvh-3rem))] lg:w-[min(1120px,calc(100vw-3rem))] lg:max-w-none lg:rounded-[28px]";
+      : "inset-0 h-[100dvh] w-screen max-w-[90vw] rounded-none lg:inset-auto lg:bottom-6 lg:right-6 lg:h-[min(600px,calc(100dvh-3rem))] lg:w-[min(800px,calc(100vw-3rem))] lg:max-w-none lg:rounded-[24px]";
 
   return (
     <div
@@ -1233,7 +1233,7 @@ export default function AssistantPanel({
             aria-expanded={mobileNavOpen}
             aria-controls="assistant-mobile-sidebar"
             title="Menu"
-            className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl border border-white/10 bg-white/5 text-white/90 transition-colors hover:bg-white/15 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-300 lg:hidden"
+            className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl border border-white/10 bg-white/5 text-white/90 transition-colors hover:bg-white/15 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-300 lg:hidden shadow-sm"
           >
             <MenuIcon className="h-4 w-4" />
           </button>
