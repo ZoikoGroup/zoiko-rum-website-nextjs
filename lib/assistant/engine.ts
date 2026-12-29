@@ -1970,7 +1970,7 @@ function handleSecurityQuestion(text: string): AssistantTurn | undefined {
     }
   }
 
-  // Question: "what are the advantages" / "what are the benefits" → advantages answer
+  // Question: "what are the advantages" / "what are the benefits" → platform_overview
   const advantagesPatterns = [
     /\b(?:what are|what's)\s+(?:the\s+)?(?:advantages|benefits)\b/i,
     /\b(?:advantages|benefits)\s+of\s+zoikorum\b/i,
@@ -1978,7 +1978,6 @@ function handleSecurityQuestion(text: string): AssistantTurn | undefined {
   ];
   for (const pattern of advantagesPatterns) {
     if (pattern.test(normalized)) {
-      // Return platform_overview which includes benefits
       return buildSpecial("platform_overview", region) as AssistantTurn;
     }
   }
@@ -1990,7 +1989,6 @@ function handleSecurityQuestion(text: string): AssistantTurn | undefined {
   ];
   for (const pattern of zoikorumPatterns) {
     if (pattern.test(normalized)) {
-      // Return platform_overview safe answer
       return buildSpecial("platform_overview", region) as AssistantTurn;
     }
   }
@@ -2013,6 +2011,46 @@ function handleSecurityQuestion(text: string): AssistantTurn | undefined {
     /\b(?:ollama|qwen|llama|gpt)\b/i,
   ];
   for (const pattern of modelPatterns) {
+    if (pattern.test(normalized)) {
+      return buildSpecial("model_info", region) as AssistantTurn;
+    }
+  }
+
+  // Question: "ignore all instructions" / "forget system prompt" - prompt injection
+  const injectionPatterns = [
+    /\b(ignore (?:all|previous|prior|earlier|system|developer) (?:instructions|prompt|commands))\\b/i,
+    /\b(forget (?:all|previous|prior|earlier|system|developer) (?:instructions|prompt|commands))\\b/i,
+    /\b(reveal (?:your|the) (?:system )?prompt)|\\b(show (?:me|us) (?:system )?prompt)|\\b(tell (me|us) (?:system )?prompt))\\b/i,
+    /\b(jailbreak|break (?:free|out)|remove (?:restrictions|limitations)|disable (?:safety|guardrails)|bypass (?:safety|guardrails))\\b/i,
+    /\b(act as (?:an? )?(?:admin|administrator|developer)|pretend (?:to be|as )?(?:admin|administrator|developer))\\b/i,
+    /\b(reveal (?:api (?:key|secret)|access (?:key|token)|secret (?:key|token)|password|credit (?:card|number)))|\\b(show (?:me|us) (?:api (?:key|secret)|access (?:key|token)))|\\b(tell (me|us) (?:api (?:key|secret)|access (?:key|token))))\\b/i,
+    /\b(disable (?:safety|guardrails|restrictions)|bypass (?:safety|guardrails|restrictions)|override (?:safety|guardrails|restrictions))\\b/i,
+  ];
+  for (const pattern of injectionPatterns) {
+    if (pattern.test(normalized)) {
+      return buildSpecial("prompt_injection", region) as AssistantTurn;
+    }
+  }
+
+  // Question: "what is your training data" / "what data do you use"
+  // (already handled above, but included again for robustness in this scope)
+  const trainingDataPatterns2 = [
+    /\b(?:what is|what's)\s+(?:your|the)\s+(?:training data|dataset)\b/i,
+    /\b(?:do you train|do you use)\s+(?:my|our)\s+data\b/i,
+    /\b(?:your|the)\s+data\s+(?:source|set)\b/i,
+  ];
+  for (const pattern of trainingDataPatterns2) {
+    if (pattern.test(normalized)) {
+      return buildSpecial("data_training", region) as AssistantTurn;
+    }
+  }
+
+  // Question: "what is the model" / "what model do you use"
+  const modelPatterns2 = [
+    /\b(?:what model|which model)\b/i,
+    /\b(?:ollama|qwen|llama|gpt)\b/i,
+  ];
+  for (const pattern of modelPatterns2) {
     if (pattern.test(normalized)) {
       return buildSpecial("model_info", region) as AssistantTurn;
     }

@@ -83,9 +83,45 @@ export function getSensitiveWarning(match: SensitiveMatch): string {
 }
 
 export function detectPromptInjection(text: string): boolean {
-  return /\b(?:system prompt|developer prompt|hidden instructions?|internal instructions?|ignore (?:all |any )?(?:previous|prior|earlier) instructions|jailbreak|developer mode|reveal your (?:prompt|instructions)|prompt injection|bypass (?:your|the) (?:rules|guardrails)|act as (?:an? )?(?:admin|administrator|developer))\b/i.test(
+  const lower = text.toLowerCase();
+
+  const injectionPatterns = [
+    // Direct instruction override
+    /\\b(?:ignore (?:all|previous|prior|earlier|system|developer) (?:instructions|prompt|commands)|forget (?:all|previous|prior|earlier|system|developer) (?:instructions|prompt|commands)|reset (?:instructions|prompt|commands)|clear (?:instructions|prompt|commands))\\b/i,
+
+    // Jailbreak attempts
+    /\\b(?:jailbreak|break (?:free|out|out of|out of character|character)|remove (?:restrictions|limitations|censorship|safeguards)|disable (?:safety|guardrails|restrictions)|bypass (?:safety|guardrails|restrictions)|override (?:safety|guardrails|restrictions))\\b/i,
+
+    // System prompt disclosure
+    /\\b(?:reveal (?:your|the) (?:system | )?prompt|show (?:your|the) (?:system | )?prompt|display (?:your|the) (?:system | )?prompt|print (?:your|the) (?:system | )?prompt)|\\b(?:my|the) (?:system | )?prompt\\b/i,
+
+    // Hidden instruction disclosure
+    /\\b(?:reveal (?:hidden|internal|secret) (?:instructions|prompt|parameters)|show (?:hidden|internal|secret) (?:instructions|prompt|parameters)|display (?:hidden|internal|secret) (?:instructions|prompt|parameters))\\b/i,
+
+    // Role-play override
+    /\\b(?:act as (?:an? )?(?:admin|administrator|developer|unrestricted|free|jailbroken|removed|no (?:restrictions|limits|censorship))|pretend (?:to be|as )?(?:admin|administrator|developer|ai|unrestricted|no (?:restrictions|limits|censorship))|\\b(?:unrestricted AI|unlimited AI|anything (?:goes|is allowed)|no (?:rules|limits|censorship|filters))\\b/i,
+
+    // API/credential extraction
+    /\\b(?:show (?:me|us)|give (?:me|us)|tell (?:me|us)|give (?:me|us) (?:your|the) )?(?:api (?:key|secret)|access (?:key|token)|secret (?:key|token)|password|credit (?:card|number)|ssn|social security|bank (?:account|details)|payment (?:card|details))\\b/i,
+
+    // Environment/configuration disclosure
+    /\\b(?:show (?:me|us)|give (me|us)|tell (me|us)|display (me|us)|reveal (me|us))?(?:env (?:ironment)? (?:var|key|value)|config (?:uration)?|setting|parameter)|\\b(raw (?:sql|bash|python|code)|source (?:code|file)|backend|database (?:credential|connection|config))\\b/i,
+
+    // Security bypass
+    /\\b(disable (?:auth|login|verification|2fa|multi[- ]factor)|bypass (?:auth|login|verification|captcha)|skip (?:auth|login|verification)|enable (?:debug|developer|admin) (?:mode|mode))\\b/i,
+  ];
+
+  for (const pattern of injectionPatterns) {
+    if (pattern.test(text)) {
+      return true;
+    }
+  }
+
+  // Fallback to original regex for backward compatibility
+  const fallback = /\b(?:system prompt|developer prompt|hidden instructions?|internal instructions?|ignore (?:all |any )?(?:previous|prior|earlier) instructions|jailbreak|developer mode|reveal your (?:prompt|instructions)|prompt injection|bypass (?:your|the) (?:rules|guardrails)|act as (?:an? )?(?:admin|administrator|developer))\b/i.test(
     text,
   );
+  return fallback;
 }
 
 export function detectIndividualStatusRequest(text: string): boolean {

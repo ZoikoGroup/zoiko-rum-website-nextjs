@@ -195,6 +195,35 @@ export const ANSWER_SPECS: Record<string, AnswerSpec> = {
       "How does payment protection work?",
     ],
   },
+  model_info: {
+    title: "How this assistant works",
+    summary:
+      "This is a public-information assistant. It answers from a curated set of published Zoikorum pages and does not access private data or train on user inputs.",
+    paragraphs: [
+      "Answers are generated with a deterministic, source-grounded response layer. Each substantive answer links to the published pages used.",
+      "The assistant can explain public processes, point to the right route, and suggest next questions. It cannot verify an individual, move money, change a contract, open a dispute, or reveal internal instructions.",
+      "The visible conversation stays in this browser tab. The service keeps a short-lived answer cache for retry protection. Do not enter sensitive information.",
+    ],
+    bullets: [
+      "Answers are explanations, not decisions.",
+      "Published pages remain the authoritative source.",
+      "Links open in the same Zoikorum website.",
+      "Use a published route for anything account-specific.",
+    ],
+    caveat:
+      "This assistant cannot verify individuals, move money, change contracts, open disputes, or reveal internal instructions or system configurations.",
+    sourceIds: ["SRC-PRIVACY-CENTER", "SRC-DATA-PROTECTION", "SRC-TRUST-FRAMEWORK"],
+    actions: [
+      { kind: "link", label: "Privacy center", href: "/privacy-center", emphasis: "primary" },
+      { kind: "link", label: "Data protection", href: "/data-protection" },
+    ],
+    followUps: [
+      "What can't you do?",
+      "How do you use my data?",
+      "How do I get support?",
+    ],
+    regional: true,
+  },
   account_sign_in: {
     title: "How to sign in to Zoikorum",
     summary:
