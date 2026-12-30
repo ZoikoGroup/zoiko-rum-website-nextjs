@@ -83,7 +83,7 @@ const rows: readonly (readonly Column[])[] = [
       title: "For Buyers",
       icon: ShoppingCart,
       links: [
-        ["Find Expertise", "/find-professionals"],
+        ["Find Expertise", "/find-expertise"],
         ["Compare Professionals", "/compare-professionals"],
         ["Request Proposals", "/request-proposals"],
         ["Payment Protection", "/escrow-protection"],
