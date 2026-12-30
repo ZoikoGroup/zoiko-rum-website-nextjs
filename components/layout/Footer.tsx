@@ -86,7 +86,7 @@ const rows: readonly (readonly Column[])[] = [
         ["Find Expertise", "/find-expertise"],
         ["Compare Professionals", "/compare-professionals"],
         ["Request Proposals", "/request-proposals"],
-        ["Payment Protection", "/escrow-protection"],
+        ["Payment Protection", "/payment-protection"],
         ["Buyer Guides", "/resources/guides"],
       ],
     },
