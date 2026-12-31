@@ -48,7 +48,7 @@ const rows: readonly (readonly Column[])[] = [
       icon: Layers,
       links: [
         ["Browse Professionals", "/find-professionals"],
-        ["Browse Firms", "/browse-firms"],
+        ["Browse Firms", "/browse-professional-services-firms"],
         ["Browse Services", "/browse-services"],
         ["Post a Requirement", "/post-a-requirement"],
         ["Saved Searches"],
