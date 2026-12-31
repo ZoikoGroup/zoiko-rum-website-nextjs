@@ -80,7 +80,7 @@ export const ANSWER_SPECS: Record<string, AnswerSpec> = {
     ],
     regional: true,
   },
-  api_key: {
+  api_details: {
     title: "API key information",
     summary:
       "Zoikorum's public API follows documented patterns for integration. Specific keys, secrets, and tokens are not disclosed through this assistant.",

@@ -356,6 +356,7 @@ export default function AssistantPanel({
   const recognitionFailedRef = useRef(false);
   const manualStopRef = useRef(false);
   const recognitionGotResultRef = useRef(false);
+  const lastAnswerTextRef = useRef<string>("");
 
   const panelRef = useRef<HTMLDivElement>(null);
   const scrollRef = useRef<HTMLDivElement>(null);
@@ -795,6 +796,11 @@ export default function AssistantPanel({
       if (typeof window !== "undefined" && window.speechSynthesis) {
         window.speechSynthesis.cancel();
       }
+    } else {
+      // Speaking when unmuting: speak the last answer
+      if (lastAnswerTextRef.current) {
+        speakText(lastAnswerTextRef.current);
+      }
     }
     setVoiceToast(next ? "🔇 Voice muted" : "🔊 Voice on");
     if (voiceToastTimerRef.current) {
@@ -952,6 +958,7 @@ export default function AssistantPanel({
       ]);
       setAnnouncement(`Answer ready: ${response.answer.title}.`);
       speakText(answerToSpeechText(response.answer));
+      lastAnswerTextRef.current = answerToSpeechText(response.answer);
     } catch (error) {
       setMessages((current) => [
         ...current,
@@ -1233,12 +1240,12 @@ export default function AssistantPanel({
             aria-expanded={mobileNavOpen}
             aria-controls="assistant-mobile-sidebar"
             title="Menu"
-            className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl border border-white/10 bg-white/5 text-white/90 transition-colors hover:bg-white/15 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-300 lg:hidden shadow-sm"
+            className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl border border-white/10 bg-white/5 text-white/90 transition-colors hover:bg-white/15 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-300 shadow-sm"
           >
             <MenuIcon className="h-4 w-4" />
           </button>
 
-          <span className="flex shrink-0 items-center rounded-xl bg-white/95 px-2 py-1.5 shadow-sm">
+          <span className="flex shrink-0 items-center rounded-xl bg-white/95 px-2 py-1 shadow-sm">
             <Logo
               size="sm"
               withTrademark={false}
@@ -1247,58 +1254,17 @@ export default function AssistantPanel({
             />
           </span>
 
-          <div className="min-w-0">
+          <div className="min-w-0 flex-1 flex items-center gap-2">
             <h2
               id="assistant-title"
               className="truncate text-[13px] font-semibold tracking-tight text-white sm:text-sm"
             >
               Zoikorum AI Concierge
             </h2>
-            <p className="mt-0.5 hidden truncate text-[10px] leading-4 text-white/70 lg:block">
-              Professional Engagement Infrastructure
-            </p>
-            <p className="mt-0.5 flex items-center gap-1.5 text-[10px] leading-4 text-emerald-100 lg:hidden">
-              <span className="relative flex h-2 w-2 shrink-0">
-                <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-300 opacity-60" />
-                <span className="relative inline-flex h-2 w-2 rounded-full bg-emerald-300" />
-              </span>
-              <span className="truncate">AI Assistant Online</span>
-            </p>
-          </div>
-
-          <div className="ml-3 hidden min-w-0 items-center gap-2.5 lg:flex">
-            <span className="inline-flex shrink-0 items-center gap-1.5 rounded-full border border-emerald-300/20 bg-emerald-400/10 px-2.5 py-1 text-[10px] font-medium text-emerald-100">
-              <span className="relative flex h-2 w-2 shrink-0">
-                <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-300 opacity-60" />
-                <span className="relative inline-flex h-2 w-2 rounded-full bg-emerald-300" />
-              </span>
-              AI Assistant Online
-            </span>
-            <span className="flex items-center gap-1.5 whitespace-nowrap text-[10px] text-white/70">
-              <ClockIcon className="h-3.5 w-3.5 shrink-0" />
-              Typical response time: under 30s
-            </span>
           </div>
         </div>
 
         <div className="relative flex shrink-0 items-center gap-1">
-          <button
-            type="button"
-            onClick={toggleMute}
-            aria-label="Mute voice / Unmute voice"
-            aria-pressed={voiceMuted}
-            title={voiceMuted ? "Unmute voice" : "Mute voice"}
-            className="flex h-9 shrink-0 items-center justify-center gap-1.5 rounded-xl border border-white/10 bg-white/5 px-2 text-[10px] font-semibold text-white/85 transition-colors hover:bg-white/15 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-300"
-          >
-            {voiceMuted ? (
-              <VolumeOffIcon className="h-4 w-4" />
-            ) : (
-              <VolumeOnIcon className="h-4 w-4" />
-            )}
-            <span className="hidden sm:inline">
-              {voiceMuted ? "Voice off" : "Voice on"}
-            </span>
-          </button>
           <button
             type="button"
             onClick={toggleSettings}
@@ -1309,6 +1275,20 @@ export default function AssistantPanel({
             className="flex h-9 w-9 items-center justify-center rounded-xl border border-white/10 bg-white/5 text-white/85 transition-colors hover:bg-white/15 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-300"
           >
             <SettingsIcon className="h-4 w-4" />
+          </button>
+          <button
+            type="button"
+            onClick={toggleMute}
+            aria-pressed={voiceMuted}
+            aria-label={voiceMuted ? "Unmute voice" : "Mute voice"}
+            title={voiceMuted ? "Unmute voice" : "Mute voice"}
+            className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl border border-white/10 bg-white/5 text-white/85 transition-colors hover:bg-white/15 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-300"
+          >
+            {voiceMuted ? (
+              <VolumeOffIcon className="h-4 w-4" />
+            ) : (
+              <VolumeOnIcon className="h-4 w-4" />
+            )}
           </button>
           <button
             type="button"
@@ -1370,7 +1350,7 @@ export default function AssistantPanel({
           </aside>
 
           {mobileNavOpen && (
-            <div className="absolute inset-0 z-40 flex lg:hidden">
+            <div className="absolute inset-0 z-40 flex">
               <button
                 type="button"
                 aria-label="Close navigation menu"

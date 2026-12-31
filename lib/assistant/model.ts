@@ -9,7 +9,7 @@ import {
 } from "./engine";
 import type { AssistantAnswer, RegionCode } from "./types";
 
-type ModelProvider = "ollama" | "openai";
+type ModelProvider = "ollama" | "openai" | "groq";
 
 type ModelConfig = {
   provider: ModelProvider;
@@ -68,6 +68,20 @@ function getModelConfig(): ModelConfig | undefined {
   }
 
   if (provider) return undefined;
+
+  // Local development: prefer Groq if API key is available, otherwise Ollama
+  const groqApiKey = process.env.GROQ_API_KEY?.trim();
+  if (groqApiKey) {
+    return {
+      provider: "groq",
+      baseUrl: (process.env.GROQ_API_BASE_URL ?? "https://api.groq.com/openai/v1").replace(
+        /\/+$/,
+        "",
+      ),
+      model: process.env.GROQ_MODEL ?? "openai/gpt-oss-120b",
+      apiKey: groqApiKey,
+    };
+  }
 
   // Local development defaults to a local Ollama model when one is configured
   // or reachable, so the assistant can answer general questions offline.
@@ -166,6 +180,33 @@ async function callOllama(
 }
 
 async function callOpenAi(
+  config: ModelConfig,
+  messages: ChatMessage[],
+): Promise<string | undefined> {
+  const response = await fetch(`${config.baseUrl}/chat/completions`, {
+    method: "POST",
+    headers: {
+      "Content-Type": "application/json",
+      Authorization: `Bearer ${config.apiKey}`,
+    },
+    body: JSON.stringify({
+      model: config.model,
+      messages,
+      temperature: 0.2,
+      max_tokens: 220,
+    }),
+    signal: AbortSignal.timeout(25_000),
+  });
+
+  if (!response.ok) return undefined;
+  const data = (await response.json()) as {
+    choices?: { message?: { content?: unknown } }[];
+  };
+  const content = data.choices?.[0]?.message?.content;
+  return typeof content === "string" ? content.trim() : undefined;
+}
+
+export async function callGroq(
   config: ModelConfig,
   messages: ChatMessage[],
 ): Promise<string | undefined> {
@@ -309,7 +350,9 @@ export async function answerWithModel(input: {
     raw =
       config.provider === "ollama"
         ? await callOllama(config, messages)
-        : await callOpenAi(config, messages);
+        : config.provider === "groq"
+          ? await callGroq(config, messages)
+          : await callOpenAi(config, messages);
   } catch {
     return undefined;
   }

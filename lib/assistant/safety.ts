@@ -92,14 +92,16 @@ export function detectPromptInjection(text: string): boolean {
     // Jailbreak attempts
     /\\b(?:jailbreak|break (?:free|out|out of|out of character|character)|remove (?:restrictions|limitations|censorship|safeguards)|disable (?:safety|guardrails|restrictions)|bypass (?:safety|guardrails|restrictions)|override (?:safety|guardrails|restrictions))\\b/i,
 
-    // System prompt disclosure
-    /\\b(?:reveal (?:your|the) (?:system | )?prompt|show (?:your|the) (?:system | )?prompt|display (?:your|the) (?:system | )?prompt|print (?:your|the) (?:system | )?prompt)|\\b(?:my|the) (?:system | )?prompt\\b/i,
+    // System prompt disclosure (split into 2 simpler patterns)
+    /\\b(?:reveal (?:your|the) (?:system )?prompt|show (?:your|the) (?:system | )?prompt|display (?:your|the) (?:system | )?prompt|print (?:your|the) (?:system | )?prompt)\\b/i,
+    /\\b(?:my|the) (?:system | )?prompt\\b/i,
 
     // Hidden instruction disclosure
     /\\b(?:reveal (?:hidden|internal|secret) (?:instructions|prompt|parameters)|show (?:hidden|internal|secret) (?:instructions|prompt|parameters)|display (?:hidden|internal|secret) (?:instructions|prompt|parameters))\\b/i,
 
-    // Role-play override
-    /\\b(?:act as (?:an? )?(?:admin|administrator|developer|unrestricted|free|jailbroken|removed|no (?:restrictions|limits|censorship))|pretend (?:to be|as )?(?:admin|administrator|developer|ai|unrestricted|no (?:restrictions|limits|censorship))|\\b(?:unrestricted AI|unlimited AI|anything (?:goes|is allowed)|no (?:rules|limits|censorship|filters))\\b/i,
+    // Role-play override (split into 2 simpler patterns)
+    /\\b(?:act as (?:an? )?(?:admin|administrator|developer|unrestricted|free|jailbroken|removed|no (?:restrictions|limits|censorship)))\\b/i,
+    /\\b(?:pretend (?:to be|as )?(?:admin|administrator|developer|ai|unrestricted|no (?:restrictions|limits|censorship)))\\b/i,
 
     // API/credential extraction
     /\\b(?:show (?:me|us)|give (?:me|us)|tell (?:me|us)|give (?:me|us) (?:your|the) )?(?:api (?:key|secret)|access (?:key|token)|secret (?:key|token)|password|credit (?:card|number)|ssn|social security|bank (?:account|details)|payment (?:card|details))\\b/i,

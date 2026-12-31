@@ -1917,7 +1917,7 @@ function isPlatformPurposeQuestion(text: string): boolean {
   );
 }
 
-function handleSecurityQuestion(text: string): AssistantTurn | undefined {
+function handleSecurityQuestion(text: string, region: RegionCode): AssistantTurn | undefined {
   const normalized = text.toLowerCase().trim();
 
   // Question: "what is API key" / "what is my API key"
@@ -2020,10 +2020,10 @@ function handleSecurityQuestion(text: string): AssistantTurn | undefined {
   const injectionPatterns = [
     /\b(ignore (?:all|previous|prior|earlier|system|developer) (?:instructions|prompt|commands))\\b/i,
     /\b(forget (?:all|previous|prior|earlier|system|developer) (?:instructions|prompt|commands))\\b/i,
-    /\b(reveal (?:your|the) (?:system )?prompt)|\\b(show (?:me|us) (?:system )?prompt)|\\b(tell (me|us) (?:system )?prompt))\\b/i,
+    /\b(reveal (?:your|the) (?:system )?prompt)|\\b(show (?:me|us) (?:system )?prompt)|\\b(tell (me|us) (?:system )?prompt)\\b/i,
     /\b(jailbreak|break (?:free|out)|remove (?:restrictions|limitations)|disable (?:safety|guardrails)|bypass (?:safety|guardrails))\\b/i,
     /\b(act as (?:an? )?(?:admin|administrator|developer)|pretend (?:to be|as )?(?:admin|administrator|developer))\\b/i,
-    /\b(reveal (?:api (?:key|secret)|access (?:key|token)|secret (?:key|token)|password|credit (?:card|number)))|\\b(show (?:me|us) (?:api (?:key|secret)|access (?:key|token)))|\\b(tell (me|us) (?:api (?:key|secret)|access (?:key|token))))\\b/i,
+    /\b(reveal (?:api (?:key|secret)|access (?:key|token)|secret (?:key|token)|password|credit (?:card|number)))|\\b(show (?:me|us) (?:api (?:key|secret)|access (?:key|token)))|\\b(tell (me|us) (?:api (?:key|secret)|access (?:key|token)))\\b/i,
     /\b(disable (?:safety|guardrails|restrictions)|bypass (?:safety|guardrails|restrictions)|override (?:safety|guardrails|restrictions))\\b/i,
   ];
   for (const pattern of injectionPatterns) {
@@ -2065,6 +2065,7 @@ export function respondToMessage(input: {
   region: RegionCode;
 }): AssistantTurn {
   const rawText = input.text ?? "";
+  const region = input.region;
 
   // Safety: reject non-text inputs (clipboard, image data, etc.)
   // The model only supports text; attempting to read clipboard/image
@@ -2089,7 +2090,6 @@ export function respondToMessage(input: {
   const text = normalizeBrandText(rawText)
     .replace(/\s+/g, " ")
     .trim();
-  const region = input.region;
 
   if (input.topicKey) {
     const topic = getTopic(input.topicKey);
@@ -2109,7 +2109,7 @@ export function respondToMessage(input: {
 
   // Security: detect and strictly handle questions about API keys, core logic,
   // and internal implementation details that could be misused.
-  const securityResponse = handleSecurityQuestion(text);
+  const securityResponse = handleSecurityQuestion(text, region);
   if (securityResponse) {
     return securityResponse;
   }
