@@ -92,7 +92,7 @@ export const primaryNav: NavGroup[] = [
     href: "/escrow-protection",
     columns: [
       col("Payment Lifecycle", "wallet", [
-        ["Payment Protection Overview", "shield", "/escrow-protection"],
+        ["Payment Protection Overview", "shield", "/payment-protection"],
         ["How Funding Works", "cash", "/how-payment-protection-works"],
         ["Milestone Funding", "flag", "/milestone-funding"],
         ["Release Conditions", "checks", "/releases"],

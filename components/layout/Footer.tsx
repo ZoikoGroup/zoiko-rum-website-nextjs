@@ -83,11 +83,11 @@ const rows: readonly (readonly Column[])[] = [
       title: "For Buyers",
       icon: ShoppingCart,
       links: [
-        ["Find Expertise", "/find-professionals"],
+        ["Find Expertise", "/find-expertise"],
         ["Compare Professionals", "/compare-professionals"],
         ["Request Proposals", "/request-proposals"],
-        ["Payment Protection", "/escrow-protection"],
-        ["Buyer Guides", "/resources/guides"],
+        ["Payment Protection", "/payment-protection"],
+        ["Buyer Guides", "/buyer-guides"],
       ],
     },
     {
@@ -106,9 +106,9 @@ const rows: readonly (readonly Column[])[] = [
       title: "Enterprise",
       icon: Building2,
       links: [
-        ["Enterprise Procurement", "/procurement-teams"],
-        ["Policy Controls", "/policy-engine"],
-        ["Approvals & Authority", "/approvals"],
+        ["Enterprise Procurement", "/enterprise-procurement"],
+        ["Policy Controls", "/policy-controls"],
+        ["Approvals & Authority", "/enterprise-approvals-and-authority"],
         ["SSO & Integrations", "/api-documentation"],
         ["Reporting & Exports", "/records-and-exports"],
         ["Request Demo", "/request-demo"],
