@@ -87,7 +87,7 @@ const rows: readonly (readonly Column[])[] = [
         ["Compare Professionals", "/compare-professionals"],
         ["Request Proposals", "/request-proposals"],
         ["Payment Protection", "/payment-protection"],
-        ["Buyer Guides", "/resources/guides"],
+        ["Buyer Guides", "/buyer-guides"],
       ],
     },
     {
@@ -106,9 +106,9 @@ const rows: readonly (readonly Column[])[] = [
       title: "Enterprise",
       icon: Building2,
       links: [
-        ["Enterprise Procurement", "/procurement-teams"],
-        ["Policy Controls", "/policy-engine"],
-        ["Approvals & Authority", "/approvals"],
+        ["Enterprise Procurement", "/enterprise-procurement"],
+        ["Policy Controls", "/policy-controls"],
+        ["Approvals & Authority", "/enterprise-approvals-and-authority"],
         ["SSO & Integrations", "/api-documentation"],
         ["Reporting & Exports", "/records-and-exports"],
         ["Request Demo", "/request-demo"],
