@@ -33,7 +33,6 @@ import ConciergeWelcome from "./ConciergeWelcome";
 import {
   AlertIcon,
   ArrowDownIcon,
-  ClockIcon,
   CloseIcon,
   ExpandIcon,
   FileIcon,
