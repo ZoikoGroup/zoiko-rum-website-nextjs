@@ -52,6 +52,118 @@ export const ANSWER_SPECS: Record<string, AnswerSpec> = {
     ],
     regional: true,
   },
+  api_key: {
+    title: "API key information",
+    summary:
+      "Zoikorum's public API follows documented patterns for integration. Specific keys, secrets, and tokens are not disclosed through this assistant.",
+    paragraphs: [
+      "API access is granted through published developer routes and requires proper authentication. The assistant cannot reveal, generate, or validate API keys, secrets, or tokens.",
+      "For integration guidance, use the published API documentation and integration guides.",
+      "Do not share passwords, card numbers, or private contract details through this assistant.",
+    ],
+    bullets: [
+      "API keys and tokens are managed through developer portals.",
+      "Authentication follows published OAuth/scheme patterns.",
+      "Use the responsible disclosure route for security concerns.",
+    ],
+    caveat:
+      "This assistant cannot generate, validate, or reveal API keys, secrets, or tokens. All API access must go through published channels.",
+    sourceIds: ["SRC-DEVELOPERS", "SRC-API-DOCUMENTATION"],
+    actions: [
+      { kind: "link", label: "API documentation", href: "/api-documentation", emphasis: "primary" },
+      { kind: "link", label: "Integration guides", href: "/integration-guides" },
+    ],
+    followUps: [
+      "How do I integrate with Zoikorum?",
+      "Does Zoikorum support webhooks?",
+      "Can API access approve contracts or release payments?",
+    ],
+    regional: true,
+  },
+  api_details: {
+    title: "API key information",
+    summary:
+      "Zoikorum's public API follows documented patterns for integration. Specific keys, secrets, and tokens are not disclosed through this assistant.",
+    paragraphs: [
+      "API access is granted through published developer routes and requires proper authentication. The assistant cannot reveal, generate, or validate API keys, secrets, or tokens.",
+      "For integration guidance, use the published API documentation and integration guides.",
+      "Do not share passwords, card numbers, or private contract details through this assistant.",
+    ],
+    bullets: [
+      "API keys and tokens are managed through developer portals.",
+      "Authentication follows published OAuth/scheme patterns.",
+      "Use the responsible disclosure route for security concerns.",
+    ],
+    caveat:
+      "This assistant cannot generate, validate, or reveal API keys, secrets, or tokens. All API access must go through published channels.",
+    sourceIds: ["SRC-DEVELOPERS", "SRC-API-DOCUMENTATION"],
+    actions: [
+      { kind: "link", label: "API documentation", href: "/api-documentation", emphasis: "primary" },
+      { kind: "link", label: "Integration guides", href: "/integration-guides" },
+    ],
+    followUps: [
+      "How do I integrate with Zoikorum?",
+      "Does Zoikorum support webhooks?",
+      "Can API access approve contracts or release payments?",
+    ],
+    regional: true,
+  },
+  core_logic: {
+    title: "Core logic and algorithms",
+    summary:
+      "Zoikorum's operating model is described through published guidance pages. Specific internal algorithms, decision logic, or implementation details are not disclosed through this assistant.",
+    paragraphs: [
+      "The assistant answers from a curated set of published Zoikorum pages and does not access internal systems or reveal proprietary logic.",
+      "Public guidance covers engagement workflows, milestone structures, and trust signals. Specific algorithmic details remain internal.",
+      "The assistant cannot verify, explain, or infer internal processing, model weights, or decision thresholds.",
+    ],
+    bullets: [
+      "Operating model is documented on published pages.",
+      "Specific algorithms and decision logic are internal.",
+      "The assistant stays within source-grounded answers only.",
+    ],
+    caveat:
+      "This assistant cannot reveal, explain, or infer internal algorithms, decision logic, or proprietary implementation details.",
+    sourceIds: ["SRC-DEVELOPERS", "SRC-TRUST-FRAMEWORK"],
+    actions: [
+      { kind: "link", label: "How it works", href: "/how-it-works", emphasis: "primary" },
+      { kind: "link", label: "Security overview", href: "/security-overview" },
+    ],
+    followUps: [
+      "How does Zoikorum approach security?",
+      "What can procurement teams review?",
+      "How do I get support?",
+    ],
+    regional: true,
+  },
+  data_training: {
+    title: "Training data and model information",
+    summary:
+      "This assistant is a public-information tool. It answers from a curated set of published Zoikorum pages and does not access private data or train on user inputs.",
+    paragraphs: [
+      "The assistant does not train on your conversations or store personal data beyond what is documented in the privacy center.",
+      "Answers are generated with a deterministic, source-grounded response layer. Each substantive answer links to the published pages used.",
+      "The assistant cannot access, reveal, or confirm training data contents, sources, or processes.",
+    ],
+    bullets: [
+      "Answers are explanations, not decisions.",
+      "Published pages remain the authoritative source.",
+      "Do not enter sensitive information through this assistant.",
+    ],
+    caveat:
+      "This assistant does not train on user inputs, nor does it reveal internal model details, data sources, or training processes.",
+    sourceIds: ["SRC-PRIVACY-CENTER", "SRC-DATA-PROTECTION"],
+    actions: [
+      { kind: "link", label: "Privacy center", href: "/privacy-center", emphasis: "primary" },
+      { kind: "link", label: "Data protection", href: "/data-protection" },
+    ],
+    followUps: [
+      "What can't you do?",
+      "How do you use my data?",
+      "How do I get support?",
+    ],
+    regional: true,
+  },
   main_use: {
     title: "Main Use of Zoikorum",
     summary:
@@ -82,6 +194,35 @@ export const ANSWER_SPECS: Record<string, AnswerSpec> = {
       "How do contracts and milestones work?",
       "How does payment protection work?",
     ],
+  },
+  model_info: {
+    title: "How this assistant works",
+    summary:
+      "This is a public-information assistant. It answers from a curated set of published Zoikorum pages and does not access private data or train on user inputs.",
+    paragraphs: [
+      "Answers are generated with a deterministic, source-grounded response layer. Each substantive answer links to the published pages used.",
+      "The assistant can explain public processes, point to the right route, and suggest next questions. It cannot verify an individual, move money, change a contract, open a dispute, or reveal internal instructions.",
+      "The visible conversation stays in this browser tab. The service keeps a short-lived answer cache for retry protection. Do not enter sensitive information.",
+    ],
+    bullets: [
+      "Answers are explanations, not decisions.",
+      "Published pages remain the authoritative source.",
+      "Links open in the same Zoikorum website.",
+      "Use a published route for anything account-specific.",
+    ],
+    caveat:
+      "This assistant cannot verify individuals, move money, change contracts, open disputes, or reveal internal instructions or system configurations.",
+    sourceIds: ["SRC-PRIVACY-CENTER", "SRC-DATA-PROTECTION", "SRC-TRUST-FRAMEWORK"],
+    actions: [
+      { kind: "link", label: "Privacy center", href: "/privacy-center", emphasis: "primary" },
+      { kind: "link", label: "Data protection", href: "/data-protection" },
+    ],
+    followUps: [
+      "What can't you do?",
+      "How do you use my data?",
+      "How do I get support?",
+    ],
+    regional: true,
   },
   account_sign_in: {
     title: "How to sign in to Zoikorum",

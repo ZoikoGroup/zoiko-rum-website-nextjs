@@ -11,7 +11,7 @@ export const CONTENT_VERSION = "public-web-2026-12-24";
 export const ASSISTANT_NAME = "Zoikorum AI assistant";
 export const ASSISTANT_DESCRIPTOR = "Public information";
 export const ASSISTANT_DISCLOSURE =
-  "I provide AI-assisted guidance from published Zoikorum pages and general knowledge. I cannot access accounts, contracts, payments, verification records, or support cases.";
+  "I provide AI-assisted guidance from published Zoikorum pages. I cannot access accounts, contracts, payments, verification records, or support cases.";
 export const MAX_MESSAGE_CHARS = 1000;
 export const MAX_BODY_BYTES = 8_192;
 

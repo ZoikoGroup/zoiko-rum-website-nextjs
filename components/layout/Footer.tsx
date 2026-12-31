@@ -1,4 +1,5 @@
 import { Red_Hat_Display } from "next/font/google";
+import Link from "next/link";
 import {
   ArrowRight,
   ArrowUpRight,
@@ -335,13 +336,13 @@ export default function Footer() {
           className={`${wrap} relative flex min-h-[148px] flex-wrap items-center justify-between gap-6 py-6`}
         >
           <div className="flex flex-col gap-5 md:flex-row md:items-center md:gap-0">
-            <a href="/" aria-label="Zoikorum home" className="shrink-0">
+            <Link href="/" aria-label="Zoikorum home" className="shrink-0">
               <img
                 src="/images/Group%2038.png"
                 alt="Zoikorum"
                 className="h-auto w-[270px] object-contain"
               />
-            </a>
+            </Link>
             <span className="ml-[38px] mr-[31px] hidden h-[66px] w-px bg-white/25 md:block" />
             <div>
               <p className="text-[23px] font-semibold leading-[26px]">
