@@ -1,0 +1,10 @@
+export { default as TechAiHero } from "./TechAiHero";
+export { default as TechAiStartingPoints } from "./TechAiStartingPoints";
+export { default as TechAiExpertiseAreas } from "./TechAiExpertiseAreas";
+export { default as TechAiRoleMatcher } from "./TechAiRoleMatcher";
+export { default as TechAiProcessSteps } from "./TechAiProcessSteps";
+export { default as TechAiPlatformDistinction } from "./TechAiPlatformDistinction";
+export { default as TechAiBeforeWorkStarts } from "./TechAiBeforeWorkStarts";
+export { default as TechAiPrivacyBrief } from "./TechAiPrivacyBrief";
+export { default as TechAiFAQ } from "./TechAiFAQ";
+export { default as TechAiCtaBanner } from "./TechAiCtaBanner";

@@ -1,0 +1,9 @@
+export { default as ApprovalsHero } from "./ApprovalsHero";
+export { default as ApprovalsAuthorityDefinitions } from "./ApprovalsAuthorityDefinitions";
+export { default as ApprovalsHowItWorks } from "./ApprovalsHowItWorks";
+export { default as ApprovalsDecisionTypes } from "./ApprovalsDecisionTypes";
+export { default as ApprovalsDelegationConflicts } from "./ApprovalsDelegationConflicts";
+export { default as ApprovalsWhatItDoesntDo } from "./ApprovalsWhatItDoesntDo";
+export { default as ApprovalsDecisionRecord } from "./ApprovalsDecisionRecord";
+export { default as ApprovalsFAQ } from "./ApprovalsFAQ";
+export { default as ApprovalsCtaBanner } from "./ApprovalsCtaBanner";

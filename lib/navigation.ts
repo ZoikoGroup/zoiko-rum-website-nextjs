@@ -92,7 +92,7 @@ export const primaryNav: NavGroup[] = [
     href: "/escrow-protection",
     columns: [
       col("Payment Lifecycle", "wallet", [
-        ["Payment Protection Overview", "shield", "/escrow-protection"],
+        ["Payment Protection Overview", "shield", "/payment-protection"],
         ["How Funding Works", "cash", "/how-payment-protection-works"],
         ["Milestone Funding", "flag", "/milestone-funding"],
         ["Release Conditions", "checks", "/releases"],
@@ -130,7 +130,7 @@ export const primaryNav: NavGroup[] = [
         ["Enterprise Organizations", "building", "/enterprises"],
         ["Small & Midsize Businesses", "store", "/small-business"],
         ["Startups & Growth Companies", "rocket", "/startups"],
-        ["Professional Services Firms", "briefcase", "/browse-firms"],
+        ["Professional Services Firms", "briefcase", "/browse-professional-services-firms"],
         [
           "Procurement & Compliance Teams",
           "clipboardCheck",
@@ -176,7 +176,7 @@ export const primaryNav: NavGroup[] = [
     columns: [
       col("Find Expertise", "users", [
         ["Browse Professionals", "userSearch", "/find-professionals"],
-        ["Browse Professional Firms", "building", "/browse-firms"],
+        ["Browse Professional Firms", "building", "/browse-professional-services-firms"],
         ["Browse Services", "grid", "/browse-services"],
         ["Search by Specialty", "search", "/find-professionals"],
         ["Compare Professionals", "columns", "/compare-professionals"],
